@@ -101,3 +101,14 @@ export function medal(id, skala = 1) {
   const k = `medal${++bil}`, a = 50 * (1 - skala);
   return `<g transform="translate(${a} ${a}) scale(${skala})"><clipPath id="${k}"><circle cx="50" cy="50" r="46"/></clipPath><circle cx="50" cy="50" r="50" fill="${D}"/><circle cx="50" cy="50" r="48" fill="${G}"/><g clip-path="url(#${k})">${LUKIS[id]?.() ?? latar(D)}</g></g>`;
 }
+
+// Songket: satu motif bagi setiap soalan. Keadaan: siap (emas), longgar (salah), kini, kosong.
+const MOTIF = [0, 90, 180, 270].map(a => `<path transform="rotate(${a})" d="M0 -14L4.5 -8.5L0 -3L-4.5 -8.5Z"/><path transform="rotate(${a})" d="M7 -7L10.5 -6L6 -2.5L2.5 -6L6 -10.5Z"/>`).join('') + '<path d="M0 -2.4L2.4 0L0 2.4L-2.4 0Z"/>';
+export const motif = (x, y, skala, keadaan) => `<g class="motif ${keadaan}" transform="translate(${x} ${y}) scale(${keadaan === 'kosong' ? skala * .75 : skala})">${keadaan === 'siap' ? MOTIF : '<path d="M0 -12L12 0L0 12L-12 0Z"/>'}</g>`;
+export function kainSongket(keadaan) {
+  const lajur = Math.ceil(keadaan.length / 4), jarak = 380 / lajur;
+  const pucuk = ulang(10, i => { const x = i * 39; return bentuk(`M${x} 260L${x + 19.5} 200L${x + 39} 260Z`, '#e9b94e') + bentuk(`M${x + 7} 260L${x + 19.5} 221L${x + 32} 260Z`, '#3a0619') + bentuk(`M${x + 13} 260L${x + 19.5} 238L${x + 26} 260Z`, '#e9b94e'); });
+  return kotak(0, 0, 390, 270, '#3a0619') + ulang(45, i => kotak(0, i * 6, 390, 1, '#560d27')) + kotak(0, 0, 390, 5, '#e9b94e') + kotak(0, 9, 390, 2, '#e9b94e')
+    + keadaan.map((k, i) => motif(+(5 + jarak * (i % lajur + .5)).toFixed(1), 35 + Math.floor(i / lajur) * 43, Math.min(1.25, jarak / 31), k)).join('')
+    + kotak(0, 192, 390, 2, '#e9b94e') + pucuk + kotak(0, 263, 390, 7, '#e9b94e');
+}

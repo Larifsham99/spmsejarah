@@ -1,6 +1,6 @@
-import { sediaSoalan, kocok, statusSoalan, pilihPercubaan, kiraMarkah, catatJawapan, perluUlang, pencapaian } from './enjin.js';
+import { sediaSoalan, kocok, statusSoalan, pilihPercubaan, kiraMarkah, catatJawapan, perluUlang, pencapaian, tandaTeka, binaPelan, kunciHari } from './enjin.js';
 import { bukaStoran } from './storan.js';
-import { medal } from './gambar.js';
+import { medal, motif, kainSongket } from './gambar.js';
 
 const app = document.getElementById('app');
 const storan = bukaStoran();
@@ -18,17 +18,41 @@ const halaman = b => [...new Set(b.map(x => x.ms))].join(', ');
 const simpanSesi = s => { sesi = s; if (s) storan.tulis('sesi', s); else storan.padam('sesi'); };
 const rekod = (id, betul) => storan.tulis('kemajuan', kemajuan = catatJawapan(kemajuan, id, betul));
 
-const kelopak = (n, kelas, rx = Math.min(6.5, 110 / n)) => Array.from({ length: n }, (_, i) =>
-  `<ellipse class="${kelas(i)}" cx="50" cy="15" rx="${rx}" ry="12" transform="rotate(${i * 360 / n} 50 50)"/>`).join('');
-
-function capKemajuan() {
-  const dijawab = bab.soalan.filter(q => kemajuan[q.id]).length, n = bab.soalan.length;
-  return `<svg class="cap" viewBox="0 0 100 100" role="img" aria-label="${dijawab} daripada ${n} soalan sudah dijawab">
-${kelopak(n, i => { const k = kemajuan[bab.soalan[i].id]; return !k ? 'k' : k.akhir ? 'b' : 's'; })}
-${medal(bab.id, .68)}</svg>`;
+// Kain: motif emas (betul) dahulu, kemudian benang longgar (salah), kemudian ruang yang belum ditenun.
+function kain() {
+  const st = bab.soalan.map(q => kemajuan[q.id]).map(k => !k ? 'kosong' : k.akhir ? 'siap' : 'longgar');
+  const kira = x => st.filter(y => y === x).length, siap = kira('siap'), longgar = kira('longgar'), n = st.length;
+  return { siap, longgar, n, svg: `<svg class="kain" viewBox="0 0 390 270" role="img" aria-label="${siap + longgar} daripada ${n} soalan sudah dijawab: ${siap} motif siap, ${longgar} benang longgar">${kainSongket(['siap', 'longgar', 'kosong'].flatMap(x => Array(kira(x)).fill(x)))}</svg>` };
 }
-const gambarBab = (penuh = true) => `<figure class="gambar">${capKemajuan()}<figcaption><b>${esc(bab.ilustrasi.tajuk)}</b> <span>hlm. ${halaman(bab.ilustrasi.bukti)}</span>${penuh ? `<br>${bab.soalan.filter(q => kemajuan[q.id]).length} daripada ${bab.soalan.length} soalan dijawab. Kelopak merah ialah jawapan betul; kelopak bergaris perlu diulang.` : ''}</figcaption></figure>`;
-const capSumber = ms => `<svg class="cop" viewBox="0 0 100 100" aria-hidden="true"><g fill="var(--merah-atas)">${kelopak(16, () => '')}</g><circle cx="50" cy="50" r="27" fill="#2a1215"/><text x="50" y="47">Hlm.</text><text x="50" y="66">${esc(ms)}</text></svg>`;
+const lukisan = b => `<figure class="gambar"><svg viewBox="0 0 100 100" aria-hidden="true">${medal(b.id)}</svg><figcaption><b>${esc(b.ilustrasi.tajuk)}</b> <span>hlm. ${halaman(b.ilustrasi.bukti)}</span></figcaption></figure>`;
+const ikonMotif = betul => `<svg class="ikon-motif" viewBox="0 0 40 40" aria-hidden="true">${motif(20, 20, 1.3, betul ? 'siap' : 'longgar')}</svg>`;
+
+function pelanHariIni() {
+  const hari = kunciHari();
+  let p = storan.baca('pelan', {});
+  const wujud = t => (t.ids ?? []).every(id => bank.some(q => q.id === id)) && (!t.bab || cariBab(t.bab)) && (t.jenis !== 'kertas2' || cariBab(t.bab).kertas2.some(k => k.id === t.id));
+  if (p.hari !== hari || !Array.isArray(p.tugas) || !p.tugas.every(wujud)) storan.tulis('pelan', p = { hari, tugas: binaPelan(kemajuan, semuaBab, bab.id, storan.baca('esei', {})) });
+  return p;
+}
+function siapTugas(padan) {
+  const p = pelanHariIni();
+  if (p.tugas.some(t => !t.siap && padan(t))) storan.tulis('pelan', { ...p, tugas: p.tugas.map(t => padan(t) ? { ...t, siap: true } : t) });
+}
+function huraiTugas(t) {
+  const b = t.bab && cariBab(t.bab);
+  if (t.jenis === 'ulang') return [`Ulang ${t.ids.length} soalan`, 'Benang longgar yang tiba tarikh ulangannya'];
+  if (t.jenis === 'nota') return [`Baca nota ${namaBab(b)}`, b.tajuk];
+  if (t.jenis === 'kertas2') return ['Tulis satu struktur, bahagian (a)', `${namaBab(b)}: ${b.kertas2.find(k => k.id === t.id).tajuk}`];
+  return [`Jawab ${t.ids.length} soalan subtopik ${t.sub}`, `${namaBab(b)}: ${b.nota.find(n => n.sub === t.sub).tajuk}${t.peratus === null ? '' : `, ${t.peratus}% betul`}`];
+}
+function pelan() {
+  const { tugas } = pelanHariIni(), siap = tugas.filter(t => t.siap).length;
+  const baki = tugas.reduce((n, t) => n + (t.siap ? 0 : t.minit), 0), lemah = tugas.find(t => t.jenis === 'latih' && t.peratus !== null);
+  return `<section class="jalur warna" id="pelan"><div class="atas"><h2>Pelan hari ini</h2><span role="status">${siap} daripada ${tugas.length} siap</span></div>
+<p>${siap === tugas.length ? 'Pelan hari ini sudah siap. Pelan baharu menunggu anda esok.' : lemah ? `Baki kira-kira ${baki} minit. Fokus hari ini ialah subtopik ${lemah.sub}, yang paling lemah setakat ini.` : `Baki kira-kira ${baki} minit. Pelan akan menyasarkan subtopik lemah selepas anda menjawab beberapa soalan.`}</p>
+<ul class="tugas">${tugas.map((t, i) => { const [nama, sebab] = huraiTugas(t); return `<li><button data-aksi="tugas" data-i="${i}" class="${t.siap ? 'siap' : ''}">${ikonTugas(t.siap)}<span><b>${esc(nama)}</b><span class="kecil">${esc(sebab)}</span></span><span>${t.siap ? 'Siap' : t.minit + ' min'}</span></button></li>`; }).join('')}</ul></section>`;
+}
+const ikonTugas = siap => `<svg class="ikon-motif" viewBox="0 0 40 40" aria-hidden="true">${motif(20, 20, 1.3, siap ? 'siap' : 'kosong')}</svg>`;
 
 function utama() {
   const ulang = perluUlang(kemajuan, bank).length;
@@ -38,17 +62,17 @@ function utama() {
   const lemah = ada.filter(([, s]) => s.peratus < 80).sort((a, b) => a[1].peratus - b[1].peratus)[0]?.[0];
   const sambung = sesi && `<a class="btn utama" href="#${sesi.jenis === 'percubaan' ? 'percubaan' : 'latih'}">Sambung ${sesi.jenis === 'percubaan' ? 'percubaan' : 'latih tubi'}</a>`;
   const cuba = storan.baca('percubaan', []);
-  return `<section class="hero jalur"><div><h1>Setiap jawapan ada halaman buku teksnya</h1>
-<p>Baca nota, jawab soalan, kemudian ulang yang salah sehingga betul. ${semuaBab.length} bab sudah tersedia dengan ${bank.length} soalan objektif.</p>
-${pilihBab()}
+  const k = kain();
+  return `<section class="hero jalur">${k.svg}<div><p class="lokasi">${namaBab(bab)}</p><h1>${esc(bab.tajuk)}</h1>
+<p>${k.siap + k.longgar ? `${k.siap} daripada ${k.n} motif sudah ditenun${k.longgar ? `, ${k.longgar} benang longgar perlu diulang` : ''}.` : `Setiap jawapan betul menenun satu motif emas. Kain bab ini ada ${k.n} motif.`}</p>
 <div class="baris">${sambung || (ulang ? `<button class="utama" data-aksi="ulang">Ulang ${ulang} soalan salah</button>` : `<button class="utama" data-aksi="mula10">Jawab 10 soalan</button>`)}
-<a class="btn" href="#nota">Baca nota</a></div></div>
-${gambarBab()}</section>
-<section class="jalur dua"><div><h2>Kekuatan dalam ${namaBab(bab)}</h2>
+<a class="btn" href="#nota">Baca nota</a></div></div></section>
+${pelan()}
+<section class="jalur dua"><div><h2>Kekuatan mengikut subtopik</h2>${pilihBab()}
 ${bab.nota.map(n => { const s = p[n.sub]; return `<div class="bar ${n.sub === lemah ? 'lemah' : ''}"><span>${n.sub} ${esc(n.tajuk)}</span><span>${s.dijawab ? s.peratus + '%' : 'Belum cuba'}</span><i><b style="width:${s.peratus ?? 0}%"></b></i></div>`; }).join('')}
 ${lemah ? `<p>Subtopik ${lemah} paling memerlukan latihan.</p><button data-aksi="lemah" data-sub="${lemah}">Latih subtopik ${lemah}</button>` : ada.length ? '' : '<p class="kecil">Peratus muncul selepas anda menjawab soalan.</p>'}</div>
 <div><h2>Percubaan terkini</h2>${cuba.length ? cuba.slice(0, 5).map(c => `<div class="bar"><span>${new Date(c.tarikh).toLocaleDateString('ms-MY', { day: 'numeric', month: 'long', year: 'numeric' })}</span><span>${c.betul}/${c.jumlah}</span><i><b style="width:${c.betul / c.jumlah * 100}%"></b></i></div>`).join('') : `<p>Belum ada percubaan. Kertas ini mempunyai 40 soalan dan mengambil masa 60 minit.</p><a class="btn" href="#percubaan">Lihat percubaan</a>`}</div></section>
-<section class="jalur warna"><h2>Bab dalam silibus</h2><div class="dua">${senarai.tingkatan.map(t => `<div><h3>Tingkatan ${t.nombor}</h3><ul class="babs">${t.bab.map((b, i) => `<li class="${b.fail ? '' : 'tiada'}"><svg class="kecil-medal" viewBox="0 0 100 100" aria-hidden="true">${medal(b.id)}</svg><span><span class="kecil">Bab ${i + 1}</span><br>${esc(b.tajuk)}</span>${b.fail ? `<button data-aksi="bab" data-id="${b.id}" aria-label="Buka ${esc(b.tajuk)}">${ikutBab[b.id].dijawab ? `${ikutBab[b.id].peratus}% betul` : 'Mula'}</button>` : '<span class="kecil">Belum ada</span>'}</li>`).join('')}</ul></div>`).join('')}</div></section>
+<section class="jalur warna"><h2>Koleksi 20 helai</h2><div class="dua">${senarai.tingkatan.map(t => `<div><h3>Tingkatan ${t.nombor}</h3><ul class="babs">${t.bab.map((b, i) => `<li class="${b.fail ? '' : 'tiada'}"><svg class="kecil-medal" viewBox="0 0 100 100" aria-hidden="true">${medal(b.id)}</svg><span><span class="kecil">Bab ${i + 1}</span><br>${esc(b.tajuk)}${b.fail ? `<i class="jalur-kain"><b style="width:${ikutBab[b.id].betul / ikutBab[b.id].jumlah * 100}%"></b></i>` : ''}</span>${b.fail ? `<button data-aksi="bab" data-id="${b.id}" aria-label="Buka ${esc(b.tajuk)}">${ikutBab[b.id].dijawab ? `${ikutBab[b.id].peratus}% betul` : 'Mula'}</button>` : '<span class="kecil">Belum ada</span>'}</li>`).join('')}</ul></div>`).join('')}</div></section>
 <section class="jalur"><h2>Sumber dan semakan</h2>
 <p>Soalan ditulis khas untuk aplikasi ini, bukan soalan sebenar SPM. Fakta dirujuk kepada buku teks Kementerian Pendidikan Malaysia: ${[...new Map(semuaBab.map(b => [b.tingkatan, b.sumber])).values()].map(s => `<cite>${esc(s.nama)}</cite> (${s.tahun})`).join(' dan ')}.</p>
 <p>${(() => { const g = bank.filter(q => statusSoalan(q) === 'guru').length; return g ? `${g} daripada ${bank.length} soalan telah disahkan guru.` : 'Semua soalan berstatus “Ada sumber”. Belum ada yang disahkan guru.'; })()} Aplikasi ini bukan keluaran KPM.</p>
@@ -58,10 +82,10 @@ ${paparAmaran ? `<div class="amaran" role="alert"><p>Semua kemajuan, draf esei d
 }
 
 const ms = b => `<span class="ms">hlm. ${halaman(b)}</span>`;
-const nota = () => `<section class="hero jalur"><div><h1>${esc(bab.tajuk)}</h1>${pilihBab()}</div>${gambarBab(false)}
+const nota = () => `<section class="hero jalur"><div><h1>${esc(bab.tajuk)}</h1>${pilihBab()}</div>${lukisan(bab)}
 <ul class="garis-masa">${bab.garisMasa.map(g => `<li><span>${esc(g.abad)}</span><b>${esc(g.nama)}</b></li>`).join('')}</ul></section>
 <div class="jalur sempit nota">${bab.nota.map(n => `<section><h2>${n.sub} ${esc(n.tajuk)}</h2><ul>${n.poin.map(p => `<li>${esc(p.teks)} ${ms(p.bukti)}</li>`).join('')}</ul><div class="baris"><button data-aksi="lemah" data-sub="${n.sub}">Latih subtopik ${n.sub}</button></div></section>`).join('')}
-<section><h2>Tokoh</h2><ul>${bab.tokoh.map(t => `<li><b>${esc(t.nama)}</b><br>${esc(t.peranan)} ${ms(t.bukti)}</li>`).join('')}</ul></section></div>`;
+<section><h2>Tokoh</h2><ul>${bab.tokoh.map(t => `<li><b>${esc(t.nama)}</b><br>${esc(t.peranan)} ${ms(t.bukti)}</li>`).join('')}</ul></section>${pelanHariIni().tugas.some(t => t.jenis === 'nota' && t.bab === bab.id && !t.siap) ? '<button class="utama" data-aksi="sudahBaca">Saya sudah baca nota ini</button>' : ''}</div>`;
 
 const badan = q => `<h1 class="soalan" id="soalan">${esc(q.soalan)}</h1>${q.pernyataan ? `<ul class="rom">${q.pernyataan.map((p, i) => `<li><b>${ROM[i]}</b><span>${esc(p)}</span></li>`).join('')}</ul>` : ''}`;
 
@@ -69,7 +93,7 @@ function latih() {
   if (latihTamat) {
     const { r, ulang } = latihTamat;
     return `<section class="hero jalur"><div><h1>${r.betul} daripada ${r.jumlah} betul</h1><p>${ulang ? 'Soalan yang salah sudah masuk senarai ulang kaji.' : 'Tiada soalan perlu diulang sekarang.'}</p>
-<div class="baris">${ulang ? `<button class="utama" data-aksi="ulang">Ulang ${ulang} soalan salah</button>` : ''}<button class="${ulang ? '' : 'utama'}" data-aksi="latihBaru">Pilih latihan lain</button></div></div>${gambarBab()}</section>`;
+<div class="baris">${ulang ? `<button class="utama" data-aksi="ulang">Ulang ${ulang} soalan salah</button>` : ''}<button class="${ulang ? '' : 'utama'}" data-aksi="latihBaru">Pilih latihan lain</button></div></div>${kain().svg}</section>`;
   }
   if (sesi?.jenis === 'percubaan') return `<section class="jalur sempit"><h1>Percubaan sedang berjalan</h1><p>Masa percubaan masih dikira. Selesaikan percubaan sebelum membuka latih tubi.</p><a class="btn utama" href="#percubaan">Sambung percubaan</a></section>`;
   if (!sesi) {
@@ -83,12 +107,12 @@ ${pilihBab()}<form id="borang"><fieldset><legend>Subtopik</legend><div class="pi
   }
   const q = sesi.soalan[sesi.i], j = sesi.jawab[q.id], sudah = j !== undefined;
   return `<section class="jalur sempit"><div class="atas"><span>Soalan ${sesi.i + 1} daripada ${sesi.soalan.length}</span><button data-aksi="henti">Tamatkan</button></div>
-<div class="kemaju"><b style="width:${(sesi.i + (sudah ? 1 : 0)) / sesi.soalan.length * 100}%"></b></div>${badan(q)}
+${sesi.soalan.length <= 10 ? `<svg class="benang" viewBox="0 0 ${sesi.soalan.length * 39} 44" style="max-width:${sesi.soalan.length * 60}px" aria-hidden="true">${sesi.soalan.map((x, i) => motif(19.5 + i * 39, 22, 1.1, sesi.jawab[x.id] === undefined ? i === sesi.i ? 'kini' : 'kosong' : sesi.jawab[x.id] === x.jawapan ? 'siap' : 'longgar')).join('')}</svg>` : `<div class="kemaju"><b style="width:${(sesi.i + (sudah ? 1 : 0)) / sesi.soalan.length * 100}%"></b></div>`}${badan(q)}
 <div class="opsyen" role="group" aria-labelledby="soalan">${q.pilihan.map((p, i) => `<button data-aksi="jawab" data-i="${i}" ${sudah ? 'disabled' : ''} class="${sudah ? i === q.jawapan ? 'betul' : i === j ? 'salah' : '' : ''}"><b>${HURUF[i]}</b><span>${esc(p)}</span><span>${sudah ? i === q.jawapan ? 'Betul' : i === j ? 'Pilihan anda' : '' : ''}</span></button>`).join('')}</div>
-${sudah ? `<div class="huraian" role="status">${capSumber(q.bukti[0]?.ms ?? '–')}<div><h3>${j === q.jawapan ? 'Betul' : 'Belum tepat'}</h3><p>${esc(q.huraian)}</p>${sumberTeks(q)}</div></div>
-<div class="baris"><button class="utama" id="terus" data-aksi="seterus">${sesi.i + 1 < sesi.soalan.length ? 'Soalan seterusnya' : 'Lihat keputusan'}</button></div>` : ''}</section>`;
+${sudah ? `<div class="huraian" role="status">${ikonMotif(j === q.jawapan)}<div><h3>${j === q.jawapan ? 'Betul' : 'Belum tepat'}</h3><p>${esc(q.huraian)}</p>${sumberTeks(q)}</div></div>
+<div class="baris"><button class="utama" id="terus" data-aksi="seterus">${sesi.i + 1 < sesi.soalan.length ? 'Soalan seterusnya' : 'Lihat keputusan'}</button>${j === q.jawapan ? (sesi.teka ?? []).includes(q.id) ? '<span class="kecil" role="status">Soalan ini akan diulang esok.</span>' : '<button data-aksi="teka">Saya meneka, ulang esok</button>' : ''}</div>` : ''}</section>`;
 }
-const sumberTeks = q => `<p class="kecil">${namaBab(cariBab(q.bab))}. Buku teks hlm. ${halaman(q.bukti)}. ${STATUS[statusSoalan(q)]}.${q.jenis === 'tafsiran' ? ' Jawapan ini ialah tafsiran berdasarkan fakta di halaman tersebut.' : ''}</p>`;
+const sumberTeks = q => `<p class="kecil">${namaBab(cariBab(q.bab))}. Buku teks hlm. ${halaman(q.bukti)}. ${STATUS[statusSoalan(q)]}.${q.jenis === 'tafsiran' ? ' Jawapan ini ialah tafsiran berdasarkan fakta di halaman tersebut.' : ''}</p>`;
 
 const masa = () => { const s = Math.max(0, Math.ceil((sesi.tamat - Date.now()) / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 function percubaan() {
@@ -166,14 +190,15 @@ function kiraPilihan() {
   document.getElementById('kira').textContent = s.length ? `${Math.min(n, s.length)} soalan` : 'Tiada soalan untuk pilihan ini. Tukar aras atau subtopik.';
   b.querySelector('button').disabled = !s.length;
 }
-function mulaLatih(soalan) {
+function mulaLatih(soalan, tugas) {
   if (sesi?.jenis === 'percubaan') { pergi('percubaan'); return; }
   latihTamat = null;
-  if (soalan.length) simpanSesi({ jenis: 'latih', i: 0, jawab: {}, soalan: soalan.map(q => sediaSoalan(q)) });
+  if (soalan.length) simpanSesi({ jenis: 'latih', tugas, i: 0, jawab: {}, soalan: soalan.map(q => sediaSoalan(q)) });
   pergi('latih');
 }
 function tamatLatih() {
   const dijawab = sesi.soalan.filter(q => sesi.jawab[q.id] !== undefined);
+  if (sesi.tugas && dijawab.length === sesi.soalan.length) siapTugas(t => t.jenis === sesi.tugas);
   if (dijawab.length) latihTamat = { r: kiraMarkah(dijawab, sesi.jawab), ulang: perluUlang(kemajuan, bank).length };
   simpanSesi(null);
   lukis('atas');
@@ -193,6 +218,20 @@ const AKSI = {
   lemah: b => mulaLatih(kocok(bab.soalan.filter(q => q.sub === b.dataset.sub)).slice(0, 10)),
   ulang: () => mulaLatih(perluUlang(kemajuan, bank)),
   bab: b => { tukarBab(b.dataset.id); lukis('atas'); },
+  tugas: b => {
+    const t = pelanHariIni().tugas[+b.dataset.i];
+    if (t.bab) tukarBab(t.bab);
+    if (t.jenis === 'nota') pergi('nota');
+    else if (t.jenis === 'kertas2') { kertasId = t.id; pergi('kertas2'); }
+    else mulaLatih(t.ids.map(id => bank.find(q => q.id === id)), t.jenis);
+  },
+  sudahBaca: () => { siapTugas(t => t.jenis === 'nota'); pergi('utama'); },
+  teka: () => {
+    const { id } = sesi.soalan[sesi.i];
+    storan.tulis('kemajuan', kemajuan = tandaTeka(kemajuan, id));
+    simpanSesi({ ...sesi, teka: [...(sesi.teka ?? []), id] });
+    lukis('#terus');
+  },
   latihBaru: () => { latihTamat = null; lukis('atas'); },
   jawab: b => {
     const q = sesi.soalan[sesi.i], i = +b.dataset.i;
@@ -216,10 +255,10 @@ const AKSI = {
   hantarYa: () => { tamatPercubaan(); lukis('atas'); },
   padam: () => { paparAmaran = true; lukis('.amaran button:last-child'); },
   padamTidak: () => { paparAmaran = false; lukis('[data-aksi="hantar"],[data-aksi="padam"]'); },
-  padamYa: () => { ['kemajuan', 'sesi', 'esei', 'percubaan', 'bab'].forEach(storan.padam); kemajuan = {}; sesi = hasil = latihTamat = null; paparAmaran = false; lukis('atas'); },
+  padamYa: () => { ['kemajuan', 'sesi', 'esei', 'percubaan', 'bab', 'pelan'].forEach(storan.padam); kemajuan = {}; sesi = hasil = latihTamat = null; paparAmaran = false; lukis('atas'); },
   bukaEsei: b => { kertasId = b.dataset.id; lukis('atas'); },
   tutupEsei: () => { kertasId = null; lukis('atas'); },
-  skema: () => { ubahEsei(d => { d.buka = true; }); lukis('.skema input'); },
+  skema: () => { ubahEsei(d => { d.buka = true; }); siapTugas(t => t.jenis === 'kertas2' && t.id === kertasId); lukis('.skema input'); },
 };
 
 app.addEventListener('click', e => { const b = e.target.closest('[data-aksi]'); if (b && !b.disabled) AKSI[b.dataset.aksi](b); });

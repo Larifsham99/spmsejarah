@@ -93,3 +93,45 @@ test('pencapaian boleh dikumpul mengikut kunci lain supaya 2.1 T4 dan 2.1 T5 tid
   const p = e.pencapaian(k, dua, x => x.bab);
   assert.deepEqual([p['t4-b02'].peratus, p['t5-b02'].peratus], [100, null]);
 });
+const babUji = (id, n = 6) => ({ id, nota: [{ sub: '1.1' }, { sub: '1.2' }], kertas2: [{ id: id + '-a1', bahagian: 'A' }, { id: id + '-b1', bahagian: 'B' }],
+  soalan: ['1.1', '1.2'].flatMap(sub => [...Array(n)].map((_, i) => q(`${id}/${sub}/${i}`, 'rendah', { sub, bab: id }))) });
+test('pelan murid baharu: nota, soalan bab pilihan, kemudian struktur', () => {
+  const dua = [babUji('a'), babUji('b')];
+  const t = e.binaPelan({}, dua, 'b', {}, 0);
+  assert.deepEqual(t.map(x => x.jenis), ['nota', 'latih', 'kertas2']);
+  assert.ok(t.every(x => x.bab === 'b' && !x.siap));
+  assert.equal(t[1].sub, '1.1');
+  assert.equal(t[1].ids.length, 6);
+  assert.equal(t[2].id, 'b-a1');
+});
+test('pelan memilih ulangan dan subtopik paling lemah, bukan bab pilihan', () => {
+  const dua = [babUji('a', 12), babUji('b')];
+  let k = {};
+  for (let i = 0; i < 8; i++) k = e.catatJawapan(k, 'a/1.2/' + i, i < 1, 0);
+  k = e.catatJawapan(k, 'b/1.1/0', false, 0); // satu jawapan sahaja tidak cukup untuk menilai
+  const t = e.binaPelan(k, dua, 'b', { 'a-a1': { buka: true } }, 1);
+  assert.deepEqual(t.map(x => x.jenis), ['ulang', 'latih', 'kertas2']);
+  assert.equal(t[0].ids.length, 5);
+  assert.deepEqual([t[1].bab, t[1].sub, t[1].ids.length, t[1].peratus], ['a', '1.2', 10, 13]);
+  assert.ok(['8', '9', '10', '11'].every(n => t[1].ids.includes('a/1.2/' + n)), 'soalan belum dijawab didahulukan');
+  assert.equal(t[2].id, 'b-a1');
+});
+test('pelan masih wujud apabila semua sudah dikuasai', () => {
+  const satu = [babUji('a')];
+  let k = {};
+  satu[0].soalan.forEach(s => { k = e.catatJawapan(k, s.id, true, 0); });
+  const t = e.binaPelan(k, satu, 'a', { 'a-a1': { buka: true } }, 1);
+  assert.equal(t.find(x => x.jenis === 'latih').ids.length, 6);
+  assert.equal(t.find(x => x.jenis === 'kertas2').id, 'a-a1');
+});
+test('tekaan betul diulang esok tanpa mengubah rekod betul', () => {
+  const k = e.tandaTeka(e.catatJawapan({}, 'r0', true, 0), 'r0', 0);
+  assert.equal(k.r0.akhir, true);
+  assert.equal(e.perluUlang(k, bank, HARI - 1).length, 0);
+  assert.equal(e.perluUlang(k, bank, HARI).length, 1);
+  assert.deepEqual(e.tandaTeka({}, 'tiada', 0), {});
+});
+test('kunci hari menggunakan tarikh tempatan', () => {
+  assert.equal(e.kunciHari(new Date(2026, 0, 5, 0, 1)), '2026-01-05');
+  assert.notEqual(e.kunciHari(new Date(2026, 0, 5, 23, 59)), e.kunciHari(new Date(2026, 0, 6, 0, 0)));
+});

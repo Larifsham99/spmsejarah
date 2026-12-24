@@ -70,3 +70,37 @@ export function pencapaian(kemajuan, bank, kunci = q => q.sub) {
   }
   return h;
 }
+
+// Jawapan betul yang diteka: rekod kekal betul, tetapi soalan diulang esok.
+export function tandaTeka(kemajuan, id, kini = Date.now()) {
+  const k = kemajuan[id];
+  return k ? { ...kemajuan, [id]: { ...k, ulang: { kotak: 1, bila: kini + JEDA[1] * HARI } } } : kemajuan;
+}
+
+export const kunciHari = (d = new Date()) =>
+  [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('-');
+
+// Pelan harian kira-kira 20 minit: ulangan (atau nota), subtopik sasaran, satu struktur Kertas 2.
+export function binaPelan(kemajuan, semuaBab, babPilihan, esei = {}, kini = Date.now()) {
+  const subtopik = semuaBab.flatMap(b => {
+    const p = pencapaian(kemajuan, b.soalan);
+    return b.nota.map(n => ({ bab: b.id, sub: n.sub, ...p[n.sub] })).filter(s => s.jumlah);
+  });
+  const lemah = subtopik.filter(s => s.dijawab >= 3 && s.peratus < 80).sort((a, b) => a.peratus - b.peratus)[0];
+  const belum = s => s.dijawab < s.jumlah;
+  const sasaran = lemah ?? subtopik.find(s => s.bab === babPilihan && belum(s)) ?? subtopik.find(belum)
+    ?? subtopik.find(s => s.bab === babPilihan) ?? subtopik[0];
+  const ulang = perluUlang(kemajuan, semuaBab.flatMap(b => b.soalan), kini).slice(0, 5).map(q => q.id);
+  // Belum dijawab dahulu, kemudian yang salah, kemudian yang sudah betul. Yang sudah ada dalam ulangan di belakang sekali.
+  const utama = q => (ulang.includes(q.id) ? 3 : 0) + (!kemajuan[q.id] ? 0 : kemajuan[q.id].akhir ? 2 : 1);
+  const ids = semuaBab.find(b => b.id === sasaran.bab).soalan.filter(q => q.sub === sasaran.sub)
+    .sort((a, b) => utama(a) - utama(b)).slice(0, 10).map(q => q.id);
+  const giliran = [...semuaBab].sort((a, b) => (b.id === sasaran.bab) - (a.id === sasaran.bab) || (b.id === babPilihan) - (a.id === babPilihan))
+    .flatMap(b => b.kertas2.filter(k => k.bahagian === 'A').map(k => ({ bab: b.id, id: k.id })));
+  const k2 = giliran.find(k => !esei[k.id]?.buka) ?? giliran[0];
+  return [
+    ulang.length ? { jenis: 'ulang', ids: ulang, minit: 5 } : { jenis: 'nota', bab: sasaran.bab, minit: 5 },
+    { jenis: 'latih', bab: sasaran.bab, sub: sasaran.sub, ids, peratus: lemah ? sasaran.peratus : null, minit: 10 },
+    ...(k2 ? [{ jenis: 'kertas2', ...k2, minit: 5 }] : []),
+  ].map(t => ({ ...t, siap: false }));
+}
