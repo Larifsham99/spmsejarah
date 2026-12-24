@@ -2,7 +2,7 @@
 
 Aplikasi web untuk calon SPM Sejarah (1249): nota, latih tubi Kertas 1, latihan Kertas 2, percubaan bermasa dan ulang kaji soalan salah. Tiada log masuk; kemajuan disimpan dalam pelayar pengguna.
 
-**Kandungan sekarang:** Bab 1 hingga 5 bagi Tingkatan 4 dan Tingkatan 5. Semuanya 416 soalan objektif, 20 struktur dan 20 esei.
+**Kandungan sekarang:** Bab 1 hingga 7 bagi Tingkatan 4 dan Tingkatan 5. Semuanya 576 soalan objektif, 28 struktur dan 28 esei.
 
 ## Jalankan
 
@@ -35,10 +35,10 @@ npm test
 ```
 
 ```bash
-npm run semak -- --t4 buku-teks-t4.pdf --t5 buku-teks-t5-jilid-1.pdf
+npm run semak -- --t4 buku-teks-t4.pdf --t5 buku-teks-t5-jilid-1.pdf --t5b buku-teks-t5-jilid-2.pdf
 ```
 
-Arahan kedua memerlukan `pdftotext`. Ia membuktikan setiap petikan bukti wujud pada halaman yang dinyatakan. Buku teks ialah hak cipta KPM dan tidak disimpan dalam repo ini.
+Arahan kedua memerlukan `pdftotext`. Ia membuktikan setiap petikan bukti wujud pada halaman yang dinyatakan. PDF Tingkatan 5 terbahagi kepada dua jilid (hlm. 1–113 dan hlm. 114 ke atas); bab yang jilidnya tidak diberi dilaporkan sebagai “bukti tidak disemak”. Buku teks ialah hak cipta KPM dan tidak disimpan dalam repo ini.
 
 `npm run pelayar` menguji aliran penuh dalam Chromium (perlu Playwright).
 
@@ -56,3 +56,7 @@ Perkara yang berikut sengaja tidak disoal:
 - Tingkatan 4, hlm. 28 menulis 1899 bagi Perisytiharan Kemerdekaan Filipina, sedangkan tarikh yang lazim diterima ialah 12 Jun 1898.
 - Tingkatan 4, hlm. 58 (kapsyen gambar) menulis 1939 bagi pendudukan semula Rhineland, sedangkan tahun yang lazim diterima ialah 1936.
 - Tingkatan 4, hlm. 103 menyenaraikan Frederick Weld dan Cecil Clementi Smith sebagai penentang Malayan Union (1946), sedangkan kedua-duanya telah meninggal dunia masing-masing pada tahun 1891 dan 1916 (Wikipedia).
+- Tingkatan 4, hlm. 153 menyatakan Special Constables ditubuhkan pada tahun 1948 semasa Rancangan Briggs dilaksanakan, tetapi hlm. 157 menyatakan rancangan itu dilancarkan pada tahun 1950.
+- Tingkatan 4, hlm. 186 menyatakan PUTERA dan AMCJA bergabung pada Disember 1947, tetapi hlm. 130 menceritakan tindakan bersama mereka pada Julai 1947.
+- Tingkatan 4, hlm. 186 menulis Februari 1954 bagi Persidangan Kebangsaan, tetapi hlm. 191 menulis 1953.
+- Tingkatan 5, hlm. 142 menulis 1 Januari 1973 bagi penubuhan Barisan Nasional, sedangkan Wikipedia menulis 1 Jun 1974.

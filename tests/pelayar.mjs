@@ -11,7 +11,7 @@ const pelayan = createServer(async (q, r) => {
   try { const d = await readFile(new URL(f, akar)); r.writeHead(200, { 'content-type': JENIS[f.split('.').pop()] }); r.end(d); } catch { r.writeHead(404); r.end(); }
 }).listen(0);
 const asas = `http://localhost:${pelayan.address().port}/`;
-const bank = (await Promise.all(['t4-b01', 't4-b02', 't4-b03', 't4-b04', 't4-b05', 't5-b01', 't5-b02', 't5-b03', 't5-b04', 't5-b05'].map(async f => JSON.parse(await readFile(new URL(`data/${f}.json`, akar))).soalan))).flat();
+const bank = (await Promise.all(['t4-b01', 't4-b02', 't4-b03', 't4-b04', 't4-b05', 't4-b06', 't4-b07', 't5-b01', 't5-b02', 't5-b03', 't5-b04', 't5-b05', 't5-b06', 't5-b07'].map(async f => JSON.parse(await readFile(new URL(`data/${f}.json`, akar))).soalan))).flat();
 const pelayar = await chromium.launch();
 const buka = async (pilihan = {}) => {
   const k = await pelayar.newContext({ viewport: { width: 390, height: 844 }, ...pilihan });

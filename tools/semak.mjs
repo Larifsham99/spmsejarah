@@ -1,6 +1,6 @@
 // Semak kandungan bab.
 //   node tools/semak.mjs                      struktur sahaja
-//   node tools/semak.mjs --t4 buku4.pdf --t5 buku5-jilid1.pdf
+//   node tools/semak.mjs --t4 buku4.pdf --t5 buku5-jilid1.pdf --t5b buku5-jilid2.pdf
 //                                             juga buktikan setiap petikan ada pada halamannya (perlu pdftotext)
 import { readFileSync, readdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -49,29 +49,39 @@ export function semakBukti(d, halaman) {
   return { jumlah: semua.length, salah };
 }
 
-// Beza antara nombor muka surat bercetak dengan indeks halaman PDF, bagi salinan yang disemak.
-const ANJAKAN = { 4: 7, 5: 9 };
-function bukaBuku(fail, tingkatan) {
+// Salinan yang disemak. anjakan = indeks halaman PDF tolak nombor muka surat bercetak.
+// Buku Tingkatan 5 terbahagi kepada dua fail: hlm. 1–113 dan hlm. 114 ke atas.
+export const JILID = {
+  '--t4': { tingkatan: 4, dari: 1, hingga: Infinity, anjakan: 7 },
+  '--t5': { tingkatan: 5, dari: 1, hingga: 113, anjakan: 9 },
+  '--t5b': { tingkatan: 5, dari: 114, hingga: Infinity, anjakan: -114 },
+};
+export const pilihanUntuk = (tingkatan, ms) =>
+  Object.keys(JILID).find(k => JILID[k].tingkatan === tingkatan && ms >= JILID[k].dari && ms <= JILID[k].hingga);
+function bukaBuku(fail) {
   // Dua susunan teks, kerana kotak tepi boleh memecahkan ayat dalam salah satunya.
   const baca = mod => execFileSync('pdftotext', [mod, fail, '-'], { maxBuffer: 1 << 28 }).toString().split('\f');
-  const a = baca('-layout'), b = baca('-raw'), n = ANJAKAN[tingkatan];
-  return ms => `${a[ms + n]}\n@@\n${b[ms + n]}`;
+  const a = baca('-layout'), b = baca('-raw');
+  return i => `${a[i] ?? ''}\n@@\n${b[i] ?? ''}`;
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const buku = {};
-  for (const t of [4, 5]) {
-    const i = process.argv.indexOf(`--t${t}`);
-    if (i > 0) buku[t] = bukaBuku(process.argv[i + 1], t);
+  for (const k of Object.keys(JILID)) {
+    const i = process.argv.indexOf(k);
+    if (i > 0) buku[k] = bukaBuku(process.argv[i + 1]);
   }
   const dir = new URL('../data/', import.meta.url);
   let gagal = 0;
   for (const f of readdirSync(dir).filter(f => /^t[45]-b\d+\.json$/.test(f))) {
     const d = JSON.parse(readFileSync(new URL(f, dir)));
     const r = semakStruktur(d);
-    let nota = 'bukti tidak disemak (beri --t4 atau --t5)';
-    if (buku[d.tingkatan]) {
-      const b = semakBukti(d, buku[d.tingkatan]);
+    // Jilid yang diperlukan tetapi tidak diberi dilaporkan, bukan dianggap lulus.
+    const perlu = [...new Set(JSON.stringify(d).match(/"ms":\d+/g).map(x => pilihanUntuk(d.tingkatan, +x.slice(5))))];
+    const tiada = perlu.filter(k => !buku[k]);
+    let nota = `bukti tidak disemak (beri ${tiada.join(' dan ')})`;
+    if (!tiada.length) {
+      const b = semakBukti(d, ms => { const k = pilihanUntuk(d.tingkatan, ms); return buku[k](ms + JILID[k].anjakan); });
       r.push(...b.salah);
       nota = `${b.jumlah - b.salah.length}/${b.jumlah} petikan bukti ditemui`;
     }

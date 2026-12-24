@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { semakStruktur, semakBukti } from '../tools/semak.mjs';
+import { semakStruktur, semakBukti, pilihanUntuk } from '../tools/semak.mjs';
 
 const bab = () => JSON.parse(readFileSync(new URL('../data/t4-b01.json', import.meta.url)));
 
@@ -51,3 +51,9 @@ test('jawapan betul tidak boleh diteka kerana ia pilihan yang paling panjang', (
   });
   assert.deepEqual(nyata.map(x => x.id), []);
 }));
+
+test('halaman Tingkatan 5 disemak dalam jilid yang betul', () => {
+  assert.equal(pilihanUntuk(4, 146), '--t4');
+  assert.equal(pilihanUntuk(5, 113), '--t5');
+  assert.equal(pilihanUntuk(5, 114), '--t5b');
+});

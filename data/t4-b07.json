@@ -1,0 +1,1751 @@
+{
+ "id": "t4-b07",
+ "tingkatan": 4,
+ "bab": 7,
+ "tajuk": "Usaha ke Arah Kemerdekaan",
+ "sumber": {
+  "nama": "Sejarah Tingkatan 4 (KSSM)",
+  "penulis": "Ridzuan bin Hasan, Sharifah Afidah binti Syed Hamid, Muslimin bin Fadzil, Subramaniam a/l Raman",
+  "penerbit": "Dewan Bahasa dan Pustaka untuk Kementerian Pendidikan Malaysia",
+  "tahun": 2019,
+  "isbn": "978-983-49-2517-8",
+  "url": "https://ecentral.my/buku-teks-sejarah-tingkatan-4/"
+ },
+ "garisMasa": [
+  {
+   "nama": "CLC ditubuhkan",
+   "abad": "Januari 1949",
+   "bukti": [
+    {
+     "ms": 174,
+     "petikan": "pada Januari 1949 yang menghimpunkan"
+    }
+   ]
+  },
+  {
+   "nama": "Sistem Ahli dilaksanakan",
+   "abad": "April 1951",
+   "bukti": [
+    {
+     "ms": 178,
+     "petikan": "pada bulan April 1951"
+    }
+   ]
+  },
+  {
+   "nama": "Ordinan Pelajaran 1952",
+   "abad": "1952",
+   "bukti": [
+    {
+     "ms": 181,
+     "petikan": "Ordinan Pelajaran 1952 ialah undang-undang"
+    }
+   ]
+  },
+  {
+   "nama": "Konvensyen Kebangsaan",
+   "abad": "Ogos 1954",
+   "bukti": [
+    {
+     "ms": 187,
+     "petikan": "diadakan pada bulan Ogos 1954"
+    }
+   ]
+  },
+  {
+   "nama": "Parti Perikatan dibentuk",
+   "abad": "Oktober 1954",
+   "bukti": [
+    {
+     "ms": 187,
+     "petikan": "Pada bulan Oktober 1954, MIC menyertai"
+    }
+   ]
+  },
+  {
+   "nama": "Penyata Jawatankuasa Pelajaran 1956",
+   "abad": "1956",
+   "bukti": [
+    {
+     "ms": 183,
+     "petikan": "Penyata Jawatankuasa Pelajaran 1956 merupakan asas"
+    }
+   ]
+  }
+ ],
+ "tokoh": [
+  {
+   "nama": "Ibrahim Haji Yaakob",
+   "peranan": "Pemimpin KMM yang memperjuangkan Melayu Raya.",
+   "bukti": [
+    {
+     "ms": 172,
+     "petikan": "(KMM) pimpinan Ibrahim Haji Yaakob"
+    }
+   ]
+  },
+  {
+   "nama": "Dato’ Onn Jaafar",
+   "peranan": "Pemimpin UMNO, pengasas IMP dan Ahli Hal Ehwal Dalam Negeri.",
+   "bukti": [
+    {
+     "ms": 173,
+     "petikan": "Onn Jaafar mengasaskan penubuhan"
+    }
+   ]
+  },
+  {
+   "nama": "E.E.C. Thuraisingham",
+   "peranan": "Pengerusi CLC dan Ahli Pelajaran.",
+   "bukti": [
+    {
+     "ms": 175,
+     "petikan": "E.E.C. Thuraisingham (wakil orang Ceylon)"
+    }
+   ]
+  },
+  {
+   "nama": "Tan Cheng Lock",
+   "peranan": "Pemimpin MCA.",
+   "bukti": [
+    {
+     "ms": 173,
+     "petikan": "Tan Cheng Lock yang memimpin Malayan Chinese Association"
+    }
+   ]
+  },
+  {
+   "nama": "John Thivy",
+   "peranan": "Pengasas MIC.",
+   "bukti": [
+    {
+     "ms": 173,
+     "petikan": "diasaskan oleh John Thivy"
+    }
+   ]
+  },
+  {
+   "nama": "Dato’ Abdul Razak Hussein",
+   "peranan": "Menteri Pelajaran yang menghasilkan Penyata Razak 1956.",
+   "bukti": [
+    {
+     "ms": 183,
+     "petikan": "Dato’ Abdul Razak Hussein selaku Menteri Pelajaran"
+    }
+   ]
+  }
+ ],
+ "nota": [
+  {
+   "sub": "7.1",
+   "tajuk": "Latar belakang idea negara merdeka",
+   "poin": [
+    {
+     "teks": "KMM dan PKMM: Melayu Raya.",
+     "bukti": [
+      {
+       "ms": 172,
+       "petikan": "kemerdekaan melalui konsep Melayu Raya"
+      }
+     ]
+    },
+    {
+     "teks": "UMNO: daripada “Hidup Melayu” kepada “Merdeka” melalui rundingan.",
+     "bukti": [
+      {
+       "ms": 172,
+       "petikan": "slogan UMNO diubah kepada"
+      }
+     ]
+    },
+    {
+     "teks": "Hizbul Muslimin dan PAS: idea negara Islam.",
+     "bukti": [
+      {
+       "ms": 173,
+       "petikan": "Idea negara Islam telah diteruskan melalui"
+      }
+     ]
+    },
+    {
+     "teks": "IMP: Tanah Melayu untuk Malayan.",
+     "bukti": [
+      {
+       "ms": 173,
+       "petikan": "Independence of Malayan Party (IMP)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "7.2",
+   "tajuk": "Jawatankuasa Hubungan Antara Kaum",
+   "poin": [
+    {
+     "teks": "Ditubuhkan pada Januari 1949 untuk mengkaji hubungan kaum.",
+     "bukti": [
+      {
+       "ms": 174,
+       "petikan": "Mengkaji hubungan kaum secara mendalam"
+      }
+     ]
+    },
+    {
+     "teks": "Isu: politik, kedudukan istimewa, ekonomi, kewarganegaraan, pendidikan.",
+     "bukti": [
+      {
+       "ms": 176,
+       "petikan": "Antara isu tersebut termasuklah politik, kedudukan istimewa"
+      }
+     ]
+    },
+    {
+     "teks": "Kesan: pilihan raya berperingkat, RIDA dan kelonggaran kewarganegaraan.",
+     "bukti": [
+      {
+       "ms": 177,
+       "petikan": "(RIDA) pada tahun 1950 merupakan tuntutan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "7.3",
+   "tajuk": "Sistem Ahli",
+   "poin": [
+    {
+     "teks": "Cadangan Dato’ Onn Jaafar yang selari dengan dasar British.",
+     "bukti": [
+      {
+       "ms": 178,
+       "petikan": "Cadangan beliau yang selari dengan dasar British"
+      }
+     ]
+    },
+    {
+     "teks": "Ahli bertaraf menteri dan dilantik oleh Pesuruhjaya Tinggi.",
+     "bukti": [
+      {
+       "ms": 179,
+       "petikan": "Ahli bertaraf"
+      }
+     ]
+    },
+    {
+     "teks": "Melatih orang tempatan ke arah berkerajaan sendiri.",
+     "bukti": [
+      {
+       "ms": 179,
+       "petikan": "Menyediakan asas penting untuk melatih orang tempatan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "7.4",
+   "tajuk": "Sistem Pendidikan Kebangsaan",
+   "poin": [
+    {
+     "teks": "Laporan Barnes (Melayu) dan Fenn-Wu (Cina) pada tahun 1951.",
+     "bukti": [
+      {
+       "ms": 180,
+       "petikan": "Mengkaji pendidikan Cina"
+      }
+     ]
+    },
+    {
+     "teks": "Ordinan Pelajaran 1952 ditentang oleh semua kaum.",
+     "bukti": [
+      {
+       "ms": 181,
+       "petikan": "mendapat tentangan daripada semua kaum"
+      }
+     ]
+    },
+    {
+     "teks": "Laporan Woodhead 1955 untuk Sarawak dan Sabah.",
+     "bukti": [
+      {
+       "ms": 182,
+       "petikan": "E.W. Woodhead, Ketua Pegawai Pelajaran dari Britain"
+      }
+     ]
+    },
+    {
+     "teks": "Penyata Jawatankuasa Pelajaran 1956 menjadi asas pendidikan kebangsaan.",
+     "bukti": [
+      {
+       "ms": 183,
+       "petikan": "kepada pembentukan sistem pendidikan kebangsaan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "7.5",
+   "tajuk": "Penubuhan parti politik",
+   "poin": [
+    {
+     "teks": "Banyak parti lahir daripada semangat nasionalisme.",
+     "bukti": [
+      {
+       "ms": 184,
+       "petikan": "kerana perkembangan nasionalisme"
+      }
+     ]
+    },
+    {
+     "teks": "Kerjasama: PUTERA-AMCJA, Persidangan Kebangsaan dan Konvensyen Kebangsaan.",
+     "bukti": [
+      {
+       "ms": 186,
+       "petikan": "perintis untuk memupuk kerjasama politik"
+      }
+     ]
+    },
+    {
+     "teks": "Parti Perikatan: UMNO, MCA dan MIC.",
+     "bukti": [
+      {
+       "ms": 187,
+       "petikan": "UMNO dan MCA membentuk Parti Perikatan"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soalan": [
+  {
+   "id": "t4b07-01",
+   "sub": "7.1",
+   "aras": "rendah",
+   "soalan": "Siapakah pemimpin Kesatuan Melayu Muda (KMM)?",
+   "pilihan": [
+    "Ibrahim Haji Yaakob",
+    "Dato’ Onn Jaafar",
+    "Tunku Abdul Rahman",
+    "Abu Bakar al-Baqir"
+   ],
+   "jawapan": 0,
+   "huraian": "KMM memperjuangkan kemerdekaan melalui konsep Melayu Raya.",
+   "bukti": [
+    {
+     "ms": 172,
+     "petikan": "(KMM) pimpinan Ibrahim Haji Yaakob"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-02",
+   "sub": "7.1",
+   "aras": "rendah",
+   "soalan": "Apakah slogan dalam risalah Testament Politik API?",
+   "pilihan": [
+    "Merdeka dengan Darah",
+    "Hidup Melayu",
+    "Bahasa Jiwa Bangsa",
+    "Malaysia Boleh"
+   ],
+   "jawapan": 0,
+   "huraian": "API dipimpin oleh Ahmad Boestamam dan kemudiannya diharamkan oleh British.",
+   "bukti": [
+    {
+     "ms": 172,
+     "petikan": "Merdeka dengan Darah"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-03",
+   "sub": "7.1",
+   "aras": "rendah",
+   "soalan": "Apakah slogan UMNO yang baharu pada tahun 1951?",
+   "pilihan": [
+    "Merdeka",
+    "Hidup Melayu",
+    "Ganyang Malaysia",
+    "No Cession"
+   ],
+   "jawapan": 0,
+   "huraian": "Slogan asal UMNO ialah “Hidup Melayu”.",
+   "bukti": [
+    {
+     "ms": 172,
+     "petikan": "slogan UMNO diubah kepada"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-04",
+   "sub": "7.1",
+   "aras": "rendah",
+   "soalan": "Siapakah pengasas Malayan Indian Congress (MIC)?",
+   "pilihan": [
+    "John Thivy",
+    "H.S. Lee",
+    "John Eber",
+    "Tan Cheng Lock"
+   ],
+   "jawapan": 0,
+   "huraian": "MIC mahu bekerjasama dengan kaum lain untuk mencapai kemerdekaan.",
+   "bukti": [
+    {
+     "ms": 173,
+     "petikan": "diasaskan oleh John Thivy"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-05",
+   "sub": "7.1",
+   "aras": "rendah",
+   "soalan": "Di manakah perhimpunan yang melahirkan MATA dan Hizbul Muslimin diadakan?",
+   "pilihan": [
+    "Gunung Semanggol, Perak",
+    "Batu Pahat, Johor",
+    "Kampung Baru, Kuala Lumpur",
+    "Alor Setar, Kedah"
+   ],
+   "jawapan": 0,
+   "huraian": "Perhimpunan itu berlangsung di Maahad al-Ehya Assharif.",
+   "bukti": [
+    {
+     "ms": 173,
+     "petikan": "Maahad al-Ehya Assharif, Gunung Semanggol, Perak"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-06",
+   "sub": "7.1",
+   "aras": "rendah",
+   "soalan": "Siapakah yang mengasaskan Independence of Malayan Party (IMP)?",
+   "pilihan": [
+    "Dato’ Onn Jaafar",
+    "Tunku Abdul Rahman",
+    "Ahmad Boestamam",
+    "E.E.C. Thuraisingham"
+   ],
+   "jawapan": 0,
+   "huraian": "IMP membawa idea “Tanah Melayu untuk Malayan”.",
+   "bukti": [
+    {
+     "ms": 173,
+     "petikan": "Onn Jaafar mengasaskan penubuhan"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-07",
+   "sub": "7.2",
+   "aras": "rendah",
+   "soalan": "Bilakah Jawatankuasa Hubungan Antara Kaum (CLC) ditubuhkan?",
+   "pilihan": [
+    "Januari 1949",
+    "April 1951",
+    "Oktober 1954",
+    "Februari 1948"
+   ],
+   "jawapan": 0,
+   "huraian": "CLC menghimpunkan pemimpin utama masyarakat pelbagai kaum.",
+   "bukti": [
+    {
+     "ms": 174,
+     "petikan": "pada Januari 1949 yang menghimpunkan"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-08",
+   "sub": "7.2",
+   "aras": "rendah",
+   "soalan": "Siapakah pengerusi CLC?",
+   "pilihan": [
+    "E.E.C. Thuraisingham",
+    "Malcolm MacDonald",
+    "Dato’ Onn Jaafar",
+    "Roland Braddell"
+   ],
+   "jawapan": 0,
+   "huraian": "Malcolm MacDonald menjadi penasihat CLC.",
+   "bukti": [
+    {
+     "ms": 175,
+     "petikan": "E.E.C. Thuraisingham (wakil orang Ceylon)"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-09",
+   "sub": "7.2",
+   "aras": "rendah",
+   "soalan": "Agensi apakah yang ditubuhkan pada tahun 1950 untuk memajukan orang Melayu luar bandar?",
+   "pilihan": [
+    "RIDA",
+    "FELDA",
+    "MARA",
+    "FELCRA"
+   ],
+   "jawapan": 0,
+   "huraian": "RIDA ialah Lembaga Pembangunan Industri Desa dan dituntut oleh Dato’ Onn Jaafar.",
+   "bukti": [
+    {
+     "ms": 177,
+     "petikan": "(RIDA) pada tahun 1950 merupakan tuntutan"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-10",
+   "sub": "7.3",
+   "aras": "rendah",
+   "soalan": "Siapakah yang mengumumkan senarai anggota Sistem Ahli pada tahun 1951?",
+   "pilihan": [
+    "Sir Henry Gurney",
+    "Sir Gerald Templer",
+    "Sir Edward Gent",
+    "Sir Harold MacMichael"
+   ],
+   "jawapan": 0,
+   "huraian": "Sistem Ahli dilaksanakan dari April 1951 hingga Jun 1955.",
+   "bukti": [
+    {
+     "ms": 178,
+     "petikan": "Sir Henry Gurney"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-11",
+   "sub": "7.3",
+   "aras": "rendah",
+   "soalan": "Apakah portfolio Dato’ Onn Jaafar dalam Sistem Ahli?",
+   "pilihan": [
+    "Hal Ehwal Dalam Negeri",
+    "Pelajaran",
+    "Kesihatan",
+    "Pertanian dan Perhutanan"
+   ],
+   "jawapan": 0,
+   "huraian": "E.E.C. Thuraisingham menjaga portfolio Pelajaran dan Lee Tiang Keng menjaga Kesihatan.",
+   "bukti": [
+    {
+     "ms": 179,
+     "petikan": "Hal Ehwal Dalam"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-12",
+   "sub": "7.4",
+   "aras": "rendah",
+   "soalan": "Siapakah pengerusi Jawatankuasa Pelajaran Melayu yang menghasilkan laporan pada tahun 1951?",
+   "pilihan": [
+    "L.J. Barnes",
+    "E.W. Woodhead",
+    "William P. Fenn",
+    "Wu Teh Yao"
+   ],
+   "jawapan": 0,
+   "huraian": "Laporan Barnes mengutamakan sekolah rendah untuk membina satu rupa bangsa.",
+   "bukti": [
+    {
+     "ms": 180,
+     "petikan": "oleh L.J. Barnes"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-13",
+   "sub": "7.4",
+   "aras": "rendah",
+   "soalan": "Apakah laporan yang mengkaji pendidikan Cina di Tanah Melayu?",
+   "pilihan": [
+    "Laporan Fenn-Wu",
+    "Laporan Woodhead",
+    "Laporan Barnes",
+    "Laporan Cobbold"
+   ],
+   "jawapan": 0,
+   "huraian": "Laporan ini diterbitkan selepas masyarakat Cina membantah Laporan Barnes.",
+   "bukti": [
+    {
+     "ms": 180,
+     "petikan": "Mengkaji pendidikan Cina"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-14",
+   "sub": "7.4",
+   "aras": "rendah",
+   "soalan": "Siapakah yang meninjau pendidikan di Sarawak dan Sabah pada tahun 1955?",
+   "pilihan": [
+    "E.W. Woodhead",
+    "L.J. Barnes",
+    "Dr. Wu Teh Yao",
+    "A.T. Newboult"
+   ],
+   "jawapan": 0,
+   "huraian": "Laporan Woodhead menitikberatkan bahasa Inggeris sebagai bahasa pengantar.",
+   "bukti": [
+    {
+     "ms": 182,
+     "petikan": "E.W. Woodhead, Ketua Pegawai Pelajaran dari Britain"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-15",
+   "sub": "7.4",
+   "aras": "rendah",
+   "soalan": "Siapakah Menteri Pelajaran yang mempengerusikan Jawatankuasa Pelajaran 1956?",
+   "pilihan": [
+    "Dato’ Abdul Razak Hussein",
+    "Dato’ Onn Jaafar",
+    "E.E.C. Thuraisingham",
+    "Dr. Ismail Abdul Rahman"
+   ],
+   "jawapan": 0,
+   "huraian": "Penyata jawatankuasa ini dikenali sebagai Penyata Razak 1956.",
+   "bukti": [
+    {
+     "ms": 183,
+     "petikan": "Dato’ Abdul Razak Hussein selaku Menteri Pelajaran"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-16",
+   "sub": "7.1",
+   "aras": "rendah",
+   "soalan": "Siapakah antara ulama yang menerajui Majlis Agama Islam Tertinggi (MATA)?",
+   "pilihan": [
+    "Abu Bakar al-Baqir",
+    "Ahmad Zaidi Adruce",
+    "Awang Rambli",
+    "Zakaria Gunn"
+   ],
+   "jawapan": 0,
+   "huraian": "Perhimpunan MATA melahirkan Hizbul Muslimin, yang kemudiannya diharamkan oleh British.",
+   "bukti": [
+    {
+     "ms": 173,
+     "petikan": "berpengaruh seperti Abu Bakar al-Baqir"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-17",
+   "sub": "7.5",
+   "aras": "rendah",
+   "soalan": "Siapakah yang mengetuai Persidangan Kebangsaan yang disertai oleh IMP dan MIC?",
+   "pilihan": [
+    "Dato’ Panglima Bukit Gantang",
+    "Tunku Abdul Rahman Putra",
+    "Dr. Burhanuddin al-Helmi",
+    "Tan Cheng Lock"
+   ],
+   "jawapan": 0,
+   "huraian": "Beliau ialah Dato’ Abdul Wahab Abdul Aziz, Menteri Besar Perak.",
+   "bukti": [
+    {
+     "ms": 186,
+     "petikan": "yang diketuai oleh Dato’ Panglima"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-18",
+   "sub": "7.5",
+   "aras": "rendah",
+   "soalan": "Pihak manakah yang menganjurkan Konvensyen Kebangsaan pada Ogos 1954?",
+   "pilihan": [
+    "UMNO dan MCA",
+    "IMP dan MIC",
+    "PAS dan PPP",
+    "PKMM dan API"
+   ],
+   "jawapan": 0,
+   "huraian": "Konvensyen ini mendesak British mengadakan pilihan raya Persekutuan.",
+   "bukti": [
+    {
+     "ms": 187,
+     "petikan": "dianjurkan oleh UMNO, pimpinan Tunku Abdul Rahman dan MCA"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-19",
+   "sub": "7.5",
+   "aras": "rendah",
+   "soalan": "Parti apakah yang melengkapkan Parti Perikatan pada Oktober 1954?",
+   "pilihan": [
+    "MIC",
+    "PAS",
+    "IMP",
+    "PPP"
+   ],
+   "jawapan": 0,
+   "huraian": "Perikatan menggabungkan UMNO, MCA dan MIC.",
+   "bukti": [
+    {
+     "ms": 187,
+     "petikan": "Pada bulan Oktober 1954, MIC menyertai"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-20",
+   "sub": "7.5",
+   "aras": "rendah",
+   "soalan": "Apakah logo Parti Perikatan?",
+   "pilihan": [
+    "Kapal layar",
+    "Bulan bintang",
+    "Dacing",
+    "Roket"
+   ],
+   "jawapan": 0,
+   "huraian": "Logo ini melambangkan kesediaan menempuh cabaran untuk mencapai kemerdekaan.",
+   "bukti": [
+    {
+     "ms": 187,
+     "petikan": "kapal layar sebagai logo"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-21",
+   "sub": "7.1",
+   "aras": "sederhana",
+   "soalan": "Apakah persamaan yang menjadi asas idea Melayu Raya?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Idea ini menyatukan dunia Melayu sebagai satu rumpun.",
+   "bukti": [
+    {
+     "ms": 172,
+     "petikan": "persamaan daerah, darah, kebudayaan dan bahasa"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Darah",
+    "Kebudayaan",
+    "Mata wang",
+    "Bahasa"
+   ]
+  },
+  {
+   "id": "t4b07-22",
+   "sub": "7.1",
+   "aras": "sederhana",
+   "soalan": "Apakah perjuangan asal UMNO semasa ditubuhkan?",
+   "pilihan": [
+    "Menentang Malayan Union",
+    "Menubuhkan negara republik",
+    "Menyatukan Tanah Melayu dengan Indonesia",
+    "Menyokong penyerahan Sarawak"
+   ],
+   "jawapan": 0,
+   "huraian": "UMNO mahu memelihara kedudukan orang Melayu dan kedaulatan raja.",
+   "bukti": [
+    {
+     "ms": 172,
+     "petikan": "UMNO berjuang menentang Malayan"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-23",
+   "sub": "7.2",
+   "aras": "sederhana",
+   "soalan": "Apakah isu yang dibincangkan oleh CLC?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "CLC juga membincangkan politik dan kedudukan istimewa orang Melayu.",
+   "bukti": [
+    {
+     "ms": 176,
+     "petikan": "Melayu, kedudukan ekonomi orang Melayu, kewarganegaraan orang bukan Melayu dan pendidikan"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Kewarganegaraan",
+    "Pendidikan",
+    "Tuntutan Filipina",
+    "Kedudukan ekonomi orang Melayu"
+   ]
+  },
+  {
+   "id": "t4b07-24",
+   "sub": "7.2",
+   "aras": "sederhana",
+   "soalan": "Apakah syarat British sebelum memberikan kemerdekaan?",
+   "pilihan": [
+    "Kerjasama tiga kaum utama",
+    "Pembayaran pampasan perang",
+    "Penghapusan institusi raja",
+    "Penyatuan dengan Singapura"
+   ],
+   "jawapan": 0,
+   "huraian": "Kaum Melayu, Cina dan India perlu bekerjasama.",
+   "bukti": [
+    {
+     "ms": 174,
+     "petikan": "kemerdekaan hanya akan diberikan apabila kerjasama antara"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-25",
+   "sub": "7.3",
+   "aras": "sederhana",
+   "soalan": "Apakah tujuan Sistem Ahli diperkenalkan?",
+   "pilihan": [
+    "Melatih penduduk tempatan mentadbir",
+    "Menambah pegawai British di Tanah Melayu",
+    "Memilih Raja-raja Melayu yang baharu",
+    "Mengawal penjualan bijih timah"
+   ],
+   "jawapan": 0,
+   "huraian": "Penduduk tempatan perlu bersedia sebelum kemerdekaan.",
+   "bukti": [
+    {
+     "ms": 178,
+     "petikan": "sistem yang melatih"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-26",
+   "sub": "7.3",
+   "aras": "sederhana",
+   "soalan": "Apakah ciri Sistem Ahli?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 2,
+   "huraian": "Pelantikan dibuat dengan persetujuan Majlis Raja-Raja.",
+   "bukti": [
+    {
+     "ms": 179,
+     "petikan": "Ahli dilantik"
+    },
+    {
+     "ms": 179,
+     "petikan": "Ahli bertaraf"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Ahli dilantik oleh Pesuruhjaya Tinggi",
+    "Ahli dipilih melalui pilihan raya",
+    "Ahli bertaraf menteri",
+    "Ahli mencadangkan undang-undang"
+   ]
+  },
+  {
+   "id": "t4b07-27",
+   "sub": "7.4",
+   "aras": "sederhana",
+   "soalan": "Mengapakah sistem sekolah vernakular menghalang perpaduan?",
+   "pilihan": [
+    "Bahasa pengantar dan kurikulumnya berbeza",
+    "Semua murid belajar di sekolah yang sama",
+    "Yuran sekolah ditetapkan oleh raja",
+    "Gurunya hanya terdiri daripada pegawai British"
+   ],
+   "jawapan": 0,
+   "huraian": "Perbezaan ini menimbulkan jurang ekonomi dan sosial antara kaum.",
+   "bukti": [
+    {
+     "ms": 180,
+     "petikan": "persekolahan yang menggunakan bahasa pengantar dan kurikulum yang berlainan"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-28",
+   "sub": "7.4",
+   "aras": "sederhana",
+   "soalan": "Apakah kandungan Laporan Barnes tentang sekolah rendah?",
+   "pilihan": [
+    "Menggunakan bahasa Melayu atau Inggeris",
+    "Menggunakan bahasa Cina sahaja",
+    "Menggunakan bahasa ibunda setiap murid",
+    "Menggunakan bahasa Tamil atau Arab"
+   ],
+   "jawapan": 0,
+   "huraian": "Sekolah menengah pula menggunakan bahasa Inggeris.",
+   "bukti": [
+    {
+     "ms": 180,
+     "petikan": "Sekolah rendah menggunakan bahasa"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-29",
+   "sub": "7.4",
+   "aras": "sederhana",
+   "soalan": "Apakah teras pendidikan kebangsaan dalam Penyata Jawatankuasa Pelajaran 1956?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Kandungan kurikulum perlu seragam untuk memupuk perpaduan.",
+   "bukti": [
+    {
+     "ms": 183,
+     "petikan": "Bahasa kebangsaan sebagai bahasa pengantar utama"
+    },
+    {
+     "ms": 183,
+     "petikan": "Kandungan kurikulum yang seragam dan bercorak"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Sistem persekolahan yang sama",
+    "Bahasa kebangsaan sebagai bahasa pengantar utama",
+    "Kurikulum berbeza bagi setiap kaum",
+    "Kurikulum bercorak kebangsaan"
+   ]
+  },
+  {
+   "id": "t4b07-30",
+   "sub": "7.4",
+   "aras": "sederhana",
+   "soalan": "Apakah syarat bahasa Cina dan Tamil diajar di sekolah rendah mengikut Ordinan Pelajaran 1952?",
+   "pilihan": [
+    "Terdapat 15 orang murid dalam kumpulan",
+    "Terdapat kebenaran daripada Majlis Raja-Raja",
+    "Terdapat guru lulusan universiti luar negara",
+    "Terdapat 100 orang murid di sekolah tersebut"
+   ],
+   "jawapan": 0,
+   "huraian": "Kedua-dua bahasa itu diajar sebagai bahasa ketiga.",
+   "bukti": [
+    {
+     "ms": 181,
+     "petikan": "sekiranya terdapat 15 orang murid"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-31",
+   "sub": "7.5",
+   "aras": "sederhana",
+   "soalan": "Mengapakah banyak parti politik ditubuhkan selepas Perang Dunia Kedua?",
+   "pilihan": [
+    "Semangat nasionalisme semakin berkembang",
+    "British mewajibkan rakyat menyertai parti",
+    "Jepun membiayai penubuhan parti politik",
+    "Raja-raja Melayu membubarkan persatuan"
+   ],
+   "jawapan": 0,
+   "huraian": "Penduduk mahu membebaskan diri daripada penjajah.",
+   "bukti": [
+    {
+     "ms": 184,
+     "petikan": "kerana perkembangan nasionalisme"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-32",
+   "sub": "7.5",
+   "aras": "sederhana",
+   "soalan": "Apakah tuntutan yang sama dalam Persidangan Kebangsaan dan Konvensyen Kebangsaan?",
+   "pilihan": [
+    "Pilihan raya Persekutuan diadakan",
+    "Sistem Ahli diteruskan lebih lama",
+    "Malayan Union dipulihkan segera",
+    "PKM diiktiraf sebagai parti politik"
+   ],
+   "jawapan": 0,
+   "huraian": "Kedua-dua pertemuan itu mendesak British mengadakan pilihan raya.",
+   "bukti": [
+    {
+     "ms": 186,
+     "petikan": "menuntut agar diadakan pilihan raya Persekutuan"
+    },
+    {
+     "ms": 187,
+     "petikan": "mendesak British mengadakan pilihan raya Persekutuan"
+    }
+   ]
+  },
+  {
+   "id": "t4b07-33",
+   "sub": "7.1",
+   "aras": "tinggi",
+   "soalan": "Apakah rumusan tentang pelbagai idea negara merdeka selepas perang?",
+   "pilihan": [
+    "Cara berbeza tetapi matlamatnya sama",
+    "Semua parti mahu menggunakan kekerasan",
+    "Hanya satu kaum yang mahu merdeka",
+    "Tiada parti yang berani menentang British"
+   ],
+   "jawapan": 0,
+   "huraian": "Ideologi setiap pihak berbeza, tetapi semuanya mahu bebas daripada kolonial.",
+   "bukti": [
+    {
+     "ms": 173,
+     "petikan": "semuanya menjurus ke arah matlamat"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b07-34",
+   "sub": "7.2",
+   "aras": "tinggi",
+   "soalan": "Mengapakah pendekatan CLC masih relevan pada hari ini?",
+   "pilihan": [
+    "Isu kaum dapat diselesaikan secara muafakat",
+    "Kaum majoriti dapat membuat semua keputusan",
+    "Perbezaan kaum dapat dihapuskan sepenuhnya",
+    "Pemimpin tidak perlu berjumpa dengan rakyat"
+   ],
+   "jawapan": 0,
+   "huraian": "Rundingan dan toleransi mengelakkan ketegangan dalam masyarakat berbilang kaum.",
+   "bukti": [
+    {
+     "ms": 177,
+     "petikan": "melalui pendekatan muafakat dan bertoleransi"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b07-35",
+   "sub": "7.2",
+   "aras": "tinggi",
+   "soalan": "Apakah nilai yang ditunjukkan apabila kewarganegaraan dilonggarkan dan RIDA ditubuhkan?",
+   "pilihan": [
+    "Tolak ansur antara kaum",
+    "Persaingan antara parti politik",
+    "Kepatuhan kepada penjajah",
+    "Kebergantungan kepada negara luar"
+   ],
+   "jawapan": 0,
+   "huraian": "Orang Melayu menerima kelonggaran kewarganegaraan, manakala ekonomi mereka dibantu.",
+   "bukti": [
+    {
+     "ms": 177,
+     "petikan": "tolak ansur terhadap persetujuan orang Melayu"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b07-36",
+   "sub": "7.3",
+   "aras": "tinggi",
+   "soalan": "Mengapakah Sistem Ahli dianggap jambatan ke arah kemerdekaan?",
+   "pilihan": [
+    "Pemimpin tempatan memperoleh pengalaman mentadbir",
+    "Pegawai British mengekalkan kuasa selama-lamanya",
+    "Semua penduduk dilantik menjadi menteri kerajaan",
+    "Pilihan raya tidak lagi perlu diadakan"
+   ],
+   "jawapan": 0,
+   "huraian": "Pengalaman mengurus jabatan membuktikan kemampuan penduduk tempatan.",
+   "bukti": [
+    {
+     "ms": 179,
+     "petikan": "untuk belajar mentadbir dan menerajui kerajaan"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b07-37",
+   "sub": "7.3",
+   "aras": "tinggi",
+   "soalan": "Bagaimanakah Sistem Ahli memupuk perpaduan?",
+   "pilihan": [
+    "Pemimpin pelbagai kaum bekerja bersama-sama",
+    "Setiap kaum mempunyai kabinet sendiri",
+    "Hanya satu kaum dilantik sebagai ahli",
+    "Isu kaum tidak dibenarkan dibincangkan"
+   ],
+   "jawapan": 0,
+   "huraian": "Ahlinya terdiri daripada gabungan pemimpin pelbagai kaum.",
+   "bukti": [
+    {
+     "ms": 179,
+     "petikan": "terdiri daripada gabungan pemimpin"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b07-38",
+   "sub": "7.4",
+   "aras": "tinggi",
+   "soalan": "Mengapakah Ordinan Pelajaran 1952 ditentang oleh pelbagai kaum?",
+   "pilihan": [
+    "Tidak memenuhi harapan mereka terhadap pendidikan",
+    "Mewajibkan semua murid belajar di luar negara",
+    "Memansuhkan semua sekolah rendah di bandar",
+    "Mengutamakan bahasa Jepun di sekolah menengah"
+   ],
+   "jawapan": 0,
+   "huraian": "Setiap kaum bimbang akan kedudukan bahasa dan sekolah masing-masing.",
+   "bukti": [
+    {
+     "ms": 181,
+     "petikan": "mendapat tentangan daripada semua kaum"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b07-39",
+   "sub": "7.4",
+   "aras": "tinggi",
+   "soalan": "Bagaimanakah kurikulum yang seragam dapat membina negara bangsa?",
+   "pilihan": [
+    "Generasi muda berkongsi identiti dan kesetiaan",
+    "Murid dapat dipisahkan mengikut keturunan",
+    "Sekolah tidak lagi memerlukan guru terlatih",
+    "Setiap negeri dapat mengamalkan dasar sendiri"
+   ],
+   "jawapan": 0,
+   "huraian": "Pengalaman belajar yang sama memupuk nilai kewarganegaraan.",
+   "bukti": [
+    {
+     "ms": 183,
+     "petikan": "perpaduan, nilai kewarganegaraan, identiti sepunya"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b07-40",
+   "sub": "7.5",
+   "aras": "tinggi",
+   "soalan": "Apakah kepentingan pembentukan Parti Perikatan kepada perjuangan kemerdekaan?",
+   "pilihan": [
+    "Membuktikan bahawa kaum utama mampu bekerjasama",
+    "Menunjukkan bahawa British tidak perlu berundur",
+    "Membolehkan satu kaum memerintah secara sendirian",
+    "Menggantikan keperluan mengadakan pilihan raya"
+   ],
+   "jawapan": 0,
+   "huraian": "Kerjasama tiga kaum terbesar memenuhi syarat British dan meyakinkan rakyat.",
+   "bukti": [
+    {
+     "ms": 187,
+     "petikan": "melengkapkan kerjasama tiga"
+    }
+   ],
+   "jenis": "tafsiran"
+  }
+ ],
+ "kertas2": [
+  {
+   "id": "t4b07-a1",
+   "bahagian": "A",
+   "tajuk": "Sistem Ahli",
+   "sub": "7.3",
+   "soalan": [
+    {
+     "teks": "Nyatakan portfolio yang kekal di bawah pentadbiran British dalam Sistem Ahli.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Hal Ehwal Ekonomi",
+       "bukti": [
+        {
+         "ms": 178,
+         "petikan": "Hal Ehwal Ekonomi"
+        }
+       ]
+      },
+      {
+       "isi": "Perindustrian dan Perhubungan Sosial",
+       "bukti": [
+        {
+         "ms": 178,
+         "petikan": "Perindustrian dan Perhubungan"
+        }
+       ]
+      },
+      {
+       "isi": "Perumahan dan Kerja Raya",
+       "bukti": [
+        {
+         "ms": 178,
+         "petikan": "Perumahan dan Kerja Raya"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan ciri-ciri Sistem Ahli.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Ahli bertaraf menteri dan menjaga portfolio",
+       "bukti": [
+        {
+         "ms": 179,
+         "petikan": "Ahli bertaraf"
+        }
+       ]
+      },
+      {
+       "isi": "Ahli dilantik oleh Pesuruhjaya Tinggi dengan persetujuan Majlis Raja-Raja",
+       "bukti": [
+        {
+         "ms": 179,
+         "petikan": "Ahli dilantik"
+        }
+       ]
+      },
+      {
+       "isi": "Ahli mencadangkan undang-undang berkaitan dengan jabatannya",
+       "bukti": [
+        {
+         "ms": 179,
+         "petikan": "mencadangkan undang-undang"
+        }
+       ]
+      },
+      {
+       "isi": "Merupakan satu sistem kabinet bayangan",
+       "bukti": [
+        {
+         "ms": 179,
+         "petikan": "Satu sistem kabinet"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Pada pendapat anda, mengapakah latihan kepimpinan penting kepada generasi muda?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Melahirkan pemimpin yang berpengalaman",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Membina keyakinan diri",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengajar cara membuat keputusan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Memupuk sikap bertanggungjawab",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyediakan pelapis negara",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4b07-a2",
+   "bahagian": "A",
+   "tajuk": "Kerjasama politik ke arah kemerdekaan",
+   "sub": "7.5",
+   "soalan": [
+    {
+     "teks": "Nyatakan peserta Persidangan Kebangsaan.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Independence of Malayan Party (IMP)",
+       "bukti": [
+        {
+         "ms": 186,
+         "petikan": "Independence of Malayan Party (IMP)"
+        }
+       ]
+      },
+      {
+       "isi": "Malayan Indian Congress (MIC)",
+       "bukti": [
+        {
+         "ms": 186,
+         "petikan": "Congress (MIC)"
+        }
+       ]
+      },
+      {
+       "isi": "Persatuan Ceylonese Malaya",
+       "bukti": [
+        {
+         "ms": 186,
+         "petikan": "Persatuan Ceylonese Malaya"
+        }
+       ]
+      },
+      {
+       "isi": "Persatuan Eurasian Malaya",
+       "bukti": [
+        {
+         "ms": 186,
+         "petikan": "Persatuan Eurasian Malaya"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan pembentukan Parti Perikatan.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "MIC menyertai UMNO dan MCA pada Oktober 1954",
+       "bukti": [
+        {
+         "ms": 187,
+         "petikan": "Pada bulan Oktober 1954, MIC menyertai"
+        }
+       ]
+      },
+      {
+       "isi": "Kerjasama tiga kaum terbesar menjadi lengkap",
+       "bukti": [
+        {
+         "ms": 187,
+         "petikan": "melengkapkan kerjasama tiga"
+        }
+       ]
+      },
+      {
+       "isi": "Kapal layar dipilih sebagai logo",
+       "bukti": [
+        {
+         "ms": 187,
+         "petikan": "kapal layar sebagai logo"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Apakah kelebihan bekerjasama dalam pasukan yang pelbagai latar belakang?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Idea lebih pelbagai",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Kelemahan ahli dapat dilengkapkan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Sikap hormat-menghormati terbentuk",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Prasangka dapat dikurangkan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Keputusan lebih adil",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4b07-b1",
+   "bahagian": "B",
+   "tajuk": "Jawatankuasa Hubungan Antara Kaum",
+   "sub": "7.2",
+   "soalan": [
+    {
+     "teks": "Terangkan objektif penubuhan CLC.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Mengkaji hubungan kaum secara mendalam",
+       "bukti": [
+        {
+         "ms": 174,
+         "petikan": "Mengkaji hubungan kaum secara mendalam"
+        }
+       ]
+      },
+      {
+       "isi": "Membetulkan keadaan politik, ekonomi dan sosial secara adil",
+       "bukti": [
+        {
+         "ms": 174,
+         "petikan": "Membetulkan keadaan politik, ekonomi dan sosial"
+        }
+       ]
+      },
+      {
+       "isi": "Mewujudkan keadaan harmoni dan muhibah",
+       "bukti": [
+        {
+         "ms": 174,
+         "petikan": "Mewujudkan keadaan harmoni dan muhibah"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Huraikan peranan CLC dan kesannya kepada perpaduan.",
+     "markah": 9,
+     "skema": [
+      {
+       "isi": "Mencadangkan peralihan ke arah berkerajaan sendiri",
+       "bukti": [
+        {
+         "ms": 177,
+         "petikan": "Mencadangkan peralihan ke arah"
+        }
+       ]
+      },
+      {
+       "isi": "Pilihan raya diadakan secara berperingkat",
+       "bukti": [
+        {
+         "ms": 177,
+         "petikan": "Pilihan raya diadakan pada peringkat majlis"
+        }
+       ]
+      },
+      {
+       "isi": "Bersetuju dengan kedudukan istimewa orang Melayu",
+       "bukti": [
+        {
+         "ms": 177,
+         "petikan": "Bersetuju agar orang Melayu wajar"
+        }
+       ]
+      },
+      {
+       "isi": "Kepentingan sah kaum lain diiktiraf",
+       "bukti": [
+        {
+         "ms": 177,
+         "petikan": "diperakui dan kepentingan sah kaum lain diiktiraf"
+        }
+       ]
+      },
+      {
+       "isi": "Mencadangkan agensi untuk memajukan orang Melayu",
+       "bukti": [
+        {
+         "ms": 177,
+         "petikan": "Mencadangkan penubuhan agensi"
+        }
+       ]
+      },
+      {
+       "isi": "RIDA ditubuhkan pada tahun 1950",
+       "bukti": [
+        {
+         "ms": 177,
+         "petikan": "(RIDA) pada tahun 1950 merupakan tuntutan"
+        }
+       ]
+      },
+      {
+       "isi": "Bersetuju tentang kewarganegaraan kaum bukan Melayu",
+       "bukti": [
+        {
+         "ms": 177,
+         "petikan": "Bersetuju kewarganegaraan kepada kaum"
+        }
+       ]
+      },
+      {
+       "isi": "Syarat kewarganegaraan dilonggarkan",
+       "bukti": [
+        {
+         "ms": 177,
+         "petikan": "Syarat kewarganegaraan dilonggarkan"
+        }
+       ]
+      },
+      {
+       "isi": "Mencadangkan sistem pendidikan yang seragam",
+       "bukti": [
+        {
+         "ms": 177,
+         "petikan": "Mencadangkan sistem pendidikan yang"
+        }
+       ]
+      },
+      {
+       "isi": "Jawatankuasa pendidikan ditubuhkan",
+       "bukti": [
+        {
+         "ms": 177,
+         "petikan": "Penubuhan jawatankuasa pendidikan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Cadangkan usaha memperkukuh hubungan kaum pada masa kini.",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Mengadakan rumah terbuka semasa perayaan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Belajar bahasa kaum lain",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menggalakkan sukan pelbagai kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengelakkan jenaka yang menghina kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menganjurkan gotong-royong",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menggunakan bahasa kebangsaan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Membentuk kumpulan belajar pelbagai kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Berkongsi maklumat budaya di media sosial",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengukuhkan rukun tetangga",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4b07-b2",
+   "bahagian": "B",
+   "tajuk": "Pembentukan Sistem Pendidikan Kebangsaan",
+   "sub": "7.4",
+   "soalan": [
+    {
+     "teks": "Terangkan kandungan Laporan Barnes dan Laporan Fenn-Wu.",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Barnes: sekolah rendah menggunakan bahasa Melayu atau Inggeris",
+       "bukti": [
+        {
+         "ms": 180,
+         "petikan": "Sekolah rendah menggunakan bahasa"
+        }
+       ]
+      },
+      {
+       "isi": "Barnes: sekolah menengah menggunakan bahasa Inggeris",
+       "bukti": [
+        {
+         "ms": 180,
+         "petikan": "Sekolah menengah menggunakan bahasa"
+        }
+       ]
+      },
+      {
+       "isi": "Fenn-Wu: sekolah Cina diteruskan secara berasingan",
+       "bukti": [
+        {
+         "ms": 180,
+         "petikan": "Sekolah Cina diteruskan secara"
+        }
+       ]
+      },
+      {
+       "isi": "Fenn-Wu: pendidikan sekolah Cina berorientasikan Tanah Melayu",
+       "bukti": [
+        {
+         "ms": 180,
+         "petikan": "Pendidikan sekolah Cina haruslah"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Huraikan cadangan Laporan Woodhead dan Penyata Jawatankuasa Pelajaran 1956.",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Woodhead: memperkasakan pendidikan rendah dan menengah",
+       "bukti": [
+        {
+         "ms": 182,
+         "petikan": "Memperkasakan pendidikan peringkat rendah"
+        }
+       ]
+      },
+      {
+       "isi": "Woodhead: mengutamakan bahasa Inggeris sebagai bahasa pengantar",
+       "bukti": [
+        {
+         "ms": 182,
+         "petikan": "Menitikberatkan kepentingan bahasa Inggeris"
+        }
+       ]
+      },
+      {
+       "isi": "Woodhead: mewujudkan sistem pembiayaan yang teratur",
+       "bukti": [
+        {
+         "ms": 182,
+         "petikan": "Mewujudkan sistem pembiayaan pendidikan"
+        }
+       ]
+      },
+      {
+       "isi": "1956: sistem persekolahan yang sama bagi semua bangsa",
+       "bukti": [
+        {
+         "ms": 183,
+         "petikan": "Sistem persekolahan yang sama bagi kanak-kanak"
+        }
+       ]
+      },
+      {
+       "isi": "1956: bahasa kebangsaan sebagai bahasa pengantar utama",
+       "bukti": [
+        {
+         "ms": 183,
+         "petikan": "Bahasa kebangsaan sebagai bahasa pengantar utama"
+        }
+       ]
+      },
+      {
+       "isi": "1956: kurikulum seragam dan bercorak kebangsaan",
+       "bukti": [
+        {
+         "ms": 183,
+         "petikan": "Kandungan kurikulum yang seragam dan bercorak"
+        }
+       ]
+      },
+      {
+       "isi": "1956: Sekolah Umum menggunakan bahasa Melayu",
+       "bukti": [
+        {
+         "ms": 183,
+         "petikan": "Sekolah Umum (rendah) menggunakan bahasa Melayu"
+        }
+       ]
+      },
+      {
+       "isi": "1956: Sekolah Jenis Umum menggunakan bahasa Inggeris, Cina atau Tamil",
+       "bukti": [
+        {
+         "ms": 183,
+         "petikan": "bahasa Inggeris, bahasa Cina atau bahasa Tamil"
+        }
+       ]
+      },
+      {
+       "isi": "1956: bahasa Melayu dan Inggeris menjadi mata pelajaran wajib",
+       "bukti": [
+        {
+         "ms": 183,
+         "petikan": "pelajaran wajib di semua sekolah"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Bagaimanakah pendidikan membantu kemajuan diri dan negara?",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Memberikan ilmu dan kemahiran",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Meluaskan peluang pekerjaan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Meningkatkan taraf hidup keluarga",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Melahirkan tenaga mahir",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Membentuk sahsiah yang baik",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Memupuk perpaduan sejak kecil",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menggalakkan ciptaan baharu",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengurangkan kemiskinan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Melahirkan pemimpin masa depan",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -7,8 +7,8 @@
       { "id": "t4-b03", "tajuk": "Konflik Dunia dan Pendudukan Jepun di Negara Kita", "fail": "t4-b03.json" },
       { "id": "t4-b04", "tajuk": "Era Peralihan Kuasa British di Negara Kita", "fail": "t4-b04.json" },
       { "id": "t4-b05", "tajuk": "Persekutuan Tanah Melayu 1948", "fail": "t4-b05.json" },
-      { "id": "t4-b06", "tajuk": "Ancaman Komunis dan Perisytiharan Darurat" },
-      { "id": "t4-b07", "tajuk": "Usaha ke Arah Kemerdekaan" },
+      { "id": "t4-b06", "tajuk": "Ancaman Komunis dan Perisytiharan Darurat", "fail": "t4-b06.json" },
+      { "id": "t4-b07", "tajuk": "Usaha ke Arah Kemerdekaan", "fail": "t4-b07.json" },
       { "id": "t4-b08", "tajuk": "Pilihan Raya" },
       { "id": "t4-b09", "tajuk": "Perlembagaan Persekutuan Tanah Melayu 1957" },
       { "id": "t4-b10", "tajuk": "Pemasyhuran Kemerdekaan" }
@@ -19,8 +19,8 @@
       { "id": "t5-b03", "tajuk": "Raja Berperlembagaan dan Demokrasi Berparlimen", "fail": "t5-b03.json" },
       { "id": "t5-b04", "tajuk": "Sistem Persekutuan", "fail": "t5-b04.json" },
       { "id": "t5-b05", "tajuk": "Pembentukan Malaysia", "fail": "t5-b05.json" },
-      { "id": "t5-b06", "tajuk": "Cabaran Selepas Pembentukan Malaysia" },
-      { "id": "t5-b07", "tajuk": "Membina Kesejahteraan Negara" },
+      { "id": "t5-b06", "tajuk": "Cabaran Selepas Pembentukan Malaysia", "fail": "t5-b06.json" },
+      { "id": "t5-b07", "tajuk": "Membina Kesejahteraan Negara", "fail": "t5-b07.json" },
       { "id": "t5-b08", "tajuk": "Membina Kemakmuran Negara" },
       { "id": "t5-b09", "tajuk": "Dasar Luar Malaysia" },
       { "id": "t5-b10", "tajuk": "Kecemerlangan Malaysia di Persada Dunia" }

@@ -1,0 +1,1786 @@
+{
+ "id": "t5-b06",
+ "tingkatan": 5,
+ "bab": 6,
+ "tajuk": "Cabaran Selepas Pembentukan Malaysia",
+ "sumber": {
+  "nama": "Sejarah Tingkatan 5 (KSSM)",
+  "penulis": "Dr. Mohd bin Samsudin, Dr. Azharudin bin Mohamed Dali, Ridzuan bin Hasan, Ishak bin Saidoo",
+  "penerbit": "Dewan Bahasa dan Pustaka untuk Kementerian Pendidikan Malaysia",
+  "tahun": 2020,
+  "isbn": "978-983-49-2870-4",
+  "url": "https://ecentral.my/buku-teks-sejarah-tingkatan-5/"
+ },
+ "garisMasa": [
+  {
+   "nama": "Rusuhan kaum di Singapura",
+   "abad": "21 Julai 1964",
+   "bukti": [
+    {
+     "ms": 119,
+     "petikan": "21 Julai 1964"
+    }
+   ]
+  },
+  {
+   "nama": "Parlimen meluluskan pemisahan Singapura",
+   "abad": "9 Ogos 1965",
+   "bukti": [
+    {
+     "ms": 120,
+     "petikan": "Parlimen meluluskan rang undang-undang pemisahan"
+    }
+   ]
+  },
+  {
+   "nama": "Darurat diisytiharkan di Sarawak",
+   "abad": "September 1966",
+   "bukti": [
+    {
+     "ms": 118,
+     "petikan": "darurat diisytiharkan di Sarawak"
+    }
+   ]
+  },
+  {
+   "nama": "Rusuhan kaum",
+   "abad": "13 Mei 1969",
+   "bukti": [
+    {
+     "ms": 129,
+     "petikan": "Peristiwa rusuhan antara kaum berlaku pada 13 Mei 1969"
+    }
+   ]
+  },
+  {
+   "nama": "Memorandum persefahaman di Rumah Sri Aman",
+   "abad": "21 Oktober 1973",
+   "bukti": [
+    {
+     "ms": 123,
+     "petikan": "Pada 21 Oktober 1973, Datuk Patinggi Abdul"
+    }
+   ]
+  },
+  {
+   "nama": "Tugu Negara diletupkan",
+   "abad": "26 Ogos 1975",
+   "bukti": [
+    {
+     "ms": 125,
+     "petikan": "Pada pagi 26 Ogos 1975, PKM meletupkan Tugu"
+    }
+   ]
+  },
+  {
+   "nama": "Perjanjian Hat Yai",
+   "abad": "2 Disember 1989",
+   "bukti": [
+    {
+     "ms": 125,
+     "petikan": "Perjanjian Hat Yai pula diadakan pada 2 Disember 1989"
+    }
+   ]
+  },
+  {
+   "nama": "Perjanjian damai di Sarawak",
+   "abad": "17 Oktober 1990",
+   "bukti": [
+    {
+     "ms": 123,
+     "petikan": "17 Oktober 1990"
+    }
+   ]
+  }
+ ],
+ "tokoh": [
+  {
+   "nama": "Stephen Kalong Ningkan",
+   "peranan": "Ketua Menteri Sarawak semasa krisis 1966.",
+   "bukti": [
+    {
+     "ms": 118,
+     "petikan": "ahli Council Negri tidak berpuas hati dengan kepimpinan Stephen Kalong Ningkan"
+    }
+   ]
+  },
+  {
+   "nama": "Tawi Sli",
+   "peranan": "Ketua Menteri Sarawak yang menggantikan Stephen Kalong Ningkan.",
+   "bukti": [
+    {
+     "ms": 118,
+     "petikan": "digantikan dengan Tawi Sli"
+    }
+   ]
+  },
+  {
+   "nama": "Lee Kuan Yew",
+   "peranan": "Pemimpin Singapura yang membawa kempen Malaysian Malaysia.",
+   "bukti": [
+    {
+     "ms": 119,
+     "petikan": "Kuan Yew menuntut hak sama rata"
+    }
+   ]
+  },
+  {
+   "nama": "Tunku Abdul Rahman Putra al-Haj",
+   "peranan": "Membawa usul pemisahan Singapura ke Parlimen.",
+   "bukti": [
+    {
+     "ms": 120,
+     "petikan": "Tunku Abdul Rahman Putra al-Haj membawa usul"
+    }
+   ]
+  },
+  {
+   "nama": "Tun Abdul Razak Hussein",
+   "peranan": "Pengerusi MAGERAN.",
+   "bukti": [
+    {
+     "ms": 130,
+     "petikan": "dipengerusikan oleh Tun Abdul Razak Hussein"
+    }
+   ]
+  },
+  {
+   "nama": "Abdul Rahman Ya’kub",
+   "peranan": "Ketua Menteri Sarawak yang menandatangani memorandum Sri Aman.",
+   "bukti": [
+    {
+     "ms": 123,
+     "petikan": "Rahman Ya’kub selaku Ketua Menteri Sarawak"
+    }
+   ]
+  }
+ ],
+ "nota": [
+  {
+   "sub": "6.1",
+   "tajuk": "Cabaran dalaman Malaysia",
+   "poin": [
+    {
+     "teks": "Pembangunan Sarawak dan Sabah: ekonomi, perhubungan, pendidikan.",
+     "bukti": [
+      {
+       "ms": 117,
+       "petikan": "Memajukan Sistem Perhubungan dan Pengangkutan"
+      }
+     ]
+    },
+    {
+     "teks": "Krisis politik Sarawak 1966 membawa kepada darurat.",
+     "bukti": [
+      {
+       "ms": 118,
+       "petikan": "darurat diisytiharkan di Sarawak"
+      }
+     ]
+    },
+    {
+     "teks": "Perpaduan kaum dan jarak antara wilayah.",
+     "bukti": [
+      {
+       "ms": 118,
+       "petikan": "yang jauh menjadi cabaran kepada"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "6.2",
+   "tajuk": "Pemisahan Singapura",
+   "poin": [
+    {
+     "teks": "Politik: kempen Malaysian Malaysia dan konflik PAP dengan Perikatan.",
+     "bukti": [
+      {
+       "ms": 119,
+       "petikan": "Konflik antara pemimpin PAP dengan Perikatan"
+      }
+     ]
+    },
+    {
+     "teks": "Ekonomi: pasaran bersama, cukai dan pinjaman.",
+     "bukti": [
+      {
+       "ms": 119,
+       "petikan": "Singapura menuntut pembukaan pasaran"
+      }
+     ]
+    },
+    {
+     "teks": "Sosial: rusuhan kaum pada 21 Julai 1964.",
+     "bukti": [
+      {
+       "ms": 119,
+       "petikan": "21 Julai 1964"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "6.3",
+   "tajuk": "Menangani ancaman komunis",
+   "poin": [
+    {
+     "teks": "Sarawak: PKKU, PARAKU dan PGRS.",
+     "bukti": [
+      {
+       "ms": 121,
+       "petikan": "membentuk Parti Komunis Kalimantan Utara (PKKU)"
+      }
+     ]
+    },
+    {
+     "teks": "Tindakan di Sarawak: perang saraf dan operasi ketenteraan.",
+     "bukti": [
+      {
+       "ms": 121,
+       "petikan": "gerakan perang saraf dan operasi ketenteraan"
+      }
+     ]
+    },
+    {
+     "teks": "Semenanjung: COIN, kerjasama sempadan dan Perjanjian Hat Yai.",
+     "bukti": [
+      {
+       "ms": 125,
+       "petikan": "Strategi Counterinsurgency (COIN)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "6.4",
+   "tajuk": "Isu pembangunan dan ekonomi",
+   "poin": [
+    {
+     "teks": "Rancangan Malaysia Pertama (1966–1970).",
+     "bukti": [
+      {
+       "ms": 126,
+       "petikan": "Rancangan Malaysia Pertama (1966–1970)"
+      }
+     ]
+    },
+    {
+     "teks": "Mempelbagaikan pertanian dan mencari pasaran baharu.",
+     "bukti": [
+      {
+       "ms": 127,
+       "petikan": "Mencari pasaran baharu bagi getah"
+      }
+     ]
+    },
+    {
+     "teks": "Menambah latihan, pekerjaan dan perkhidmatan kesihatan.",
+     "bukti": [
+      {
+       "ms": 128,
+       "petikan": "Meluaskan peluang pekerjaan kepada"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "6.5",
+   "tajuk": "Tragedi hubungan antara kaum",
+   "poin": [
+    {
+     "teks": "Punca: jurang ekonomi, kempen berunsur kaum dan perarakan provokatif.",
+     "bukti": [
+      {
+       "ms": 129,
+       "petikan": "berkempen menggunakan sentimen perkauman"
+      }
+     ]
+    },
+    {
+     "teks": "Langkah: darurat, MAGERAN dan peranan raja.",
+     "bukti": [
+      {
+       "ms": 129,
+       "petikan": "darurat, pembentukan Majlis Gerakan Negara (MAGERAN)"
+      }
+     ]
+    },
+    {
+     "teks": "MAGERAN memulihkan keamanan dan kepercayaan antara kaum.",
+     "bukti": [
+      {
+       "ms": 130,
+       "petikan": "Mengembalikan keharmonian dan kepercayaan"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soalan": [
+  {
+   "id": "t5b06-01",
+   "sub": "6.1",
+   "aras": "rendah",
+   "soalan": "Bilakah Sarawak dan Sabah mula dimasukkan dalam Rancangan Malaysia Pertama?",
+   "pilihan": [
+    "1966",
+    "1957",
+    "1963",
+    "1971"
+   ],
+   "jawapan": 0,
+   "huraian": "Rancangan Malaysia Pertama dilaksanakan dari tahun 1966 hingga 1970.",
+   "bukti": [
+    {
+     "ms": 117,
+     "petikan": "Sarawak dan Sabah dimasukkan dalam Rancangan Malaysia Pertama"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-02",
+   "sub": "6.1",
+   "aras": "rendah",
+   "soalan": "Siapakah Ketua Menteri Sarawak yang dipecat pada bulan Jun 1966?",
+   "pilihan": [
+    "Stephen Kalong Ningkan",
+    "Tawi Sli",
+    "Abdul Taib Mahmud",
+    "Abdul Rahman Ya’kub"
+   ],
+   "jawapan": 0,
+   "huraian": "Seramai 21 orang ahli Council Negri tidak berpuas hati dengan kepimpinannya.",
+   "bukti": [
+    {
+     "ms": 118,
+     "petikan": "ahli Council Negri tidak berpuas hati dengan kepimpinan Stephen Kalong Ningkan"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-03",
+   "sub": "6.1",
+   "aras": "rendah",
+   "soalan": "Siapakah yang menggantikan Stephen Kalong Ningkan sebagai Ketua Menteri Sarawak?",
+   "pilihan": [
+    "Tawi Sli",
+    "James Wong Kim Min",
+    "Teo Kui Seng",
+    "Dunstan Endawie"
+   ],
+   "jawapan": 0,
+   "huraian": "Pertukaran ini berlaku selepas darurat diisytiharkan di Sarawak pada September 1966.",
+   "bukti": [
+    {
+     "ms": 118,
+     "petikan": "digantikan dengan Tawi Sli"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-04",
+   "sub": "6.2",
+   "aras": "rendah",
+   "soalan": "Siapakah pemimpin Singapura yang membawa kempen Malaysian Malaysia?",
+   "pilihan": [
+    "Lee Kuan Yew",
+    "David Marshall",
+    "Tan Siew Sin",
+    "V.T. Sambanthan"
+   ],
+   "jawapan": 0,
+   "huraian": "Kempen ini menuntut hak sama rata untuk semua kaum.",
+   "bukti": [
+    {
+     "ms": 119,
+     "petikan": "Kuan Yew menuntut hak sama rata"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-05",
+   "sub": "6.2",
+   "aras": "rendah",
+   "soalan": "Bilakah Parlimen Malaysia meluluskan pemisahan Singapura?",
+   "pilihan": [
+    "9 Ogos 1965",
+    "21 Julai 1964",
+    "16 September 1963",
+    "13 Mei 1969"
+   ],
+   "jawapan": 0,
+   "huraian": "Usul pemisahan dibawa ke Parlimen oleh Tunku Abdul Rahman.",
+   "bukti": [
+    {
+     "ms": 120,
+     "petikan": "9 Ogos 1965"
+    },
+    {
+     "ms": 120,
+     "petikan": "Parlimen meluluskan rang undang-undang pemisahan"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-06",
+   "sub": "6.3",
+   "aras": "rendah",
+   "soalan": "Apakah parti yang dibentuk oleh komunis Sarawak di Kalimantan?",
+   "pilihan": [
+    "Parti Komunis Kalimantan Utara",
+    "Parti Komunis Malaya",
+    "Parti Rakyat Brunei",
+    "Parti Kebangsaan Melayu Malaya"
+   ],
+   "jawapan": 0,
+   "huraian": "Parti ini dikenali sebagai PKKU dan bergerak melalui PARAKU dan PGRS.",
+   "bukti": [
+    {
+     "ms": 121,
+     "petikan": "membentuk Parti Komunis Kalimantan Utara (PKKU)"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-07",
+   "sub": "6.3",
+   "aras": "rendah",
+   "soalan": "Apakah nama rancangan petempatan baharu di sepanjang Jalan Kuching-Serian?",
+   "pilihan": [
+    "Operasi Hammer",
+    "Operasi Ngayau",
+    "Operasi Jala Raja",
+    "Operasi Letter Box"
+   ],
+   "jawapan": 0,
+   "huraian": "Kaedahnya sama seperti Rancangan Briggs.",
+   "bukti": [
+    {
+     "ms": 122,
+     "petikan": "hati rakyat ini dinamakan Operasi Hammer"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-08",
+   "sub": "6.3",
+   "aras": "rendah",
+   "soalan": "Apakah badan keselamatan yang dibentuk di Bahagian Ketiga Sarawak pada tahun 1972?",
+   "pilihan": [
+    "RASCOM",
+    "MAGERAN",
+    "PARAKU",
+    "MAPEN"
+   ],
+   "jawapan": 0,
+   "huraian": "RASCOM ialah Rajang Area Security Command.",
+   "bukti": [
+    {
+     "ms": 123,
+     "petikan": "Rajang Area Security Command (RASCOM) dibentuk"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-09",
+   "sub": "6.3",
+   "aras": "rendah",
+   "soalan": "Siapakah Ketua Menteri Sarawak yang menandatangani memorandum persefahaman di Rumah Sri Aman?",
+   "pilihan": [
+    "Abdul Rahman Ya’kub",
+    "Stephen Kalong Ningkan",
+    "Tawi Sli",
+    "Bong Kee Chok"
+   ],
+   "jawapan": 0,
+   "huraian": "Bong Kee Chok ialah pemimpin komunis yang menyatakan hasrat untuk berunding.",
+   "bukti": [
+    {
+     "ms": 123,
+     "petikan": "Rahman Ya’kub selaku Ketua Menteri Sarawak"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-10",
+   "sub": "6.3",
+   "aras": "rendah",
+   "soalan": "Siapakah Ketua Polis Negara yang ditembak mati oleh komunis pada tahun 1974?",
+   "pilihan": [
+    "Abdul Rahman Hashim",
+    "Khoo Chong Kong",
+    "Claude Fenner",
+    "Mohd Amin Osman"
+   ],
+   "jawapan": 0,
+   "huraian": "Khoo Chong Kong ialah Ketua Polis Negeri Perak yang dibunuh pada tahun 1975.",
+   "bukti": [
+    {
+     "ms": 124,
+     "petikan": "menembak mati Ketua Polis Negara"
+    },
+    {
+     "ms": 124,
+     "petikan": "Abdul Rahman Hashim di Kuala Lumpur"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-11",
+   "sub": "6.3",
+   "aras": "rendah",
+   "soalan": "Apakah monumen di Kuala Lumpur yang diletupkan oleh PKM pada 26 Ogos 1975?",
+   "pilihan": [
+    "Tugu Negara",
+    "Stadium Merdeka",
+    "Istana Budaya",
+    "Muzium Tentera Darat"
+   ],
+   "jawapan": 0,
+   "huraian": "Peristiwa ini menimbulkan kemarahan rakyat terhadap komunis.",
+   "bukti": [
+    {
+     "ms": 125,
+     "petikan": "Pada pagi 26 Ogos 1975, PKM meletupkan Tugu"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-12",
+   "sub": "6.3",
+   "aras": "rendah",
+   "soalan": "Apakah perjanjian yang menamatkan gerakan bersenjata PKM pada 2 Disember 1989?",
+   "pilihan": [
+    "Perjanjian Hat Yai",
+    "Perjanjian London",
+    "Perjanjian Pangkor",
+    "Perjanjian Bangkok"
+   ],
+   "jawapan": 0,
+   "huraian": "Perjanjian ini melibatkan PKM, Malaysia dan Thailand.",
+   "bukti": [
+    {
+     "ms": 125,
+     "petikan": "Perjanjian Hat Yai pula diadakan pada 2 Disember 1989"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-13",
+   "sub": "6.4",
+   "aras": "rendah",
+   "soalan": "Apakah tempoh pelaksanaan Rancangan Malaysia Pertama?",
+   "pilihan": [
+    "1966–1970",
+    "1956–1960",
+    "1961–1965",
+    "1971–1975"
+   ],
+   "jawapan": 0,
+   "huraian": "Rancangan ini melibatkan Semenanjung Malaysia, Sarawak dan Sabah.",
+   "bukti": [
+    {
+     "ms": 126,
+     "petikan": "Rancangan Malaysia Pertama (1966–1970)"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-14",
+   "sub": "6.4",
+   "aras": "rendah",
+   "soalan": "Siapakah Menteri Pembangunan Negara dan Luar Bandar semasa Rancangan Malaysia Pertama diperkenalkan?",
+   "pilihan": [
+    "Tun Abdul Razak Hussein",
+    "Tunku Abdul Rahman Putra",
+    "Dr. Ismail Abdul Rahman",
+    "Muhammad Ghazali Shafie"
+   ],
+   "jawapan": 0,
+   "huraian": "Beliau juga ialah Timbalan Perdana Menteri.",
+   "bukti": [
+    {
+     "ms": 127,
+     "petikan": "Menteri merangkap Menteri Pembangunan"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-15",
+   "sub": "6.4",
+   "aras": "rendah",
+   "soalan": "Apakah program yang diperkenalkan untuk mengurangkan kadar kelahiran?",
+   "pilihan": [
+    "Perancang Keluarga",
+    "Rancangan Briggs",
+    "Operasi Harapan",
+    "Buku Hijau"
+   ],
+   "jawapan": 0,
+   "huraian": "Program ini diperkenalkan semasa Rancangan Malaysia Pertama.",
+   "bukti": [
+    {
+     "ms": 128,
+     "petikan": "Memperkenalkan program Perancang"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-16",
+   "sub": "6.5",
+   "aras": "rendah",
+   "soalan": "Apakah peristiwa yang berlaku beberapa hari sebelum rusuhan kaum 13 Mei 1969?",
+   "pilihan": [
+    "Pilihan Raya Umum Ketiga",
+    "Pemisahan Singapura",
+    "Pengeboman Tugu Negara",
+    "Krisis perlembagaan Sarawak"
+   ],
+   "jawapan": 0,
+   "huraian": "Keputusan pilihan raya menimbulkan ketegangan antara penyokong parti politik.",
+   "bukti": [
+    {
+     "ms": 129,
+     "petikan": "bermula beberapa hari setelah diadakan"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-17",
+   "sub": "6.5",
+   "aras": "rendah",
+   "soalan": "Siapakah pengerusi Majlis Gerakan Negara (MAGERAN)?",
+   "pilihan": [
+    "Tun Abdul Razak Hussein",
+    "Tunku Abdul Rahman Putra",
+    "Tan Siew Sin",
+    "V.T. Sambanthan"
+   ],
+   "jawapan": 0,
+   "huraian": "MAGERAN diberi kuasa memerintah semasa darurat.",
+   "bukti": [
+    {
+     "ms": 130,
+     "petikan": "dipengerusikan oleh Tun Abdul Razak Hussein"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-18",
+   "sub": "6.5",
+   "aras": "rendah",
+   "soalan": "Siapakah yang memperkenankan penubuhan MAGERAN?",
+   "pilihan": [
+    "Yang di-Pertuan Agong",
+    "Ketua Polis Negara",
+    "Yang di-Pertua Dewan Negara",
+    "Pesuruhjaya Tinggi British"
+   ],
+   "jawapan": 0,
+   "huraian": "MAGERAN ditubuhkan selepas pengisytiharan darurat.",
+   "bukti": [
+    {
+     "ms": 130,
+     "petikan": "Yang di-Pertuan Agong memperkenankan penubuhan Majlis Gerakan Negara"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-19",
+   "sub": "6.5",
+   "aras": "rendah",
+   "soalan": "Sultan negeri manakah yang menasihati rakyat agar menjaga keamanan semasa rusuhan kaum 1969?",
+   "pilihan": [
+    "Perak",
+    "Kelantan",
+    "Terengganu",
+    "Perlis"
+   ],
+   "jawapan": 0,
+   "huraian": "Baginda ialah Sultan Idris Iskandar Shah II.",
+   "bukti": [
+    {
+     "ms": 131,
+     "petikan": "Semasa berlakunya rusuhan kaum, Sultan Perak"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-20",
+   "sub": "6.5",
+   "aras": "rendah",
+   "soalan": "Apakah jawatankuasa yang ditubuhkan oleh pemimpin masyarakat di Perak selepas rusuhan kaum?",
+   "pilihan": [
+    "Jawatankuasa Muhibah",
+    "Jawatankuasa Kabinet",
+    "Jawatankuasa Kerja",
+    "Jawatankuasa Cobbold"
+   ],
+   "jawapan": 0,
+   "huraian": "Jawatankuasa ini menulis surat merayu penduduk agar bertenang.",
+   "bukti": [
+    {
+     "ms": 131,
+     "petikan": "politik negeri Perak menubuhkan Jawatankuasa"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-21",
+   "sub": "6.1",
+   "aras": "sederhana",
+   "soalan": "Mengapakah pembinaan sistem perhubungan menjadi cabaran di Sarawak dan Sabah?",
+   "pilihan": [
+    "Saiz kedua-dua negeri itu besar",
+    "Penduduknya enggan berpindah",
+    "Kedua-duanya tiada sungai besar",
+    "Kerajaan melarang pembinaan jalan"
+   ],
+   "jawapan": 0,
+   "huraian": "Penduduk masih bergantung pada pengangkutan air.",
+   "bukti": [
+    {
+     "ms": 117,
+     "petikan": "Saiz negeri yang besar bagi Sarawak dan Sabah"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-22",
+   "sub": "6.1",
+   "aras": "sederhana",
+   "soalan": "Apakah usaha kerajaan memajukan ekonomi dan pendidikan di Sarawak dan Sabah?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Penduduk pula diberi peluang menyertai kegiatan ekonomi petroleum.",
+   "bukti": [
+    {
+     "ms": 117,
+     "petikan": "mempelbagaikan"
+    },
+    {
+     "ms": 117,
+     "petikan": "membina sekolah dan melatih tenaga guru"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Mempelbagaikan pertanian komersial",
+    "Membina sekolah",
+    "Menghentikan kegiatan petroleum",
+    "Melatih tenaga guru"
+   ]
+  },
+  {
+   "id": "t5b06-23",
+   "sub": "6.1",
+   "aras": "sederhana",
+   "soalan": "Bagaimanakah kedudukan geografi menyukarkan integrasi nasional?",
+   "pilihan": [
+    "Semenanjung jauh dari Sarawak dan Sabah",
+    "Setiap negeri mempunyai iklim yang berbeza",
+    "Sarawak dan Sabah tidak mempunyai pelabuhan",
+    "Semenanjung dikelilingi oleh banjaran tinggi"
+   ],
+   "jawapan": 0,
+   "huraian": "Jarak yang jauh menyukarkan usaha memupuk semangat satu negara.",
+   "bukti": [
+    {
+     "ms": 118,
+     "petikan": "yang jauh menjadi cabaran kepada"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-24",
+   "sub": "6.2",
+   "aras": "sederhana",
+   "soalan": "Apakah faktor ekonomi yang membawa kepada pemisahan Singapura?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Pinjaman RM150 juta itu bertujuan membangunkan Sarawak dan Sabah.",
+   "bukti": [
+    {
+     "ms": 119,
+     "petikan": "Singapura menuntut pembukaan pasaran"
+    },
+    {
+     "ms": 119,
+     "petikan": "tambahan cukai yang perlu diberikan"
+    },
+    {
+     "ms": 119,
+     "petikan": "mahu mengenakan kadar faedah"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Tuntutan pasaran bersama",
+    "Bantahan terhadap tambahan cukai",
+    "Isu kadar faedah pinjaman",
+    "Kejatuhan harga getah"
+   ]
+  },
+  {
+   "id": "t5b06-25",
+   "sub": "6.2",
+   "aras": "sederhana",
+   "soalan": "Mengapakah kempen Malaysian Malaysia menimbulkan keresahan?",
+   "pilihan": [
+    "Menyentuh isu hak antara kaum",
+    "Menuntut penghapusan mata wang",
+    "Meminta bantuan tentera Indonesia",
+    "Menolak pembangunan pelabuhan"
+   ],
+   "jawapan": 0,
+   "huraian": "Ketegangan yang sama dikaitkan dengan rusuhan kaum di Singapura pada Julai 1964.",
+   "bukti": [
+    {
+     "ms": 119,
+     "petikan": "kaum menimbulkan keresahan dalam"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-26",
+   "sub": "6.3",
+   "aras": "sederhana",
+   "soalan": "Apakah langkah perang saraf di Sarawak?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 2,
+   "huraian": "Kerajaan turut membina kemudahan perhubungan bagi memenangi hati rakyat.",
+   "bukti": [
+    {
+     "ms": 121,
+     "petikan": "Menyebarkan risalah untuk menyampaikan maklumat"
+    },
+    {
+     "ms": 121,
+     "petikan": "Tawaran program pengampunan"
+    },
+    {
+     "ms": 121,
+     "petikan": "Mengisytiharkan kawasan putih"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Menyebarkan risalah",
+    "Menubuhkan parti komunis",
+    "Menawarkan pengampunan",
+    "Mengisytiharkan kawasan putih"
+   ]
+  },
+  {
+   "id": "t5b06-27",
+   "sub": "6.3",
+   "aras": "sederhana",
+   "soalan": "Apakah tujuan strategi Counterinsurgency (COIN)?",
+   "pilihan": [
+    "Memenangi hati dan fikiran rakyat",
+    "Menambah hasil cukai kerajaan",
+    "Memindahkan ibu negara ke utara",
+    "Menggantikan pasukan polis tempatan"
+   ],
+   "jawapan": 0,
+   "huraian": "COIN menggabungkan pasukan keselamatan, ahli politik dan agensi kerajaan.",
+   "bukti": [
+    {
+     "ms": 125,
+     "petikan": "untuk memenangi hati dan fikiran"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-28",
+   "sub": "6.3",
+   "aras": "sederhana",
+   "soalan": "Mengapakah Malaysia bekerjasama dengan Thailand untuk membanteras komunis?",
+   "pilihan": [
+    "Komunis berkhemah di luar sempadan negara",
+    "Thailand membiayai pasukan tentera Malaysia",
+    "Komunis menubuhkan kerajaan di Bangkok",
+    "Malaysia tidak mempunyai pasukan polis"
+   ],
+   "jawapan": 0,
+   "huraian": "Langkah yang diambil termasuk membina pagar sempadan dan operasi bersama.",
+   "bukti": [
+    {
+     "ms": 125,
+     "petikan": "mereka membina khemah di luar"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-29",
+   "sub": "6.4",
+   "aras": "sederhana",
+   "soalan": "Apakah masalah ekonomi negara sebelum pertanian dipelbagaikan?",
+   "pilihan": [
+    "Terlalu bergantung pada getah dan bijih timah",
+    "Terlalu banyak kilang kereta di luar bandar",
+    "Petani memperoleh pendapatan paling tinggi",
+    "Harga semua bahan mentah sentiasa meningkat"
+   ],
+   "jawapan": 0,
+   "huraian": "Kejatuhan harga bahan mentah menjejaskan pendapatan negara.",
+   "bukti": [
+    {
+     "ms": 127,
+     "petikan": "Terlalu bergantung pada eksport getah"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-30",
+   "sub": "6.4",
+   "aras": "sederhana",
+   "soalan": "Bagaimanakah kerajaan menangani masalah pengangguran dalam Rancangan Malaysia Pertama?",
+   "pilihan": [
+    "Menubuhkan pusat latihan vokasional",
+    "Menghantar penganggur ke luar negara",
+    "Menutup kawasan perkilangan baharu",
+    "Mengurangkan bilangan sekolah teknikal"
+   ],
+   "jawapan": 0,
+   "huraian": "Kerajaan turut meluaskan peluang pekerjaan kepada penduduk.",
+   "bukti": [
+    {
+     "ms": 128,
+     "petikan": "Menubuhkan pusat latihan vokasional"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-31",
+   "sub": "6.5",
+   "aras": "sederhana",
+   "soalan": "Apakah tindakan kerajaan semasa darurat 1969?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Perlembagaan turut digantung sehingga keadaan kembali terkawal.",
+   "bukti": [
+    {
+     "ms": 129,
+     "petikan": "Perlembagaan digantung manakala Parlimen ditangguh"
+    },
+    {
+     "ms": 129,
+     "petikan": "menguatkuasakan perintah berkurung"
+    },
+    {
+     "ms": 129,
+     "petikan": "Semua berita daripada pihak media ditapis"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Parlimen ditangguhkan",
+    "Perintah berkurung dikuatkuasakan",
+    "Pilihan raya baharu diadakan serta-merta",
+    "Berita daripada media ditapis"
+   ]
+  },
+  {
+   "id": "t5b06-32",
+   "sub": "6.5",
+   "aras": "sederhana",
+   "soalan": "Apakah dua masalah utama yang perlu diselesaikan oleh MAGERAN?",
+   "pilihan": [
+    "Perpaduan kaum dan jurang ekonomi",
+    "Konfrontasi dan tuntutan wilayah Sabah",
+    "Kekurangan guru dan bangunan sekolah",
+    "Pemisahan Singapura dan krisis Sarawak"
+   ],
+   "jawapan": 0,
+   "huraian": "Ketidakseimbangan ekonomi antara kaum ialah antara punca ketegangan.",
+   "bukti": [
+    {
+     "ms": 130,
+     "petikan": "MAGERAN ialah masalah perpaduan kaum dan"
+    }
+   ]
+  },
+  {
+   "id": "t5b06-33",
+   "sub": "6.1",
+   "aras": "tinggi",
+   "soalan": "Apakah kesan yang mungkin berlaku jika pembangunan antara wilayah tidak seimbang?",
+   "pilihan": [
+    "Rasa tidak puas hati dan perpaduan terjejas",
+    "Semua penduduk menikmati pendapatan yang sama",
+    "Kerajaan tidak perlu membina kemudahan asas",
+    "Hubungan antara wilayah menjadi lebih erat"
+   ],
+   "jawapan": 0,
+   "huraian": "Keseimbangan pembangunan penting supaya semua rakyat berkongsi kemakmuran.",
+   "bukti": [
+    {
+     "ms": 116,
+     "petikan": "cabaran bagi menyeimbangkan pembangunan dan ekonomi"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b06-34",
+   "sub": "6.1",
+   "aras": "tinggi",
+   "soalan": "Apakah pengajaran daripada krisis politik di Sarawak pada tahun 1966?",
+   "pilihan": [
+    "Kestabilan politik penting untuk keamanan",
+    "Pemimpin tidak boleh dicabar di mahkamah",
+    "Darurat perlu diisytiharkan setiap tahun",
+    "Council Negri tidak diperlukan oleh rakyat"
+   ],
+   "jawapan": 0,
+   "huraian": "Krisis kepimpinan menyebabkan ketidakstabilan yang mengancam keselamatan.",
+   "bukti": [
+    {
+     "ms": 118,
+     "petikan": "berlaku ketidakstabilan di Sarawak yang mengancam"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b06-35",
+   "sub": "6.2",
+   "aras": "tinggi",
+   "soalan": "Apakah nilai yang ditunjukkan apabila isu Singapura diselesaikan melalui rundingan?",
+   "pilihan": [
+    "Mengutamakan jalan damai",
+    "Mengelakkan tanggungjawab",
+    "Mementingkan kaum sendiri",
+    "Bergantung kepada kuasa asing"
+   ],
+   "jawapan": 0,
+   "huraian": "Konflik dapat diselesaikan tanpa kekerasan demi kepentingan kedua-dua pihak.",
+   "bukti": [
+    {
+     "ms": 120,
+     "petikan": "menggunakan saluran rundingan untuk menyelesaikan isu ini"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b06-36",
+   "sub": "6.3",
+   "aras": "tinggi",
+   "soalan": "Apakah persamaan Operasi Hammer dengan Rancangan Briggs?",
+   "pilihan": [
+    "Memutuskan sokongan penduduk kepada komunis",
+    "Membawa masuk tentera dari negara Komanwel",
+    "Menyerahkan kawasan hutan kepada komunis",
+    "Menggalakkan penduduk membuka ladang getah"
+   ],
+   "jawapan": 0,
+   "huraian": "Penduduk dipindahkan ke petempatan baharu yang dikawal supaya komunis tidak mendapat bantuan.",
+   "bukti": [
+    {
+     "ms": 122,
+     "petikan": "dalam Rancangan Briggs untuk dilaksanakan"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b06-37",
+   "sub": "6.3",
+   "aras": "tinggi",
+   "soalan": "Mengapakah tawaran pengampunan boleh lebih berkesan daripada serangan semata-mata?",
+   "pilihan": [
+    "Membuka peluang kembali kepada masyarakat",
+    "Membolehkan komunis menubuhkan kerajaan",
+    "Menjadikan pasukan keselamatan tidak penting",
+    "Menunjukkan bahawa jenayah tidak salah"
+   ],
+   "jawapan": 0,
+   "huraian": "Pertumpahan darah dapat dikurangkan apabila anggota komunis menyerah diri.",
+   "bukti": [
+    {
+     "ms": 121,
+     "petikan": "Tawaran program pengampunan kepada anggota komunis"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b06-38",
+   "sub": "6.4",
+   "aras": "tinggi",
+   "soalan": "Bagaimanakah latihan vokasional menyumbang kepada negara?",
+   "pilihan": [
+    "Melahirkan pekerja mahir untuk industri",
+    "Mengurangkan minat belia untuk bekerja",
+    "Menambah kebergantungan pada bijih timah",
+    "Menghalang pembukaan kawasan kilang baharu"
+   ],
+   "jawapan": 0,
+   "huraian": "Tenaga mahir menyokong perkilangan dan mengurangkan pengangguran.",
+   "bukti": [
+    {
+     "ms": 128,
+     "petikan": "Menubuhkan pusat latihan vokasional"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b06-39",
+   "sub": "6.5",
+   "aras": "tinggi",
+   "soalan": "Apakah iktibar daripada kempen yang menggunakan sentimen kaum?",
+   "pilihan": [
+    "Isu sensitif perlu ditangani dengan berhemah",
+    "Kempen pilihan raya perlu dilarang selamanya",
+    "Hanya satu kaum wajar menyertai pilihan raya",
+    "Pengundi tidak perlu mengetahui isu semasa"
+   ],
+   "jawapan": 0,
+   "huraian": "Provokasi boleh merosakkan hubungan antara kaum.",
+   "bukti": [
+    {
+     "ms": 129,
+     "petikan": "berkempen menggunakan sentimen perkauman"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b06-40",
+   "sub": "6.5",
+   "aras": "tinggi",
+   "soalan": "Apakah tindakan pengguna media sosial yang selari dengan usaha memulihkan keamanan pada tahun 1969?",
+   "pilihan": [
+    "Menyemak kesahihan berita sebelum berkongsi",
+    "Menyebarkan semua berita dengan segera",
+    "Membalas hinaan dengan hinaan yang sama",
+    "Menyembunyikan ancaman daripada polis"
+   ],
+   "jawapan": 0,
+   "huraian": "Pada tahun 1969, berita ditapis untuk memastikan kesahihannya.",
+   "bukti": [
+    {
+     "ms": 129,
+     "petikan": "ditapis bagi memastikan kesahihannya"
+    }
+   ],
+   "jenis": "tafsiran"
+  }
+ ],
+ "kertas2": [
+  {
+   "id": "t5b06-a1",
+   "bahagian": "A",
+   "tajuk": "Pemisahan Singapura",
+   "sub": "6.2",
+   "soalan": [
+    {
+     "teks": "Nyatakan faktor ekonomi yang menyebabkan pemisahan Singapura.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Tuntutan supaya pasaran bersama disegerakan",
+       "bukti": [
+        {
+         "ms": 119,
+         "petikan": "Singapura menuntut pembukaan pasaran"
+        }
+       ]
+      },
+      {
+       "isi": "Tidak puas hati terhadap tambahan cukai kepada Kerajaan Persekutuan",
+       "bukti": [
+        {
+         "ms": 119,
+         "petikan": "tambahan cukai yang perlu diberikan"
+        }
+       ]
+      },
+      {
+       "isi": "Mahu mengenakan kadar faedah terhadap pinjaman",
+       "bukti": [
+        {
+         "ms": 119,
+         "petikan": "mahu mengenakan kadar faedah"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan peristiwa yang membawa kepada pemisahan Singapura.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Rundingan Tun Abdul Razak dengan Lee Kuan Yew gagal",
+       "bukti": [
+        {
+         "ms": 120,
+         "petikan": "Kegagalan rundingan Tun Abdul"
+        }
+       ]
+      },
+      {
+       "isi": "Kabinet bersetuju dengan rancangan pemisahan",
+       "bukti": [
+        {
+         "ms": 120,
+         "petikan": "bersetuju dengan rancangan pemisahan"
+        }
+       ]
+      },
+      {
+       "isi": "Tunku dan Lee Kuan Yew menandatangani persetujuan",
+       "bukti": [
+        {
+         "ms": 120,
+         "petikan": "dan Lee Kuan Yew menandatangani"
+        }
+       ]
+      },
+      {
+       "isi": "Parlimen meluluskan rang undang-undang pemisahan",
+       "bukti": [
+        {
+         "ms": 120,
+         "petikan": "Parlimen meluluskan rang undang-undang pemisahan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Mengapakah rundingan ialah cara terbaik untuk menyelesaikan konflik?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Mengelakkan kekerasan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Semua pihak dapat menyatakan pandangan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Hubungan baik dapat dikekalkan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Persetujuan yang adil dapat dicapai",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menjimatkan kos dan masa",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b06-a2",
+   "bahagian": "A",
+   "tajuk": "Rancangan Malaysia Pertama",
+   "sub": "6.4",
+   "soalan": [
+    {
+     "teks": "Nyatakan isu ekonomi yang dihadapi sebelum Rancangan Malaysia Pertama.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Terlalu bergantung pada getah dan bijih timah",
+       "bukti": [
+        {
+         "ms": 127,
+         "petikan": "Terlalu bergantung pada eksport getah"
+        }
+       ]
+      },
+      {
+       "isi": "Kejatuhan harga bahan mentah",
+       "bukti": [
+        {
+         "ms": 127,
+         "petikan": "Kejatuhan harga bahan mentah"
+        }
+       ]
+      },
+      {
+       "isi": "Petani berpendapatan rendah",
+       "bukti": [
+        {
+         "ms": 127,
+         "petikan": "Petani masih merupakan golongan"
+        }
+       ]
+      },
+      {
+       "isi": "Peluang pekerjaan terhad",
+       "bukti": [
+        {
+         "ms": 128,
+         "petikan": "Peluang pekerjaan yang terhad"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan usaha kerajaan menangani isu tersebut.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Mempelbagaikan pertanian seperti kelapa sawit dan koko",
+       "bukti": [
+        {
+         "ms": 127,
+         "petikan": "terutama kelapa sawit dan koko"
+        }
+       ]
+      },
+      {
+       "isi": "Mencari pasaran baharu bagi getah dan bijih timah",
+       "bukti": [
+        {
+         "ms": 127,
+         "petikan": "Mencari pasaran baharu bagi getah"
+        }
+       ]
+      },
+      {
+       "isi": "Menubuhkan pusat latihan vokasional dan teknikal",
+       "bukti": [
+        {
+         "ms": 128,
+         "petikan": "Menubuhkan pusat latihan vokasional"
+        }
+       ]
+      },
+      {
+       "isi": "Meluaskan peluang pekerjaan",
+       "bukti": [
+        {
+         "ms": 128,
+         "petikan": "Meluaskan peluang pekerjaan kepada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Bagaimanakah anda dapat menyediakan diri untuk pasaran kerja masa depan?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Menguasai kemahiran digital",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Belajar bersungguh-sungguh",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengikuti latihan vokasional",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menguasai beberapa bahasa",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Sentiasa belajar perkara baharu",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b06-b1",
+   "bahagian": "B",
+   "tajuk": "Menangani ancaman komunis",
+   "sub": "6.3",
+   "soalan": [
+    {
+     "teks": "Terangkan perang saraf yang dilaksanakan di Sarawak.",
+     "markah": 5,
+     "skema": [
+      {
+       "isi": "Mengadakan perhimpunan awam",
+       "bukti": [
+        {
+         "ms": 121,
+         "petikan": "Mengadakan perhimpunan awam"
+        }
+       ]
+      },
+      {
+       "isi": "Menyebarkan risalah tentang bahaya komunis",
+       "bukti": [
+        {
+         "ms": 121,
+         "petikan": "Menyebarkan risalah untuk menyampaikan maklumat"
+        }
+       ]
+      },
+      {
+       "isi": "Mengisytiharkan kawasan putih",
+       "bukti": [
+        {
+         "ms": 121,
+         "petikan": "Mengisytiharkan kawasan putih"
+        }
+       ]
+      },
+      {
+       "isi": "Menawarkan pengampunan",
+       "bukti": [
+        {
+         "ms": 121,
+         "petikan": "Tawaran program pengampunan"
+        }
+       ]
+      },
+      {
+       "isi": "Membangunkan kemudahan perhubungan",
+       "bukti": [
+        {
+         "ms": 121,
+         "petikan": "menyediakan kemudahan perhubungan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Huraikan ancaman komunis di Semenanjung Malaysia dan usaha mengatasinya.",
+     "markah": 7,
+     "skema": [
+      {
+       "isi": "Serang hendap di Kroh mengorbankan 16 anggota keselamatan",
+       "bukti": [
+        {
+         "ms": 124,
+         "petikan": "pasukan keselamatan di Kroh, Perak"
+        }
+       ]
+      },
+      {
+       "isi": "Ketua Polis Negara dibunuh pada tahun 1974",
+       "bukti": [
+        {
+         "ms": 124,
+         "petikan": "menembak mati Ketua Polis Negara"
+        }
+       ]
+      },
+      {
+       "isi": "Ketua Polis Negeri Perak dibunuh pada tahun 1975",
+       "bukti": [
+        {
+         "ms": 124,
+         "petikan": "menembak mati Ketua Polis Negeri"
+        }
+       ]
+      },
+      {
+       "isi": "Jalan raya dan jambatan kereta api diletupkan",
+       "bukti": [
+        {
+         "ms": 124,
+         "petikan": "Jalan raya dan jambatan kereta api diletupkan"
+        }
+       ]
+      },
+      {
+       "isi": "Tugu Negara dibom pada tahun 1975",
+       "bukti": [
+        {
+         "ms": 125,
+         "petikan": "Pada pagi 26 Ogos 1975, PKM meletupkan Tugu"
+        }
+       ]
+      },
+      {
+       "isi": "Strategi COIN dilaksanakan",
+       "bukti": [
+        {
+         "ms": 125,
+         "petikan": "Strategi Counterinsurgency (COIN)"
+        }
+       ]
+      },
+      {
+       "isi": "Kerjasama sempadan dengan Thailand",
+       "bukti": [
+        {
+         "ms": 125,
+         "petikan": "Perjanjian Kerjasama Sempadan"
+        }
+       ]
+      },
+      {
+       "isi": "Perjanjian Hat Yai membubarkan unit bersenjata PKM",
+       "bukti": [
+        {
+         "ms": 125,
+         "petikan": "PKM bersetuju membubarkan unit"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Cadangkan cara menghargai jasa pasukan keselamatan.",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Mematuhi undang-undang",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mendoakan keselamatan mereka",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyertai Hari Pahlawan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Memberikan maklumat tentang jenayah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menjaga nama baik pasukan keselamatan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Membantu keluarga anggota yang terkorban",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyertai badan beruniform",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Belajar tentang pengorbanan mereka",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengekalkan perpaduan",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b06-b2",
+   "bahagian": "B",
+   "tajuk": "Peristiwa 13 Mei 1969",
+   "sub": "6.5",
+   "soalan": [
+    {
+     "teks": "Jelaskan faktor yang mencetuskan rusuhan kaum 13 Mei 1969.",
+     "markah": 5,
+     "skema": [
+      {
+       "isi": "Ketidakseimbangan ekonomi dan sosial",
+       "bukti": [
+        {
+         "ms": 129,
+         "petikan": "ketidakseimbangan dalam ekonomi dan sosial"
+        }
+       ]
+      },
+      {
+       "isi": "Ketegangan akibat pilihan raya umum",
+       "bukti": [
+        {
+         "ms": 129,
+         "petikan": "Ketegangan bermula dengan kempen pilihan raya"
+        }
+       ]
+      },
+      {
+       "isi": "PKM mengambil kesempatan memecahbelahkan kaum",
+       "bukti": [
+        {
+         "ms": 129,
+         "petikan": "PKM mengambil kesempatan semasa pilihan raya"
+        }
+       ]
+      },
+      {
+       "isi": "Kempen menggunakan sentimen kaum dan agama",
+       "bukti": [
+        {
+         "ms": 129,
+         "petikan": "berkempen menggunakan sentimen perkauman"
+        }
+       ]
+      },
+      {
+       "isi": "Perarakan kemenangan tidak terkawal",
+       "bukti": [
+        {
+         "ms": 129,
+         "petikan": "Perarakan kemenangan pilihan raya tidak terkawal"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Huraikan langkah yang diambil untuk memulihkan keamanan.",
+     "markah": 7,
+     "skema": [
+      {
+       "isi": "Perlembagaan digantung dan Parlimen ditangguhkan",
+       "bukti": [
+        {
+         "ms": 129,
+         "petikan": "Perlembagaan digantung manakala Parlimen ditangguh"
+        }
+       ]
+      },
+      {
+       "isi": "Perintah berkurung dikuatkuasakan",
+       "bukti": [
+        {
+         "ms": 129,
+         "petikan": "menguatkuasakan perintah berkurung"
+        }
+       ]
+      },
+      {
+       "isi": "Berita media ditapis",
+       "bukti": [
+        {
+         "ms": 129,
+         "petikan": "Semua berita daripada pihak media ditapis"
+        }
+       ]
+      },
+      {
+       "isi": "Mangsa dipindahkan ke pusat perlindungan",
+       "bukti": [
+        {
+         "ms": 129,
+         "petikan": "Mangsa rusuhan dipindahkan ke pusat perlindungan"
+        }
+       ]
+      },
+      {
+       "isi": "MAGERAN ditubuhkan",
+       "bukti": [
+        {
+         "ms": 130,
+         "petikan": "Yang di-Pertuan Agong memperkenankan penubuhan Majlis Gerakan Negara"
+        }
+       ]
+      },
+      {
+       "isi": "Akta Hasutan 1948 dikuatkuasakan",
+       "bukti": [
+        {
+         "ms": 130,
+         "petikan": "Menguatkuasakan Akta Hasutan 1948"
+        }
+       ]
+      },
+      {
+       "isi": "Sultan Perak menasihati rakyat menjaga keamanan",
+       "bukti": [
+        {
+         "ms": 131,
+         "petikan": "menasihati rakyat"
+        }
+       ]
+      },
+      {
+       "isi": "Jawatankuasa Muhibah ditubuhkan di Perak",
+       "bukti": [
+        {
+         "ms": 131,
+         "petikan": "politik negeri Perak menubuhkan Jawatankuasa"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Bagaimanakah murid dapat mengelakkan ketegangan kaum di sekolah?",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Berkawan tanpa mengira kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghormati amalan agama lain",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Tidak membuat jenaka tentang kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyertai aktiviti kelab bersama-sama",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Belajar dalam kumpulan pelbagai kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Melaporkan kejadian buli",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Meminta maaf apabila bersalah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Meraikan perayaan bersama-sama",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Tidak menyebarkan berita yang belum disahkan",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
