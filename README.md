@@ -46,7 +46,10 @@ Arahan kedua memerlukan `pdftotext`. Ia membuktikan setiap petikan bukti wujud p
 
 1. Cipta `data/t4-bNN.json` mengikut bentuk `data/t4-b01.json`.
 2. Tambah `"fail"` bagi bab itu dalam `data/bab.json`, dan fail itu dalam `sw.js`.
-3. Jalankan kedua-dua semakan di atas.
+3. Lukis gambar bab itu dalam `src/gambar.js`, dan tambah `"ilustrasi"` (tajuk serta bukti halaman) dalam fail babnya.
+4. Jalankan kedua-dua semakan di atas.
+
+Gambar ialah lukisan SVG asal, bukan salinan gambar buku teks.
 
 ## Percanggahan dalam buku teks
 

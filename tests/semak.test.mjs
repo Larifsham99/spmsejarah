@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { medal, BAB_BERGAMBAR } from '../src/gambar.js';
 import { semakStruktur, semakBukti, pilihanUntuk } from '../tools/semak.mjs';
 
 const bab = () => JSON.parse(readFileSync(new URL('../data/t4-b01.json', import.meta.url)));
@@ -20,6 +21,12 @@ test('id soalan unik merentas semua bab', () => {
 test('setiap bab yang sedia disimpan untuk kegunaan luar talian', () => {
   const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
   sedia.forEach(b => assert.ok(sw.includes(`'data/${b.fail}'`), b.fail));
+});
+test('setiap bab ada ilustrasi yang dilukis dan bersumber', () => {
+  assert.deepEqual([...BAB_BERGAMBAR].sort(), sedia.map(b => b.id).sort());
+  BAB_BERGAMBAR.forEach(id => assert.doesNotMatch(medal(id), /NaN|undefined/, id));
+  const d = bab(); delete d.ilustrasi;
+  assert.match(semakStruktur(d).join(), /ilustrasi/);
 });
 test('mengesan id berulang, jawapan luar julat, pilihan sama dan markah skema kurang', () => {
   const d = bab();

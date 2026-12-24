@@ -13,6 +13,7 @@ const ratakan = t => t.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu
 export function semakStruktur(d) {
   const r = [], id = new Set();
   const unik = x => { if (id.has(x)) r.push(`${x}: id berulang`); id.add(x); };
+  if (!d.ilustrasi?.tajuk || !d.ilustrasi.bukti?.length) r.push('ilustrasi tanpa tajuk atau bukti');
   for (const q of d.soalan) {
     unik(q.id);
     if (!q.soalan || !q.huraian) r.push(`${q.id}: soalan atau huraian kosong`);
@@ -41,6 +42,7 @@ export function semakBukti(d, halaman) {
     ...d.soalan.map(q => [q.id, q.bukti]),
     ...d.nota.flatMap(n => n.poin.map(p => [`nota ${n.sub}`, p.bukti])),
     ...d.garisMasa.map(g => [`garis masa ${g.nama}`, g.bukti]),
+    ['ilustrasi', d.ilustrasi?.bukti],
     ...d.tokoh.map(t => [`tokoh ${t.nama}`, t.bukti]),
     ...d.kertas2.flatMap(k => k.soalan.flatMap(s => s.skema.map(x => [k.id, x.bukti]))),
   ].flatMap(([nama, bukti]) => (bukti ?? []).map(b => ({ nama, ...b })));
