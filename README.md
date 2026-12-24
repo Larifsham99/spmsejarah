@@ -2,7 +2,7 @@
 
 Aplikasi web untuk calon SPM Sejarah (1249): nota, latih tubi Kertas 1, latihan Kertas 2, percubaan bermasa dan ulang kaji soalan salah. Tiada log masuk; kemajuan disimpan dalam pelayar pengguna.
 
-**Kandungan sekarang:** Bab 1 hingga 7 bagi Tingkatan 4 dan Tingkatan 5. Semuanya 576 soalan objektif, 28 struktur dan 28 esei.
+**Kandungan sekarang:** Bab 1 hingga 9 bagi Tingkatan 4 dan Tingkatan 5. Semuanya 736 soalan objektif, 36 struktur dan 36 esei.
 
 ## Jalankan
 
@@ -60,3 +60,4 @@ Perkara yang berikut sengaja tidak disoal:
 - Tingkatan 4, hlm. 186 menyatakan PUTERA dan AMCJA bergabung pada Disember 1947, tetapi hlm. 130 menceritakan tindakan bersama mereka pada Julai 1947.
 - Tingkatan 4, hlm. 186 menulis Februari 1954 bagi Persidangan Kebangsaan, tetapi hlm. 191 menulis 1953.
 - Tingkatan 5, hlm. 142 menulis 1 Januari 1973 bagi penubuhan Barisan Nasional, sedangkan Wikipedia menulis 1 Jun 1974.
+- Tingkatan 5, hlm. 207 menulis Dasar Aparteid dilaksanakan hingga tahun 1999, sedangkan Wikipedia menulis 1994. Tarikh tamatnya tidak ditanya.

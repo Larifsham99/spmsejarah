@@ -1,0 +1,1775 @@
+{
+ "id": "t4-b08",
+ "tingkatan": 4,
+ "bab": 8,
+ "tajuk": "Pilihan Raya",
+ "sumber": {
+  "nama": "Sejarah Tingkatan 4 (KSSM)",
+  "penulis": "Ridzuan bin Hasan, Sharifah Afidah binti Syed Hamid, Muslimin bin Fadzil, Subramaniam a/l Raman",
+  "penerbit": "Dewan Bahasa dan Pustaka untuk Kementerian Pendidikan Malaysia",
+  "tahun": 2019,
+  "isbn": "978-983-49-2517-8",
+  "url": "https://ecentral.my/buku-teks-sejarah-tingkatan-4/"
+ },
+ "garisMasa": [
+  {
+   "nama": "Ordinan Pilihan Raya Pihak Berkuasa Tempatan",
+   "abad": "1950",
+   "bukti": [
+    {
+     "ms": 196,
+     "petikan": "diwujudkan pada tahun 1950"
+    }
+   ]
+  },
+  {
+   "nama": "Pilihan raya perbandaran di George Town",
+   "abad": "1951",
+   "bukti": [
+    {
+     "ms": 197,
+     "petikan": "pada tahun 1951. Pilihan Raya Perbandaran George Town"
+    }
+   ]
+  },
+  {
+   "nama": "Pilihan raya perbandaran di Kuala Lumpur",
+   "abad": "Februari 1952",
+   "bukti": [
+    {
+     "ms": 197,
+     "petikan": "diadakan pada Februari 1952"
+    }
+   ]
+  },
+  {
+   "nama": "Penamaan calon",
+   "abad": "15 Jun 1955",
+   "bukti": [
+    {
+     "ms": 200,
+     "petikan": "(15 Jun 1955)"
+    }
+   ]
+  },
+  {
+   "nama": "Pilihan Raya Umum Pertama",
+   "abad": "27 Julai 1955",
+   "bukti": [
+    {
+     "ms": 201,
+     "petikan": "(27 Julai 1955)"
+    }
+   ]
+  },
+  {
+   "nama": "Kabinet pertama diumumkan",
+   "abad": "4 Ogos 1955",
+   "bukti": [
+    {
+     "ms": 206,
+     "petikan": "pada 4 Ogos 1955"
+    }
+   ]
+  },
+  {
+   "nama": "Pembukaan MPP yang baharu",
+   "abad": "31 Ogos 1955",
+   "bukti": [
+    {
+     "ms": 205,
+     "petikan": "pembukaan MPP pada 31 Ogos 1955"
+    }
+   ]
+  },
+  {
+   "nama": "Parlimen ditubuhkan",
+   "abad": "11 September 1959",
+   "bukti": [
+    {
+     "ms": 205,
+     "petikan": "Pada 11 September 1959, Parlimen"
+    }
+   ]
+  }
+ ],
+ "tokoh": [
+  {
+   "nama": "Tunku Abdul Rahman",
+   "peranan": "Ketua Menteri pertama.",
+   "bukti": [
+    {
+     "ms": 204,
+     "petikan": "Tunku Abdul Rahman dilantik sebagai Ketua Menteri"
+    }
+   ]
+  },
+  {
+   "nama": "Sir Donald MacGillivray",
+   "peranan": "Mengisytiharkan pilihan raya dan mengumumkan kabinet pertama.",
+   "bukti": [
+    {
+     "ms": 206,
+     "petikan": "Sir Donald MacGillivray, Pesuruhjaya Tinggi British"
+    }
+   ]
+  },
+  {
+   "nama": "T.E. Smith",
+   "peranan": "Menyelia urusan Pilihan Raya Umum 1955.",
+   "bukti": [
+    {
+     "ms": 200,
+     "petikan": "T.E. Smith untuk menyelia"
+    }
+   ]
+  },
+  {
+   "nama": "Dato’ Abdul Razak Hussein",
+   "peranan": "Menteri Pelajaran.",
+   "bukti": [
+    {
+     "ms": 206,
+     "petikan": "Razak Hussein Menteri Pelajaran"
+    }
+   ]
+  },
+  {
+   "nama": "V.T. Sambanthan",
+   "peranan": "Menteri Buruh.",
+   "bukti": [
+    {
+     "ms": 206,
+     "petikan": "V.T. Sambanthan Menteri Buruh"
+    }
+   ]
+  },
+  {
+   "nama": "Halimaton Abd Majid",
+   "peranan": "Ahli wanita pertama MPP.",
+   "bukti": [
+    {
+     "ms": 205,
+     "petikan": "Halimaton Abd Majid ketika mengangkat sumpah"
+    }
+   ]
+  }
+ ],
+ "nota": [
+  {
+   "sub": "8.1",
+   "tajuk": "Perkembangan pilihan raya",
+   "poin": [
+    {
+     "teks": "Bermula dengan majlis perbandaran, diikuti negeri dan Persekutuan.",
+     "bukti": [
+      {
+       "ms": 196,
+       "petikan": "diikuti peringkat negeri dan seterusnya"
+      }
+     ]
+    },
+    {
+     "teks": "George Town 1951 ialah yang pertama.",
+     "bukti": [
+      {
+       "ms": 197,
+       "petikan": "Pilihan raya majlis perbandaran yang pertama diadakan di George Town"
+      }
+     ]
+    },
+    {
+     "teks": "Kerjasama UMNO-MCA bermula di Kuala Lumpur.",
+     "bukti": [
+      {
+       "ms": 197,
+       "petikan": "mula mengadakan kerjasama dan bergabung"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "8.2",
+   "tajuk": "Pilihan Raya Umum Pertama",
+   "poin": [
+    {
+     "teks": "Sebanyak 52 kerusi MPP dipilih oleh rakyat.",
+     "bukti": [
+      {
+       "ms": 199,
+       "petikan": "sebanyak 52 orang"
+      }
+     ]
+    },
+    {
+     "teks": "Proses: sempadan, pendaftaran, penamaan, kempen, mengundi, pengiraan.",
+     "bukti": [
+      {
+       "ms": 198,
+       "petikan": "pendaftaran pengundi, penamaan calon, mengadakan kempen"
+      }
+     ]
+    },
+    {
+     "teks": "Perikatan memenangi 51 daripada 52 kerusi.",
+     "bukti": [
+      {
+       "ms": 202,
+       "petikan": "Perikatan 52 51"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "8.3",
+   "tajuk": "Majlis Perundangan Persekutuan",
+   "poin": [
+    {
+     "teks": "Perikatan membentuk Kerajaan Persekutuan.",
+     "bukti": [
+      {
+       "ms": 204,
+       "petikan": "parti Perikatan membentuk Kerajaan Persekutuan"
+      }
+     ]
+    },
+    {
+     "teks": "Kuasa British dipindahkan secara beransur-ansur.",
+     "bukti": [
+      {
+       "ms": 204,
+       "petikan": "beransur-ansur dipindahkan kepada rakyat tempatan"
+      }
+     ]
+    },
+    {
+     "teks": "Sistem Ahli dimansuhkan.",
+     "bukti": [
+      {
+       "ms": 204,
+       "petikan": "Sistem Ahli dimansuhkan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "8.4",
+   "tajuk": "Kabinet pertama",
+   "poin": [
+    {
+     "teks": "Dibarisi oleh 10 orang Menteri dan tiga pegawai British.",
+     "bukti": [
+      {
+       "ms": 206,
+       "petikan": "dibarisi oleh 10 orang Menteri"
+      }
+     ]
+    },
+    {
+     "teks": "Membincangkan kewangan, keselamatan dan perkhidmatan awam.",
+     "bukti": [
+      {
+       "ms": 206,
+       "petikan": "Membincangkan soal kewangan"
+      }
+     ]
+    },
+    {
+     "teks": "Meminta kuasa veto Pesuruhjaya Tinggi dibatalkan.",
+     "bukti": [
+      {
+       "ms": 206,
+       "petikan": "Meminta Kuasa Veto Pesuruhjaya Tinggi dibatalkan"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soalan": [
+  {
+   "id": "t4b08-01",
+   "sub": "8.1",
+   "aras": "rendah",
+   "soalan": "Di manakah pilihan raya majlis perbandaran yang pertama diadakan di Tanah Melayu?",
+   "pilihan": [
+    "George Town",
+    "Kuala Lumpur",
+    "Johor Bahru",
+    "Alor Setar"
+   ],
+   "jawapan": 0,
+   "huraian": "Pilihan raya itu berlangsung pada tahun 1951 di Pulau Pinang.",
+   "bukti": [
+    {
+     "ms": 197,
+     "petikan": "Pilihan raya majlis perbandaran yang pertama diadakan di George Town"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-02",
+   "sub": "8.1",
+   "aras": "rendah",
+   "soalan": "Bilakah Pilihan Raya Majlis Perbandaran Kuala Lumpur diadakan?",
+   "pilihan": [
+    "Februari 1952",
+    "Disember 1951",
+    "Ogos 1954",
+    "Julai 1955"
+   ],
+   "jawapan": 0,
+   "huraian": "Sebanyak 12 kerusi dipertandingkan.",
+   "bukti": [
+    {
+     "ms": 197,
+     "petikan": "diadakan pada Februari 1952"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-03",
+   "sub": "8.1",
+   "aras": "rendah",
+   "soalan": "Apakah undang-undang yang membolehkan majlis tempatan mengadakan pilihan raya?",
+   "pilihan": [
+    "Ordinan Pilihan Raya Pihak Berkuasa Tempatan",
+    "Ordinan Kesatuan Sekerja Tanah Melayu 1948",
+    "Akta Pilihan Raya Parlimen Malaysia",
+    "Ordinan Pelajaran Tanah Melayu 1952"
+   ],
+   "jawapan": 0,
+   "huraian": "Ordinan ini diwujudkan pada tahun 1950.",
+   "bukti": [
+    {
+     "ms": 196,
+     "petikan": "Ordinan Pilihan Raya Pihak Berkuasa Tempatan diwujudkan pada tahun 1950"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-04",
+   "sub": "8.1",
+   "aras": "rendah",
+   "soalan": "Apakah dua parti yang mula bekerjasama dalam Pilihan Raya Majlis Perbandaran Kuala Lumpur?",
+   "pilihan": [
+    "UMNO dan MCA",
+    "IMP dan MIC",
+    "PAS dan UMNO",
+    "MCA dan IMP"
+   ],
+   "jawapan": 0,
+   "huraian": "Gabungan awal ini dikenali sebagai Perikatan.",
+   "bukti": [
+    {
+     "ms": 197,
+     "petikan": "mula mengadakan kerjasama dan bergabung"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-05",
+   "sub": "8.2",
+   "aras": "rendah",
+   "soalan": "Siapakah yang mengisytiharkan Pilihan Raya Umum Pertama?",
+   "pilihan": [
+    "Sir Donald MacGillivray",
+    "Sir Gerald Templer",
+    "Sir Henry Gurney",
+    "Oliver Lyttelton"
+   ],
+   "jawapan": 0,
+   "huraian": "Raja-raja Melayu telah bersetuju supaya pilihan raya itu diadakan.",
+   "bukti": [
+    {
+     "ms": 198,
+     "petikan": "Pengisytiharan pilihan raya ini dibuat oleh Sir Donald MacGillivray"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-06",
+   "sub": "8.2",
+   "aras": "rendah",
+   "soalan": "Siapakah Setiausaha Tanah Jajahan British yang ditemui oleh Tunku Abdul Rahman di London pada Mei 1954?",
+   "pilihan": [
+    "Oliver Lyttelton",
+    "Lord Ogmore",
+    "T.E. Smith",
+    "Lord Reid"
+   ],
+   "jawapan": 0,
+   "huraian": "Rundingan itu gagal mendapatkan tiga perlima ahli melalui pilihan raya.",
+   "bukti": [
+    {
+     "ms": 199,
+     "petikan": "Oliver Lyttelton, Setiausaha Tanah Jajahan"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-07",
+   "sub": "8.2",
+   "aras": "rendah",
+   "soalan": "Berapakah kerusi Majlis Perundangan Persekutuan yang dipilih melalui pilihan raya pada tahun 1955?",
+   "pilihan": [
+    "52",
+    "44",
+    "60",
+    "98"
+   ],
+   "jawapan": 0,
+   "huraian": "Bilangan ini dipersetujui oleh British dan Parti Perikatan.",
+   "bukti": [
+    {
+     "ms": 199,
+     "petikan": "sebanyak 52 orang"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-08",
+   "sub": "8.2",
+   "aras": "rendah",
+   "soalan": "Siapakah yang dilantik oleh British untuk menyelia urusan pilihan raya 1955?",
+   "pilihan": [
+    "T.E. Smith",
+    "T.H. Tan",
+    "William Tan",
+    "M.J. Hogan"
+   ],
+   "jawapan": 0,
+   "huraian": "Beliau juga menulis laporan tentang pilihan raya tersebut.",
+   "bukti": [
+    {
+     "ms": 200,
+     "petikan": "T.E. Smith untuk menyelia"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-09",
+   "sub": "8.2",
+   "aras": "rendah",
+   "soalan": "Berapakah had umur minimum pengundi dalam Pilihan Raya Umum 1955?",
+   "pilihan": [
+    "21 tahun",
+    "18 tahun",
+    "25 tahun",
+    "30 tahun"
+   ],
+   "jawapan": 0,
+   "huraian": "Had umur yang sama dikenakan kepada calon.",
+   "bukti": [
+    {
+     "ms": 200,
+     "petikan": "Berumur 21 tahun ke atas"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-10",
+   "sub": "8.2",
+   "aras": "rendah",
+   "soalan": "Bilakah hari mengundi bagi Pilihan Raya Umum Pertama?",
+   "pilihan": [
+    "27 Julai 1955",
+    "15 Jun 1955",
+    "4 Ogos 1955",
+    "31 Ogos 1955"
+   ],
+   "jawapan": 0,
+   "huraian": "Penamaan calon diadakan pada 15 Jun 1955.",
+   "bukti": [
+    {
+     "ms": 201,
+     "petikan": "(27 Julai 1955)"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-11",
+   "sub": "8.2",
+   "aras": "rendah",
+   "soalan": "Parti manakah yang memenangi satu kerusi selain Perikatan dalam Pilihan Raya Umum 1955?",
+   "pilihan": [
+    "Parti Islam Se-Tanah Melayu",
+    "Parti Negara",
+    "Parti Buruh",
+    "Parti Kebangsaan Perak"
+   ],
+   "jawapan": 0,
+   "huraian": "Perikatan memenangi 51 daripada 52 kerusi.",
+   "bukti": [
+    {
+     "ms": 202,
+     "petikan": "Parti Islam Se-Tanah Melayu 11 1"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-12",
+   "sub": "8.2",
+   "aras": "rendah",
+   "soalan": "Di bandar manakah pilihan raya tempatan pertama di Sarawak diadakan pada tahun 1956?",
+   "pilihan": [
+    "Kuching",
+    "Sibu",
+    "Miri",
+    "Bintulu"
+   ],
+   "jawapan": 0,
+   "huraian": "Pilihan raya di Sibu menyusul pada tahun 1957.",
+   "bukti": [
+    {
+     "ms": 203,
+     "petikan": "Kuching Municipal Council"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-13",
+   "sub": "8.3",
+   "aras": "rendah",
+   "soalan": "Siapakah Ketua Menteri Persekutuan Tanah Melayu yang pertama?",
+   "pilihan": [
+    "Tunku Abdul Rahman",
+    "Dato’ Onn Jaafar",
+    "Dato’ Abdul Razak Hussein",
+    "Tan Cheng Lock"
+   ],
+   "jawapan": 0,
+   "huraian": "Beliau dilantik selepas Perikatan memenangi pilihan raya 1955.",
+   "bukti": [
+    {
+     "ms": 204,
+     "petikan": "Tunku Abdul Rahman dilantik sebagai Ketua Menteri Persekutuan Tanah Melayu yang pertama"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-14",
+   "sub": "8.3",
+   "aras": "rendah",
+   "soalan": "Siapakah ahli wanita pertama dalam Majlis Perundangan Persekutuan?",
+   "pilihan": [
+    "Halimaton Abd Majid",
+    "Siti Rahmah Kassim",
+    "Barbara Wentworth",
+    "Azah Aziz"
+   ],
+   "jawapan": 0,
+   "huraian": "Beliau mengangkat sumpah sebagai ahli MPP.",
+   "bukti": [
+    {
+     "ms": 205,
+     "petikan": "Halimaton Abd Majid ketika mengangkat sumpah"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-15",
+   "sub": "8.3",
+   "aras": "rendah",
+   "soalan": "Bilakah Parlimen Persekutuan Tanah Melayu ditubuhkan?",
+   "pilihan": [
+    "11 September 1959",
+    "31 Ogos 1957",
+    "31 Ogos 1955",
+    "16 September 1963"
+   ],
+   "jawapan": 0,
+   "huraian": "Persidangan pertamanya dirasmikan oleh Yang di-Pertuan Agong pertama.",
+   "bukti": [
+    {
+     "ms": 205,
+     "petikan": "Pada 11 September 1959, Parlimen"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-16",
+   "sub": "8.4",
+   "aras": "rendah",
+   "soalan": "Siapakah Menteri Pelajaran dalam kabinet pertama Persekutuan Tanah Melayu?",
+   "pilihan": [
+    "Dato’ Abdul Razak Hussein",
+    "Dr. Ismail Abdul Rahman",
+    "Abdul Aziz Ishak",
+    "Leong Yew Koh"
+   ],
+   "jawapan": 0,
+   "huraian": "Beliau berperanan membina bangsa yang bersatu melalui pendidikan.",
+   "bukti": [
+    {
+     "ms": 206,
+     "petikan": "Razak Hussein Menteri Pelajaran"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-17",
+   "sub": "8.4",
+   "aras": "rendah",
+   "soalan": "Siapakah Menteri Buruh dalam kabinet pertama?",
+   "pilihan": [
+    "V.T. Sambanthan",
+    "H.S. Lee",
+    "Ong Yoke Lin",
+    "Sardon Jubir"
+   ],
+   "jawapan": 0,
+   "huraian": "Beliau berusaha menjadikan perkhidmatan awam bercorak tempatan.",
+   "bukti": [
+    {
+     "ms": 206,
+     "petikan": "V.T. Sambanthan Menteri Buruh"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-18",
+   "sub": "8.4",
+   "aras": "rendah",
+   "soalan": "Apakah portfolio H.S. Lee dalam kabinet pertama?",
+   "pilihan": [
+    "Pengangkutan",
+    "Kesihatan",
+    "Pertanian",
+    "Kerja Raya"
+   ],
+   "jawapan": 0,
+   "huraian": "Leong Yew Koh memegang portfolio Kesihatan.",
+   "bukti": [
+    {
+     "ms": 206,
+     "petikan": "H.S. Lee Menteri Pengangkutan"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-19",
+   "sub": "8.4",
+   "aras": "rendah",
+   "soalan": "Apakah maksud kuasa veto?",
+   "pilihan": [
+    "Kuasa membatalkan sesuatu",
+    "Kuasa melantik hakim",
+    "Kuasa mengutip cukai",
+    "Kuasa memilih ketua kampung"
+   ],
+   "jawapan": 0,
+   "huraian": "Kabinet pertama meminta supaya kuasa veto Pesuruhjaya Tinggi dibatalkan.",
+   "bukti": [
+    {
+     "ms": 206,
+     "petikan": "kuasa pembatal"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-20",
+   "sub": "8.4",
+   "aras": "rendah",
+   "soalan": "Apakah sistem pemerintahan yang menjadi asas perjalanan kabinet pertama?",
+   "pilihan": [
+    "Model Westminster",
+    "Sistem Residen",
+    "Sistem republik",
+    "Pentadbiran tentera"
+   ],
+   "jawapan": 0,
+   "huraian": "Model ini ialah sistem demokrasi mengikut Britain.",
+   "bukti": [
+    {
+     "ms": 206,
+     "petikan": "yang berasaskan Model Westminster"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-21",
+   "sub": "8.1",
+   "aras": "sederhana",
+   "soalan": "Apakah kepentingan pilihan raya peringkat awal di Persekutuan Tanah Melayu?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Sebelum itu, ahli majlis perbandaran dilantik dan bukan dipilih.",
+   "bukti": [
+    {
+     "ms": 197,
+     "petikan": "menyedarkan rakyat tentang amalan demokrasi"
+    },
+    {
+     "ms": 197,
+     "petikan": "persediaan ke arah berkerajaan sendiri"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Menyedarkan rakyat tentang demokrasi",
+    "Memberikan pengalaman mengendalikan pilihan raya",
+    "Menjadi persediaan berkerajaan sendiri",
+    "Mengekalkan pelantikan semua ahli majlis"
+   ]
+  },
+  {
+   "id": "t4b08-22",
+   "sub": "8.1",
+   "aras": "sederhana",
+   "soalan": "Apakah yang ditunjukkan oleh kemenangan UMNO-MCA dalam pilihan raya peringkat negeri 1954?",
+   "pilihan": [
+    "Rakyat menerima kerjasama antara kaum",
+    "Rakyat menolak amalan demokrasi",
+    "British memilih pemenang pilihan raya",
+    "Parti lain tidak dibenarkan bertanding"
+   ],
+   "jawapan": 0,
+   "huraian": "Kerjasama ini menjadi asas kejayaan pada peringkat Persekutuan.",
+   "bukti": [
+    {
+     "ms": 197,
+     "petikan": "penerimaan masyarakat terhadap kerjasama antara kaum"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-23",
+   "sub": "8.2",
+   "aras": "sederhana",
+   "soalan": "Apakah tujuan rombongan Tunku Abdul Rahman ke London pada tahun 1954?",
+   "pilihan": [
+    "Menuntut lebih banyak ahli dipilih rakyat",
+    "Meminta pilihan raya umum dibatalkan",
+    "Membincangkan kemasukan Singapura",
+    "Menandatangani Perjanjian Pertahanan"
+   ],
+   "jawapan": 0,
+   "huraian": "Rombongan mahu tiga perlima anggota MPP dipilih melalui pilihan raya.",
+   "bukti": [
+    {
+     "ms": 199,
+     "petikan": "hasrat menentukan tiga perlima bilangan anggota MPP"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-24",
+   "sub": "8.2",
+   "aras": "sederhana",
+   "soalan": "Apakah syarat menjadi calon dalam Pilihan Raya Umum 1955?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 2,
+   "huraian": "Calon juga perlu tinggal di Persekutuan dalam tempoh 12 bulan sebelum penamaan.",
+   "bukti": [
+    {
+     "ms": 200,
+     "petikan": "Warganegara Persekutuan Tanah Melayu"
+    },
+    {
+     "ms": 200,
+     "petikan": "Berpengetahuan dalam bahasa Inggeris dan bahasa Melayu"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Warganegara Persekutuan",
+    "Memiliki tanah atau perniagaan",
+    "Berumur 21 tahun ke atas",
+    "Mengetahui bahasa Inggeris dan Melayu"
+   ]
+  },
+  {
+   "id": "t4b08-25",
+   "sub": "8.2",
+   "aras": "sederhana",
+   "soalan": "Apakah langkah yang dilakukan sebelum hari mengundi?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Pengiraan undi dibuat selepas peti undi dibawa ke pusat pengiraan.",
+   "bukti": [
+    {
+     "ms": 198,
+     "petikan": "pendaftaran pengundi, penamaan calon, mengadakan kempen, mengundi, pengiraan undi"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Pendaftaran pengundi",
+    "Penamaan calon",
+    "Pengiraan undi",
+    "Kempen pilihan raya"
+   ]
+  },
+  {
+   "id": "t4b08-26",
+   "sub": "8.2",
+   "aras": "sederhana",
+   "soalan": "Mengapakah pilihan raya tempatan di Sarawak mendapat sambutan baik?",
+   "pilihan": [
+    "Rakyat boleh memilih wakil dalam kerajaan",
+    "Rakyat menerima upah untuk mengundi di bandar",
+    "Rakyat mahu mengekalkan pentadbiran Jepun",
+    "Rakyat diarahkan menyokong satu parti sahaja"
+   ],
+   "jawapan": 0,
+   "huraian": "Pilihan raya ini mendapat sambutan daripada rakyat pelbagai kaum.",
+   "bukti": [
+    {
+     "ms": 203,
+     "petikan": "kerana mereka boleh memilih wakil dalam kerajaan"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-27",
+   "sub": "8.2",
+   "aras": "sederhana",
+   "soalan": "Apakah kandungan manifesto Perikatan dalam Pilihan Raya Umum 1955?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 2,
+   "huraian": "Manifesto itu juga melindungi hak Raja-raja Melayu sebagai Raja Berperlembagaan.",
+   "bukti": [
+    {
+     "ms": 210,
+     "petikan": "mencapai kemerdekaan dalam masa empat tahun"
+    },
+    {
+     "ms": 210,
+     "petikan": "menjadikan perkhidmatan awam bercorak tempatan"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Kemerdekaan dalam empat tahun",
+    "Penghapusan institusi raja",
+    "Pendidikan untuk semua kaum",
+    "Perkhidmatan awam bercorak tempatan"
+   ]
+  },
+  {
+   "id": "t4b08-28",
+   "sub": "8.3",
+   "aras": "sederhana",
+   "soalan": "Bagaimanakah keanggotaan MPP berubah selepas pilihan raya 1955?",
+   "pilihan": [
+    "Sebahagian ahlinya dipilih oleh rakyat",
+    "Semua ahlinya terdiri daripada residen",
+    "Semua ahlinya dilantik oleh Raja Melayu",
+    "Ahlinya hanya terdiri daripada pegawai British"
+   ],
+   "jawapan": 0,
+   "huraian": "Pada tahun 1948, tiada ahli MPP yang dipilih melalui pilihan raya.",
+   "bukti": [
+    {
+     "ms": 204,
+     "petikan": "Ahli yang dipilih melalui pilihan raya"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-29",
+   "sub": "8.3",
+   "aras": "sederhana",
+   "soalan": "Apakah kesan pembentukan Majlis Perundangan Persekutuan 1955?",
+   "pilihan": [
+    "Sistem Ahli dimansuhkan",
+    "Malayan Union dipulihkan",
+    "Majlis Raja-Raja dibubarkan",
+    "Darurat ditamatkan serta-merta"
+   ],
+   "jawapan": 0,
+   "huraian": "Kuasa pegawai British dipindahkan secara beransur-ansur kepada rakyat tempatan.",
+   "bukti": [
+    {
+     "ms": 204,
+     "petikan": "Sistem Ahli dimansuhkan"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-30",
+   "sub": "8.4",
+   "aras": "sederhana",
+   "soalan": "Apakah peranan kabinet pertama Persekutuan Tanah Melayu?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Kabinet meminta kuasa veto Pesuruhjaya Tinggi dibatalkan.",
+   "bukti": [
+    {
+     "ms": 206,
+     "petikan": "Mengurangkan kuasa pentadbiran British"
+    },
+    {
+     "ms": 206,
+     "petikan": "Membincangkan soal kewangan"
+    },
+    {
+     "ms": 206,
+     "petikan": "Membincangkan isu keselamatan dalam negeri"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Mengurangkan kuasa pentadbiran British",
+    "Membincangkan soal kewangan",
+    "Membincangkan isu keselamatan",
+    "Mengekalkan kuasa veto British"
+   ]
+  },
+  {
+   "id": "t4b08-31",
+   "sub": "8.4",
+   "aras": "sederhana",
+   "soalan": "Bagaimanakah V.T. Sambanthan menjadikan perkhidmatan awam bercorak tempatan?",
+   "pilihan": [
+    "Mengurangkan pegawai Eropah dalam MCS",
+    "Menutup semua pejabat kerajaan British",
+    "Melantik pegawai baharu dari India",
+    "Memindahkan pejabat kerajaan ke Singapura"
+   ],
+   "jawapan": 0,
+   "huraian": "Pengurangan dibuat secara berperingkat.",
+   "bukti": [
+    {
+     "ms": 207,
+     "petikan": "mengurangkan pegawai Eropah dalam Malayan Civil Service"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-32",
+   "sub": "8.4",
+   "aras": "sederhana",
+   "soalan": "Apakah peringkat yang perlu dilalui sebelum senarai kabinet pertama diumumkan?",
+   "pilihan": [
+    "Mendapat perkenan Raja-raja Melayu",
+    "Mendapat kelulusan Kerajaan Indonesia",
+    "Mendapat undi daripada majlis perbandaran",
+    "Mendapat sokongan Parti Komunis Malaya"
+   ],
+   "jawapan": 0,
+   "huraian": "Senarai itu diumumkan oleh Sir Donald MacGillivray pada 4 Ogos 1955.",
+   "bukti": [
+    {
+     "ms": 206,
+     "petikan": "Setelah mendapat perkenan Raja-raja Melayu"
+    }
+   ]
+  },
+  {
+   "id": "t4b08-33",
+   "sub": "8.1",
+   "aras": "tinggi",
+   "soalan": "Mengapakah pilihan raya dimulakan pada peringkat perbandaran sebelum peringkat Persekutuan?",
+   "pilihan": [
+    "Rakyat dapat dilatih secara beransur-ansur",
+    "Penduduk luar bandar tidak berminat",
+    "Majlis bandaran lebih berkuasa daripada raja",
+    "British mahu membatalkan kemerdekaan"
+   ],
+   "jawapan": 0,
+   "huraian": "Pengalaman di peringkat kecil menyediakan rakyat untuk pilihan raya yang lebih besar.",
+   "bukti": [
+    {
+     "ms": 197,
+     "petikan": "pengalaman kepada rakyat mengendalikan pilihan raya"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b08-34",
+   "sub": "8.2",
+   "aras": "tinggi",
+   "soalan": "Berdasarkan pecahan pengundi 1955, apakah iktibar daripada kemenangan calon Perikatan pelbagai kaum?",
+   "pilihan": [
+    "Pengundi mengutamakan kerjasama",
+    "Pengundi memilih kaum sendiri sahaja",
+    "Pengundi tidak memahami pilihan raya",
+    "Pengundi dipaksa memilih satu parti"
+   ],
+   "jawapan": 0,
+   "huraian": "Sebanyak 84.2 peratus pengundi ialah orang Melayu, tetapi calon Perikatan daripada pelbagai kaum menang di hampir semua kerusi.",
+   "bukti": [
+    {
+     "ms": 202,
+     "petikan": "Melayu 1 078 000 84.2"
+    },
+    {
+     "ms": 202,
+     "petikan": "Perikatan 52 51"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b08-35",
+   "sub": "8.2",
+   "aras": "tinggi",
+   "soalan": "Mengapakah rakyat menderma untuk rombongan ke London pada tahun 1954?",
+   "pilihan": [
+    "Mereka mahu bersama-sama mencapai kemerdekaan",
+    "Mereka diwajibkan membayar cukai oleh British",
+    "Mereka mahu berhijrah ke negara Britain",
+    "Mereka membeli saham sebuah syarikat"
+   ],
+   "jawapan": 0,
+   "huraian": "Sumbangan rakyat menunjukkan semangat berkorban untuk negara.",
+   "bukti": [
+    {
+     "ms": 199,
+     "petikan": "menghulurkan derma"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b08-36",
+   "sub": "8.2",
+   "aras": "tinggi",
+   "soalan": "Apakah ciri wakil rakyat yang perlu diutamakan oleh pengundi?",
+   "pilihan": [
+    "Berintegriti dan mempunyai jati diri",
+    "Menjanjikan hadiah kepada pengundi",
+    "Mementingkan kaumnya sendiri sahaja",
+    "Mempunyai harta yang paling banyak"
+   ],
+   "jawapan": 0,
+   "huraian": "Wakil yang berintegriti memastikan demokrasi diamalkan dengan baik.",
+   "bukti": [
+    {
+     "ms": 203,
+     "petikan": "Pemilihan wakil yang berintegriti"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b08-37",
+   "sub": "8.3",
+   "aras": "tinggi",
+   "soalan": "Mengapakah Tunku menyifatkan pembukaan MPP 1955 sebagai hari yang amat penting?",
+   "pilihan": [
+    "Majoriti ahlinya dipilih buat kali pertama",
+    "Semua pegawai British pulang pada hari itu",
+    "Tanah Melayu merdeka pada tarikh tersebut",
+    "Singapura menyertai Persekutuan Tanah Melayu"
+   ],
+   "jawapan": 0,
+   "huraian": "Majlis itu mewakili suara rakyat dan membawa negara ke arah berkerajaan sendiri.",
+   "bukti": [
+    {
+     "ms": 205,
+     "petikan": "sebuah majlis yang majoriti ahlinya dipilih"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b08-38",
+   "sub": "8.3",
+   "aras": "tinggi",
+   "soalan": "Mengapakah pemindahan kuasa daripada British dibuat secara berperingkat?",
+   "pilihan": [
+    "Pentadbiran dapat berjalan dengan lancar",
+    "Rakyat tempatan menolak semua jawatan",
+    "British mahu menambah tanah jajahan baharu",
+    "Raja-raja Melayu enggan menerima merdeka"
+   ],
+   "jawapan": 0,
+   "huraian": "Rakyat tempatan memperoleh pengalaman sebelum mengambil alih sepenuhnya.",
+   "bukti": [
+    {
+     "ms": 204,
+     "petikan": "Proses pertukaran dan pembaharuan berlaku secara berperingkat"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b08-39",
+   "sub": "8.4",
+   "aras": "tinggi",
+   "soalan": "Apakah rumusan tentang keanggotaan kabinet pertama Persekutuan Tanah Melayu?",
+   "pilihan": [
+    "Mencerminkan perkongsian kuasa antara kaum",
+    "Dikuasai sepenuhnya oleh pegawai British",
+    "Terdiri daripada wakil satu kaum sahaja",
+    "Ditentukan melalui keturunan bangsawan"
+   ],
+   "jawapan": 0,
+   "huraian": "Pemimpin Melayu, Cina dan India memegang portfolio yang berlainan.",
+   "bukti": [
+    {
+     "ms": 207,
+     "petikan": "berkongsi kuasa antara satu sama lain"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b08-40",
+   "sub": "8.4",
+   "aras": "tinggi",
+   "soalan": "Apakah cara terbaik menghargai hak mengundi?",
+   "pilihan": [
+    "Mengkaji calon sebelum membuat pilihan",
+    "Mengundi berdasarkan khabar angin",
+    "Menjual undi kepada parti politik",
+    "Tidak keluar pada hari mengundi"
+   ],
+   "jawapan": 0,
+   "huraian": "Hak memilih wakil perlu digunakan dengan bijak demi kesejahteraan negara.",
+   "bukti": [
+    {
+     "ms": 207,
+     "petikan": "hendaklah digunakan dengan bijak"
+    }
+   ],
+   "jenis": "tafsiran"
+  }
+ ],
+ "kertas2": [
+  {
+   "id": "t4b08-a1",
+   "bahagian": "A",
+   "tajuk": "Perkembangan pilihan raya",
+   "sub": "8.1",
+   "soalan": [
+    {
+     "teks": "Nyatakan tempat pilihan raya majlis perbandaran diadakan.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "George Town",
+       "bukti": [
+        {
+         "ms": 197,
+         "petikan": "diadakan di George Town"
+        }
+       ]
+      },
+      {
+       "isi": "Kuala Lumpur",
+       "bukti": [
+        {
+         "ms": 197,
+         "petikan": "Pilihan Raya Majlis Perbandaran Kuala Lumpur"
+        }
+       ]
+      },
+      {
+       "isi": "Johor Bahru",
+       "bukti": [
+        {
+         "ms": 197,
+         "petikan": "bandar Johor Bahru, Ipoh, Alor Setar, Melaka dan Seremban"
+        }
+       ]
+      },
+      {
+       "isi": "Ipoh",
+       "bukti": [
+        {
+         "ms": 197,
+         "petikan": "bandar Johor Bahru, Ipoh, Alor Setar, Melaka dan Seremban"
+        }
+       ]
+      },
+      {
+       "isi": "Alor Setar",
+       "bukti": [
+        {
+         "ms": 197,
+         "petikan": "bandar Johor Bahru, Ipoh, Alor Setar, Melaka dan Seremban"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan kepentingan pilihan raya pada peringkat awal.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Menyedarkan rakyat tentang amalan demokrasi",
+       "bukti": [
+        {
+         "ms": 197,
+         "petikan": "menyedarkan rakyat tentang amalan demokrasi"
+        }
+       ]
+      },
+      {
+       "isi": "Memberikan pengalaman mengendalikan pilihan raya",
+       "bukti": [
+        {
+         "ms": 197,
+         "petikan": "pengalaman kepada rakyat mengendalikan pilihan raya"
+        }
+       ]
+      },
+      {
+       "isi": "Menjadi persediaan ke arah berkerajaan sendiri",
+       "bukti": [
+        {
+         "ms": 197,
+         "petikan": "persediaan ke arah berkerajaan sendiri"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Mengapakah rakyat perlu keluar mengundi?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Memilih pemimpin yang berwibawa",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Melaksanakan tanggungjawab sebagai warganegara",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyuarakan pandangan secara aman",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengekalkan amalan demokrasi",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menentukan masa depan negara",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4b08-a2",
+   "bahagian": "A",
+   "tajuk": "Kabinet pertama",
+   "sub": "8.4",
+   "soalan": [
+    {
+     "teks": "Nyatakan menteri dalam kabinet pertama Persekutuan Tanah Melayu dan portfolionya.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Dato’ Abdul Razak Hussein: Pelajaran",
+       "bukti": [
+        {
+         "ms": 206,
+         "petikan": "Razak Hussein Menteri Pelajaran"
+        }
+       ]
+      },
+      {
+       "isi": "H.S. Lee: Pengangkutan",
+       "bukti": [
+        {
+         "ms": 206,
+         "petikan": "H.S. Lee Menteri Pengangkutan"
+        }
+       ]
+      },
+      {
+       "isi": "V.T. Sambanthan: Buruh",
+       "bukti": [
+        {
+         "ms": 206,
+         "petikan": "V.T. Sambanthan Menteri Buruh"
+        }
+       ]
+      },
+      {
+       "isi": "Leong Yew Koh: Kesihatan",
+       "bukti": [
+        {
+         "ms": 206,
+         "petikan": "Leong Yew Koh Menteri Kesihatan"
+        }
+       ]
+      },
+      {
+       "isi": "Abdul Aziz Ishak: Pertanian",
+       "bukti": [
+        {
+         "ms": 206,
+         "petikan": "Abdul Aziz Ishak Menteri Pertanian"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan peranan kabinet pertama.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Mengurangkan kuasa pentadbiran British",
+       "bukti": [
+        {
+         "ms": 206,
+         "petikan": "Mengurangkan kuasa pentadbiran British"
+        }
+       ]
+      },
+      {
+       "isi": "Membincangkan kewangan dan perkhidmatan awam",
+       "bukti": [
+        {
+         "ms": 206,
+         "petikan": "Membincangkan soal kewangan"
+        }
+       ]
+      },
+      {
+       "isi": "Membincangkan keselamatan dan pertahanan",
+       "bukti": [
+        {
+         "ms": 206,
+         "petikan": "Membincangkan isu keselamatan dalam negeri"
+        }
+       ]
+      },
+      {
+       "isi": "Meminta kuasa veto Pesuruhjaya Tinggi dibatalkan",
+       "bukti": [
+        {
+         "ms": 206,
+         "petikan": "Meminta Kuasa Veto Pesuruhjaya Tinggi dibatalkan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Apakah ciri menteri yang dapat memajukan negara?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Amanah dan tidak rasuah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Berilmu dalam bidangnya",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mendengar suara rakyat",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Bekerjasama dengan semua kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Berani membuat pembaharuan",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4b08-b1",
+   "bahagian": "B",
+   "tajuk": "Pilihan Raya Umum Pertama",
+   "sub": "8.2",
+   "soalan": [
+    {
+     "teks": "Terangkan syarat menjadi calon dan pengundi dalam Pilihan Raya Umum 1955.",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Warganegara Persekutuan Tanah Melayu",
+       "bukti": [
+        {
+         "ms": 200,
+         "petikan": "Warganegara Persekutuan Tanah Melayu"
+        }
+       ]
+      },
+      {
+       "isi": "Berumur 21 tahun ke atas",
+       "bukti": [
+        {
+         "ms": 200,
+         "petikan": "Berumur 21 tahun ke atas"
+        }
+       ]
+      },
+      {
+       "isi": "Calon tinggal di Persekutuan dalam tempoh 12 bulan sebelum penamaan",
+       "bukti": [
+        {
+         "ms": 200,
+         "petikan": "tinggal dalam tempoh 12 bulan"
+        }
+       ]
+      },
+      {
+       "isi": "Calon mengetahui bahasa Inggeris dan bahasa Melayu",
+       "bukti": [
+        {
+         "ms": 200,
+         "petikan": "Berpengetahuan dalam bahasa Inggeris dan bahasa Melayu"
+        }
+       ]
+      },
+      {
+       "isi": "Pengundi tinggal di Persekutuan dalam tempoh enam bulan terdahulu",
+       "bukti": [
+        {
+         "ms": 200,
+         "petikan": "dalam tempoh enam bulan terdahulu"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Huraikan proses Pilihan Raya Umum Pertama.",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Suruhanjaya penentuan sempadan ditubuhkan",
+       "bukti": [
+        {
+         "ms": 200,
+         "petikan": "Suruhanjaya Penentuan Sempadan Kawasan ditubuhkan"
+        }
+       ]
+      },
+      {
+       "isi": "Sebanyak 52 kawasan pilihan raya dibentuk",
+       "bukti": [
+        {
+         "ms": 200,
+         "petikan": "berjaya membentuk 52 kawasan"
+        }
+       ]
+      },
+      {
+       "isi": "Rang undang-undang pilihan raya diluluskan",
+       "bukti": [
+        {
+         "ms": 200,
+         "petikan": "Rang undang-undang diluluskan bagi membolehkan pilihan raya diadakan"
+        }
+       ]
+      },
+      {
+       "isi": "Pengundi didaftarkan",
+       "bukti": [
+        {
+         "ms": 200,
+         "petikan": "Pendaftaran pengundi mulai 18 Oktober 1954"
+        }
+       ]
+      },
+      {
+       "isi": "Calon dinamakan pada 15 Jun 1955",
+       "bukti": [
+        {
+         "ms": 200,
+         "petikan": "(15 Jun 1955)"
+        }
+       ]
+      },
+      {
+       "isi": "Kempen diadakan selama 45 hari",
+       "bukti": [
+        {
+         "ms": 201,
+         "petikan": "(45 hari)"
+        }
+       ]
+      },
+      {
+       "isi": "Rakyat mengundi pada 27 Julai 1955",
+       "bukti": [
+        {
+         "ms": 201,
+         "petikan": "(27 Julai 1955)"
+        }
+       ]
+      },
+      {
+       "isi": "Peti undi dibawa ke pusat pengiraan dan undi dikira",
+       "bukti": [
+        {
+         "ms": 201,
+         "petikan": "Peti undi dibawa ke pusat pengiraan undi"
+        }
+       ]
+      },
+      {
+       "isi": "Keputusan diumumkan",
+       "bukti": [
+        {
+         "ms": 201,
+         "petikan": "Pengumuman keputusan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Bagaimanakah pilihan raya yang adil dan aman dapat dijamin?",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Mematuhi undang-undang pilihan raya",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Berkempen dengan berhemah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menolak rasuah dan politik wang",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Tidak menyebarkan berita palsu",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghormati pilihan pengundi",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menerima keputusan dengan terbuka",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengadakan pemerhati yang bebas",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menjaga kerahsiaan undi",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mendidik pengundi muda",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4b08-b2",
+   "bahagian": "B",
+   "tajuk": "Ke arah berkerajaan sendiri",
+   "sub": "8.3",
+   "soalan": [
+    {
+     "teks": "Jelaskan usaha Tunku Abdul Rahman mendapatkan lebih banyak wakil yang dipilih dalam MPP.",
+     "markah": 5,
+     "skema": [
+      {
+       "isi": "Berangkat ke London pada tahun 1954",
+       "bukti": [
+        {
+         "ms": 199,
+         "petikan": "Tunku Abdul Rahman berangkat ke London"
+        }
+       ]
+      },
+      {
+       "isi": "Menuntut tiga perlima anggota dipilih melalui pilihan raya",
+       "bukti": [
+        {
+         "ms": 199,
+         "petikan": "hasrat menentukan tiga perlima bilangan anggota MPP"
+        }
+       ]
+      },
+      {
+       "isi": "Bertemu dengan ahli Parlimen British",
+       "bukti": [
+        {
+         "ms": 199,
+         "petikan": "ahli Parlimen daripada Parti Buruh British"
+        }
+       ]
+      },
+      {
+       "isi": "Membuat kenyataan melalui akhbar",
+       "bukti": [
+        {
+         "ms": 199,
+         "petikan": "hasrat mereka melalui akhbar"
+        }
+       ]
+      },
+      {
+       "isi": "Berunding dengan Oliver Lyttelton",
+       "bukti": [
+        {
+         "ms": 199,
+         "petikan": "rundingan dengan Oliver Lyttelton"
+        }
+       ]
+      },
+      {
+       "isi": "Akhirnya 52 orang ahli dipersetujui",
+       "bukti": [
+        {
+         "ms": 199,
+         "petikan": "sebanyak 52 orang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Huraikan kesan penubuhan Majlis Perundangan Persekutuan 1955.",
+     "markah": 7,
+     "skema": [
+      {
+       "isi": "Kerajaan diketuai oleh Ketua Menteri",
+       "bukti": [
+        {
+         "ms": 204,
+         "petikan": "Kerajaan diketuai oleh Tunku Abdul Rahman sebagai Ketua Menteri"
+        }
+       ]
+      },
+      {
+       "isi": "Pembaharuan berlaku secara berperingkat",
+       "bukti": [
+        {
+         "ms": 204,
+         "petikan": "Proses pertukaran dan pembaharuan berlaku secara berperingkat"
+        }
+       ]
+      },
+      {
+       "isi": "Kuasa pegawai British dipindahkan kepada rakyat tempatan",
+       "bukti": [
+        {
+         "ms": 204,
+         "petikan": "beransur-ansur dipindahkan kepada rakyat tempatan"
+        }
+       ]
+      },
+      {
+       "isi": "Pegawai British berperanan sebagai penyelia atau penasihat",
+       "bukti": [
+        {
+         "ms": 204,
+         "petikan": "berperanan sebagai penyelia atau penasihat"
+        }
+       ]
+      },
+      {
+       "isi": "Sistem Ahli dimansuhkan",
+       "bukti": [
+        {
+         "ms": 204,
+         "petikan": "Sistem Ahli dimansuhkan"
+        }
+       ]
+      },
+      {
+       "isi": "Amalan demokrasi berkembang",
+       "bukti": [
+        {
+         "ms": 204,
+         "petikan": "perkembangan penting amalan pentadbiran demokrasi"
+        }
+       ]
+      },
+      {
+       "isi": "Perkongsian kuasa antara kaum tercapai",
+       "bukti": [
+        {
+         "ms": 205,
+         "petikan": "perkongsian kuasa antara kaum"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Apakah kelebihan kerajaan yang dipilih oleh rakyat?",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Suara rakyat didengari",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Pemimpin bertanggungjawab kepada rakyat",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Dasar menepati keperluan tempatan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Kepentingan semua kaum diwakili",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Pertukaran kerajaan berlaku secara aman",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Hak rakyat dilindungi",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Penyalahgunaan kuasa dapat dikawal",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Rakyat lebih menyokong dasar kerajaan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Semangat cinta akan negara bertambah",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
