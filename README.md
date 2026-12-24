@@ -12,6 +12,10 @@ npm run mula
 
 Buka http://localhost:8080. Tiada langkah bina atau pakej untuk dipasang. Folder ini boleh dihoskan terus sebagai laman statik.
 
+## Pelan harian dan kain songket
+
+Halaman utama membina satu pelan kira-kira 20 minit setiap hari: ulangan (atau nota), subtopik paling lemah dan satu struktur Kertas 2. Setiap soalan ialah satu motif pada kain bab: emas jika jawapan terakhir betul, garis merah jambu jika salah. Peraturannya ada dalam `binaPelan` di `src/enjin.js`.
+
 ## Maksud status soalan
 
 | Status | Syarat |

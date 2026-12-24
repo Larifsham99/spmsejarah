@@ -4,7 +4,7 @@
   "lang": "ms",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#f6be00",
-  "theme_color": "#f6be00",
+  "background_color": "#560d27",
+  "theme_color": "#3a0619",
   "icons": [{ "src": "ikon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
 }
