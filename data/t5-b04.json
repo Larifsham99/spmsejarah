@@ -1,0 +1,1754 @@
+{
+ "id": "t5-b04",
+ "tingkatan": 5,
+ "bab": 4,
+ "tajuk": "Sistem Persekutuan",
+ "sumber": {
+  "nama": "Sejarah Tingkatan 5 (KSSM)",
+  "penulis": "Dr. Mohd bin Samsudin, Dr. Azharudin bin Mohamed Dali, Ridzuan bin Hasan, Ishak bin Saidoo",
+  "penerbit": "Dewan Bahasa dan Pustaka untuk Kementerian Pendidikan Malaysia",
+  "tahun": 2020,
+  "isbn": "978-983-49-2870-4",
+  "url": "https://ecentral.my/buku-teks-sejarah-tingkatan-5/"
+ },
+ "garisMasa": [
+  {
+   "nama": "Persekutuan Negeri-negeri Melayu Bersekutu",
+   "abad": "1896",
+   "bukti": [
+    {
+     "ms": 66,
+     "petikan": "Persekutuan berkuat kuasa pada tahun"
+    }
+   ]
+  },
+  {
+   "nama": "Majlis Mesyuarat Persekutuan distruktur semula",
+   "abad": "1927",
+   "bukti": [
+    {
+     "ms": 67,
+     "petikan": "pada tahun 1927 untuk"
+    }
+   ]
+  },
+  {
+   "nama": "Persekutuan Tanah Melayu: kuasa pusat dan negeri ditetapkan",
+   "abad": "1948",
+   "bukti": [
+    {
+     "ms": 67,
+     "petikan": "moden amalan Persekutuan"
+    }
+   ]
+  },
+  {
+   "nama": "FELDA ditubuhkan",
+   "abad": "1956",
+   "bukti": [
+    {
+     "ms": 72,
+     "petikan": "Pada tahun 1956, Kerajaan Persekutuan menubuhkan"
+    }
+   ]
+  },
+  {
+   "nama": "Persekutuan Tanah Melayu merdeka",
+   "abad": "1957",
+   "bukti": [
+    {
+     "ms": 67,
+     "petikan": "Pada 31 Ogos 1957, muncul Persekutuan"
+    }
+   ]
+  },
+  {
+   "nama": "Persekutuan Malaysia",
+   "abad": "1963",
+   "bukti": [
+    {
+     "ms": 67,
+     "petikan": "Pada 16 September 1963, berdasarkan"
+    }
+   ]
+  },
+  {
+   "nama": "RASCOM di Sarawak",
+   "abad": "1972",
+   "bukti": [
+    {
+     "ms": 78,
+     "petikan": "26 Mac 1972"
+    }
+   ]
+  },
+  {
+   "nama": "Pusat pentadbiran berpindah ke Putrajaya",
+   "abad": "1999",
+   "bukti": [
+    {
+     "ms": 68,
+     "petikan": "dari Kuala Lumpur ke Putrajaya pada tahun 1999"
+    }
+   ]
+  },
+  {
+   "nama": "ESSCOM di Sabah",
+   "abad": "2013",
+   "bukti": [
+    {
+     "ms": 79,
+     "petikan": "1 April 2013"
+    }
+   ]
+  }
+ ],
+ "tokoh": [
+  {
+   "nama": "Tuanku Muhammad ibni Tuanku Antah",
+   "peranan": "Yang di-Pertuan Besar Negeri Sembilan yang pertama.",
+   "bukti": [
+    {
+     "ms": 66,
+     "petikan": "yang pertama pada tahun 1898"
+    }
+   ]
+  },
+  {
+   "nama": "Tun Abdul Razak Hussein",
+   "peranan": "Pengilham Segitiga Jengka dan pengisytihar RASCOM.",
+   "bukti": [
+    {
+     "ms": 72,
+     "petikan": "Segitiga Jengka ialah ilham Tun Abdul Razak Hussein"
+    }
+   ]
+  },
+  {
+   "nama": "Tun Dr. Mahathir Mohamad",
+   "peranan": "Perdana Menteri yang mengisytiharkan Putrajaya.",
+   "bukti": [
+    {
+     "ms": 68,
+     "petikan": "Putrajaya diisytiharkan oleh Tun Dr. Mahathir"
+    }
+   ]
+  }
+ ],
+ "nota": [
+  {
+   "sub": "4.1",
+   "tajuk": "Latar belakang",
+   "poin": [
+    {
+     "teks": "Persekutuan bermula pada tahun 1896 dan berkembang hingga tahun 1963.",
+     "bukti": [
+      {
+       "ms": 66,
+       "petikan": "pada tahun 1896 hingga tahun 1963"
+      }
+     ]
+    },
+    {
+     "teks": "Pengagihan kuasa yang jelas bermula dengan perjanjian 1948.",
+     "bukti": [
+      {
+       "ms": 67,
+       "petikan": "moden amalan Persekutuan"
+      }
+     ]
+    },
+    {
+     "teks": "Konfederasi: ikatan negeri yang longgar; kedaulatan negeri kekal.",
+     "bukti": [
+      {
+       "ms": 66,
+       "petikan": "Konfederasi ialah gabungan antara negeri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "4.2",
+   "tajuk": "Kuasa kerajaan",
+   "poin": [
+    {
+     "teks": "Senarai Persekutuan: pertahanan, kewangan, kewarganegaraan, hal ehwal luar.",
+     "bukti": [
+      {
+       "ms": 69,
+       "petikan": "Hal ehwal luar negeri"
+      }
+     ]
+    },
+    {
+     "teks": "Senarai Negeri: undang-undang Islam, tanah, pertanian, kerajaan tempatan.",
+     "bukti": [
+      {
+       "ms": 70,
+       "petikan": "Pertanian dan perhutanan"
+      }
+     ]
+    },
+    {
+     "teks": "Senarai Bersama: kebajikan, biasiswa, perumahan, kesihatan awam.",
+     "bukti": [
+      {
+       "ms": 70,
+       "petikan": "Kebajikan awam"
+      }
+     ]
+    },
+    {
+     "teks": "Sarawak dan Sabah mempunyai kuasa tambahan.",
+     "bukti": [
+      {
+       "ms": 70,
+       "petikan": "Sabah diberi kuasa tambahan"
+      }
+     ]
+    },
+    {
+     "teks": "Kerajaan Tempatan berada di bawah Kerajaan Negeri.",
+     "bukti": [
+      {
+       "ms": 68,
+       "petikan": "diletakkan di bawah kuasa Kerajaan Negeri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "4.3",
+   "tajuk": "Kerjasama",
+   "poin": [
+    {
+     "teks": "Sosioekonomi: FELDA, FELCRA, lembaga wilayah dan koridor.",
+     "bukti": [
+      {
+       "ms": 72,
+       "petikan": "Federal Land Development Authority (FELDA)"
+      }
+     ]
+    },
+    {
+     "teks": "Khazanah: taman negara dan taman laut.",
+     "bukti": [
+      {
+       "ms": 74,
+       "petikan": "mewujudkan rangkaian kawasan perlindungan seperti taman negara dan taman laut"
+      }
+     ]
+    },
+    {
+     "teks": "Perumahan: rumah kos rendah, PPR dan rumah mampu milik.",
+     "bukti": [
+      {
+       "ms": 77,
+       "petikan": "Program Perumahan Rakyat (PPR)"
+      }
+     ]
+    },
+    {
+     "teks": "Keselamatan: RASCOM dan ESSCOM.",
+     "bukti": [
+      {
+       "ms": 79,
+       "petikan": "Eastern Sabah Security Command"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "4.4",
+   "tajuk": "Faktor pengukuh",
+   "poin": [
+    {
+     "teks": "Keluhuran Perlembagaan: Perlembagaan ialah undang-undang tertinggi.",
+     "bukti": [
+      {
+       "ms": 80,
+       "petikan": "Perlembagaan Persekutuan diangkat sebagai undang-undang"
+      }
+     ]
+    },
+    {
+     "teks": "Penyelarasan: mesyuarat ketua negeri dan majlis khas.",
+     "bukti": [
+      {
+       "ms": 80,
+       "petikan": "Mesyuarat Menteri Besar dan Ketua Menteri serta majlis khas"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soalan": [
+  {
+   "id": "t5b04-01",
+   "sub": "4.1",
+   "aras": "rendah",
+   "soalan": "Apakah maksud Persekutuan?",
+   "pilihan": [
+    "Penyatuan beberapa negeri menjadi negara bersekutu",
+    "Pemisahan negeri daripada pentadbiran pusat",
+    "Pemerintahan sebuah negeri oleh negara lain",
+    "Perjanjian perdagangan antara beberapa negara"
+   ],
+   "jawapan": 0,
+   "huraian": "Dalam Persekutuan wujud Kerajaan Persekutuan dan Kerajaan Negeri.",
+   "bukti": [
+    {
+     "ms": 66,
+     "petikan": "dan membentuk sebuah negara bersekutu"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-02",
+   "sub": "4.1",
+   "aras": "rendah",
+   "soalan": "Bilakah Persekutuan Negeri-negeri Melayu Bersekutu berkuat kuasa?",
+   "pilihan": [
+    "1896",
+    "1889",
+    "1927",
+    "1948"
+   ],
+   "jawapan": 0,
+   "huraian": "Persekutuan ini berdasarkan Perjanjian Persekutuan 1895.",
+   "bukti": [
+    {
+     "ms": 66,
+     "petikan": "Persekutuan berkuat kuasa pada tahun"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-03",
+   "sub": "4.1",
+   "aras": "rendah",
+   "soalan": "Siapakah Yang di-Pertuan Besar Negeri Sembilan yang pertama pada tahun 1898?",
+   "pilihan": [
+    "Tuanku Muhammad ibni Tuanku Antah",
+    "Sultan Idris Murshidul Adzam Shah",
+    "Sultan Abdul Samad ibni Raja Abdullah",
+    "Sultan Ahmad Al-Mu’azzam Shah"
+   ],
+   "jawapan": 0,
+   "huraian": "Martin Lister pula menjadi Residen yang pertama di Negeri Sembilan.",
+   "bukti": [
+    {
+     "ms": 66,
+     "petikan": "yang pertama pada tahun 1898"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-04",
+   "sub": "4.1",
+   "aras": "rendah",
+   "soalan": "Apakah gabungan negeri berdaulat dalam satu ikatan yang longgar?",
+   "pilihan": [
+    "Konfederasi",
+    "Persekutuan",
+    "Kesatuan",
+    "Naungan"
+   ],
+   "jawapan": 0,
+   "huraian": "Dalam konfederasi, kuasa dan kedaulatan negeri dikekalkan.",
+   "bukti": [
+    {
+     "ms": 66,
+     "petikan": "Konfederasi ialah gabungan antara negeri"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-05",
+   "sub": "4.1",
+   "aras": "rendah",
+   "soalan": "Jawatan apakah yang diwujudkan sebagai Ketua Persekutuan pada tahun 1957?",
+   "pilihan": [
+    "Yang di-Pertuan Agong",
+    "Pesuruhjaya Tinggi",
+    "Residen Jeneral",
+    "Gabenor Jeneral"
+   ],
+   "jawapan": 0,
+   "huraian": "Sistem ini diperkukuh dengan Raja Berperlembagaan dan Demokrasi Berparlimen.",
+   "bukti": [
+    {
+     "ms": 67,
+     "petikan": "Jawatan Yang di-Pertuan Agong diwujudkan"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-06",
+   "sub": "4.2",
+   "aras": "rendah",
+   "soalan": "Kerajaan Tempatan terletak di bawah kuasa pihak yang mana?",
+   "pilihan": [
+    "Kerajaan Negeri",
+    "Parlimen",
+    "Majlis Raja-Raja",
+    "Badan Kehakiman"
+   ],
+   "jawapan": 0,
+   "huraian": "Tiada kuasa khusus diperuntukkan kepada Kerajaan Tempatan.",
+   "bukti": [
+    {
+     "ms": 68,
+     "petikan": "diletakkan di bawah kuasa Kerajaan Negeri"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-07",
+   "sub": "4.2",
+   "aras": "rendah",
+   "soalan": "Bilakah pusat pentadbiran Kerajaan Persekutuan dipindahkan ke Putrajaya?",
+   "pilihan": [
+    "1999",
+    "1990",
+    "1974",
+    "2007"
+   ],
+   "jawapan": 0,
+   "huraian": "Kuala Lumpur semakin sesak dengan pembangunan dan pertambahan penduduk.",
+   "bukti": [
+    {
+     "ms": 68,
+     "petikan": "dari Kuala Lumpur ke Putrajaya pada tahun 1999"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-08",
+   "sub": "4.2",
+   "aras": "rendah",
+   "soalan": "Apakah institusi yang membuat undang-undang untuk seluruh Malaysia?",
+   "pilihan": [
+    "Parlimen",
+    "Dewan Undangan Negeri",
+    "Majlis Perbandaran",
+    "Majlis Tanah Negara"
+   ],
+   "jawapan": 0,
+   "huraian": "Dewan Undangan Negeri menggubal undang-undang bagi negerinya sahaja.",
+   "bukti": [
+    {
+     "ms": 69,
+     "petikan": "bagi seluruh Malaysia ialah Parlimen"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-09",
+   "sub": "4.2",
+   "aras": "rendah",
+   "soalan": "Perkara manakah terkandung dalam Senarai Persekutuan?",
+   "pilihan": [
+    "Pertahanan",
+    "Tanah",
+    "Undang-undang Islam",
+    "Perhutanan"
+   ],
+   "jawapan": 0,
+   "huraian": "Tiga perkara lain terletak dalam Senarai Negeri.",
+   "bukti": [
+    {
+     "ms": 69,
+     "petikan": "Pertahanan"
+    },
+    {
+     "ms": 70,
+     "petikan": "Pertanian dan perhutanan"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-10",
+   "sub": "4.2",
+   "aras": "rendah",
+   "soalan": "Perkara manakah terkandung dalam Senarai Negeri?",
+   "pilihan": [
+    "Tanah",
+    "Kewarganegaraan",
+    "Hal ehwal luar negeri",
+    "Keselamatan dalam negeri"
+   ],
+   "jawapan": 0,
+   "huraian": "Kuasa tanah menyebabkan Kerajaan Negeri penting dalam pembangunan.",
+   "bukti": [
+    {
+     "ms": 70,
+     "petikan": "Senarai Negeri termasuklah"
+    },
+    {
+     "ms": 70,
+     "petikan": "Undang-undang Islam"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-11",
+   "sub": "4.2",
+   "aras": "rendah",
+   "soalan": "Apakah akta yang menggariskan fungsi Kerajaan Tempatan?",
+   "pilihan": [
+    "Akta Kerajaan Tempatan 1976",
+    "Akta Imigresen 1963",
+    "Akta Hidupan Liar 1972",
+    "Akta Pelajaran 1961"
+   ],
+   "jawapan": 0,
+   "huraian": "Akta ini juga dikenali sebagai Akta 171.",
+   "bukti": [
+    {
+     "ms": 71,
+     "petikan": "digariskan oleh Akta Kerajaan Tempatan 1976"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-12",
+   "sub": "4.3",
+   "aras": "rendah",
+   "soalan": "Bilakah FELDA ditubuhkan?",
+   "pilihan": [
+    "1956",
+    "1966",
+    "1971",
+    "1964"
+   ],
+   "jawapan": 0,
+   "huraian": "FELDA menyalurkan bantuan kepada Kerajaan Negeri untuk rancangan tanah baharu.",
+   "bukti": [
+    {
+     "ms": 72,
+     "petikan": "Pada tahun 1956, Kerajaan Persekutuan menubuhkan"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-13",
+   "sub": "4.3",
+   "aras": "rendah",
+   "soalan": "Apakah agensi yang memulihkan tanah Kerajaan Negeri yang terbiar?",
+   "pilihan": [
+    "FELCRA",
+    "FELDA",
+    "KEDA",
+    "DARA"
+   ],
+   "jawapan": 0,
+   "huraian": "FELCRA ditubuhkan pada tahun 1966.",
+   "bukti": [
+    {
+     "ms": 72,
+     "petikan": "Kerajaan Negeri yang terbiar di seluruh negara"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-14",
+   "sub": "4.3",
+   "aras": "rendah",
+   "soalan": "Siapakah yang mengilhamkan Segitiga Jengka?",
+   "pilihan": [
+    "Tun Abdul Razak Hussein",
+    "Tunku Abdul Rahman Putra",
+    "Tun Dr. Ismail",
+    "Dato’ Onn Jaafar"
+   ],
+   "jawapan": 0,
+   "huraian": "Rancangan ini melibatkan Temerloh, Jerantut dan Maran.",
+   "bukti": [
+    {
+     "ms": 72,
+     "petikan": "Segitiga Jengka ialah ilham Tun Abdul Razak Hussein"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-15",
+   "sub": "4.3",
+   "aras": "rendah",
+   "soalan": "Apakah lembaga kemajuan wilayah bagi Kelantan Selatan?",
+   "pilihan": [
+    "KESEDAR",
+    "KETENGAH",
+    "KEJORA",
+    "PERDA"
+   ],
+   "jawapan": 0,
+   "huraian": "KETENGAH pula bagi Terengganu Tengah dan KEJORA bagi Johor Tenggara.",
+   "bukti": [
+    {
+     "ms": 73,
+     "petikan": "(KESEDAR)"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-16",
+   "sub": "4.3",
+   "aras": "rendah",
+   "soalan": "Wilayah manakah yang diliputi oleh ECER?",
+   "pilihan": [
+    "Pahang, Terengganu dan Kelantan",
+    "Perlis, Kedah dan Pulau Pinang",
+    "Wilayah Tengah Sarawak",
+    "Seluruh negeri Sabah"
+   ],
+   "jawapan": 0,
+   "huraian": "Daerah Mersing di Johor turut termasuk dalam ECER.",
+   "bukti": [
+    {
+     "ms": 73,
+     "petikan": "Timur atau East Coast"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-17",
+   "sub": "4.3",
+   "aras": "rendah",
+   "soalan": "Apakah tapak Warisan Dunia UNESCO di Sarawak yang diiktiraf pada tahun 2000?",
+   "pilihan": [
+    "Taman Negara Mulu",
+    "Taman Negara Kinabalu",
+    "Taman Negeri Royal Belum",
+    "Taman Pulau Sipadan"
+   ],
+   "jawapan": 0,
+   "huraian": "Taman Negara Kinabalu di Sabah turut diisytiharkan pada tahun yang sama.",
+   "bukti": [
+    {
+     "ms": 74,
+     "petikan": "Taman Negara Mulu, Sarawak diiktiraf"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-18",
+   "sub": "4.3",
+   "aras": "rendah",
+   "soalan": "Bilakah RASCOM diisytiharkan di Sarawak?",
+   "pilihan": [
+    "26 Mac 1972",
+    "12 Februari 2013",
+    "1 April 2013",
+    "16 September 1963"
+   ],
+   "jawapan": 0,
+   "huraian": "RASCOM ditubuhkan kerana ancaman komunis semakin meningkat.",
+   "bukti": [
+    {
+     "ms": 78,
+     "petikan": "26 Mac 1972"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-19",
+   "sub": "4.3",
+   "aras": "rendah",
+   "soalan": "Apakah peristiwa yang membawa kepada penubuhan ESSCOM?",
+   "pilihan": [
+    "Pencerobohan di Lahad Datu",
+    "Pendaratan gerila di Labis",
+    "Serangan di Tebedu",
+    "Pemberontakan Brunei"
+   ],
+   "jawapan": 0,
+   "huraian": "Pengganas dari Kepulauan Sulu menceroboh Kampung Tanduo pada Februari 2013.",
+   "bukti": [
+    {
+     "ms": 79,
+     "petikan": "di Kampung Tanduo, Lahad Datu"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-20",
+   "sub": "4.4",
+   "aras": "rendah",
+   "soalan": "Perkara berapakah menyebut undang-undang Persekutuan mengatasi undang-undang Negeri jika tidak selaras?",
+   "pilihan": [
+    "Perkara 75",
+    "Perkara 3",
+    "Perkara 152",
+    "Perkara 153"
+   ],
+   "jawapan": 0,
+   "huraian": "Peruntukan ini menyelesaikan percanggahan antara kedua-dua undang-undang.",
+   "bukti": [
+    {
+     "ms": 80,
+     "petikan": "Perkara 75 Perlembagaan Persekutuan"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-21",
+   "sub": "4.1",
+   "aras": "sederhana",
+   "soalan": "Apakah kelemahan Persekutuan 1896?",
+   "pilihan": [
+    "Tiada agihan kuasa yang khusus",
+    "Terlalu ramai ketua negeri dilantik",
+    "Tiada pegawai British yang terlibat",
+    "Semua kuasa dipegang oleh raja negeri"
+   ],
+   "jawapan": 0,
+   "huraian": "Banyak keputusan dibuat oleh Residen Jeneral di Kuala Lumpur.",
+   "bukti": [
+    {
+     "ms": 66,
+     "petikan": "agihan kuasa dan fungsi khusus"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-22",
+   "sub": "4.1",
+   "aras": "sederhana",
+   "soalan": "Apakah ciri Persekutuan Tanah Melayu 1957?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Persekutuan ini berdasarkan Perjanjian Persekutuan Tanah Melayu 1957.",
+   "bukti": [
+    {
+     "ms": 67,
+     "petikan": "Berperlembagaan dan Demokrasi Berparlimen"
+    },
+    {
+     "ms": 67,
+     "petikan": "sebuah Kerajaan Persekutuan yang kuat"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Diketuai oleh Yang di-Pertuan Agong",
+    "Mengamalkan Demokrasi Berparlimen",
+    "Diperintah oleh Gabenor British",
+    "Mempunyai Kerajaan Persekutuan yang kuat"
+   ]
+  },
+  {
+   "id": "t5b04-23",
+   "sub": "4.2",
+   "aras": "sederhana",
+   "soalan": "Mengapakah kuasa yang lebih besar diberikan kepada Kerajaan Persekutuan?",
+   "pilihan": [
+    "Menjamin kestabilan dan kemajuan negara",
+    "Menghapuskan peranan Kerajaan Negeri",
+    "Mengurangkan bilangan wakil rakyat",
+    "Memudahkan negeri keluar dari Persekutuan"
+   ],
+   "jawapan": 0,
+   "huraian": "Kerajaan Persekutuan yang kuat memudahkan kepentingan seluruh negara dijaga.",
+   "bukti": [
+    {
+     "ms": 68,
+     "petikan": "Persekutuan yang kuat bagi menjamin kestabilan"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-24",
+   "sub": "4.2",
+   "aras": "sederhana",
+   "soalan": "Apakah perkara dalam Senarai Bersama?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Parlimen dan DUN boleh menggubal undang-undang bagi perkara dalam senarai ini.",
+   "bukti": [
+    {
+     "ms": 70,
+     "petikan": "Kebajikan awam"
+    },
+    {
+     "ms": 70,
+     "petikan": "Biasiswa"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Kebajikan awam",
+    "Biasiswa",
+    "Perumahan",
+    "Pertahanan"
+   ]
+  },
+  {
+   "id": "t5b04-25",
+   "sub": "4.2",
+   "aras": "sederhana",
+   "soalan": "Apakah kuasa tambahan negeri bagi Sarawak dan Sabah?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 2,
+   "huraian": "Hal ehwal luar negeri kekal di bawah Kerajaan Persekutuan.",
+   "bukti": [
+    {
+     "ms": 70,
+     "petikan": "Mahkamah Anak Negeri"
+    },
+    {
+     "ms": 70,
+     "petikan": "kuasa kawalan, kemasukan dan kediaman"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Undang-undang adat anak negeri",
+    "Hal ehwal luar negeri",
+    "Mahkamah Anak Negeri",
+    "Kawalan imigresen"
+   ]
+  },
+  {
+   "id": "t5b04-26",
+   "sub": "4.2",
+   "aras": "sederhana",
+   "soalan": "Apakah fungsi Kerajaan Tempatan?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Undang-undang negeri digubal oleh Dewan Undangan Negeri.",
+   "bukti": [
+    {
+     "ms": 71,
+     "petikan": "kesihatan awam"
+    },
+    {
+     "ms": 71,
+     "petikan": "ANTARA FUNGSI"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Mengeluarkan lesen penjaja",
+    "Menyenggara sistem saliran",
+    "Menjaga kesihatan awam",
+    "Menggubal undang-undang negeri"
+   ]
+  },
+  {
+   "id": "t5b04-27",
+   "sub": "4.3",
+   "aras": "sederhana",
+   "soalan": "Mengapakah Kerajaan Persekutuan memerlukan Kerajaan Negeri dalam pembangunan tanah?",
+   "pilihan": [
+    "Tanah di bawah bidang kuasa negeri",
+    "Negeri mengawal hal ehwal luar negeri",
+    "Negeri mencetak mata wang sendiri",
+    "Negeri mengetuai pasukan tentera"
+   ],
+   "jawapan": 0,
+   "huraian": "Kerajaan Persekutuan memberikan bantuan kewangan dan kepakaran.",
+   "bukti": [
+    {
+     "ms": 72,
+     "petikan": "menyediakan tanah untuk tujuan pembangunan kerana tanah di bawah bidang kuasa"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-28",
+   "sub": "4.3",
+   "aras": "sederhana",
+   "soalan": "Bagaimanakah kedua-dua kerajaan bekerjasama menyediakan perumahan pada awal kemerdekaan?",
+   "pilihan": [
+    "Negeri menjual tanah pada harga rendah",
+    "Negeri membayar gaji menteri Persekutuan",
+    "Persekutuan mengambil semua tanah tanpa bayaran",
+    "Persekutuan melarang pembinaan rumah di bandar"
+   ],
+   "jawapan": 0,
+   "huraian": "Kerajaan Persekutuan membina rumah kos rendah di atas tanah tersebut.",
+   "bukti": [
+    {
+     "ms": 76,
+     "petikan": "tanah yang dijual pada harga rendah"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-29",
+   "sub": "4.3",
+   "aras": "sederhana",
+   "soalan": "Apakah tujuan Pembangunan Koridor Wilayah?",
+   "pilihan": [
+    "Menyeimbangkan pembangunan negeri dan wilayah",
+    "Memindahkan ibu negara ke pantai timur",
+    "Menghentikan pembangunan di Sarawak dan Sabah",
+    "Menggantikan peranan Dewan Undangan Negeri"
+   ],
+   "jawapan": 0,
+   "huraian": "Tumpuan diberikan kepada negeri dan wilayah yang kurang pesat.",
+   "bukti": [
+    {
+     "ms": 73,
+     "petikan": "mewujudkan keseimbangan pembangunan"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-30",
+   "sub": "4.4",
+   "aras": "sederhana",
+   "soalan": "Apakah majlis yang termaktub dalam Perlembagaan Persekutuan?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 2,
+   "huraian": "Majlis Keselamatan Negara ditubuhkan oleh kerajaan, bukan melalui peruntukan Perlembagaan.",
+   "bukti": [
+    {
+     "ms": 81,
+     "petikan": "Majlis Kewangan Negara"
+    },
+    {
+     "ms": 81,
+     "petikan": "Majlis Keselamatan Negara"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Majlis Kewangan Negara",
+    "Majlis Keselamatan Negara",
+    "Majlis Tanah Negara",
+    "Majlis Negara bagi Kerajaan Tempatan"
+   ]
+  },
+  {
+   "id": "t5b04-31",
+   "sub": "4.4",
+   "aras": "sederhana",
+   "soalan": "Apakah peranan Majlis Tanah Negara?",
+   "pilihan": [
+    "Mengawal penggunaan tanah",
+    "Memberikan pinjaman kepada negeri",
+    "Mengurus bekalan air negara",
+    "Mengeluarkan lesen penjaja"
+   ],
+   "jawapan": 0,
+   "huraian": "Majlis ini membentuk dasar tanah bagi pertanian, perlombongan dan perhutanan.",
+   "bukti": [
+    {
+     "ms": 81,
+     "petikan": "penggunaan tanah untuk kegiatan"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-32",
+   "sub": "4.4",
+   "aras": "sederhana",
+   "soalan": "Apakah tujuan Mesyuarat Menteri Besar dan Ketua Menteri?",
+   "pilihan": [
+    "Membincangkan pelaksanaan dasar kerajaan",
+    "Memilih ahli Dewan Rakyat yang baharu",
+    "Melantik Yang di-Pertuan Agong",
+    "Mengadili pertikaian antara negeri"
+   ],
+   "jawapan": 0,
+   "huraian": "Mesyuarat ini dipengerusikan oleh Perdana Menteri.",
+   "bukti": [
+    {
+     "ms": 80,
+     "petikan": "membincangkan pelaksanaan sesuatu dasar"
+    }
+   ]
+  },
+  {
+   "id": "t5b04-33",
+   "sub": "4.1",
+   "aras": "tinggi",
+   "soalan": "Mengapakah Perjanjian Persekutuan 1948 dianggap permulaan era moden amalan Persekutuan?",
+   "pilihan": [
+    "Kuasa pusat dan negeri diagihkan dengan jelas",
+    "Semua kuasa diserahkan kepada Residen Jeneral",
+    "Sarawak dan Sabah mula menyertai Persekutuan",
+    "Raja-raja Melayu tidak lagi memerintah negeri"
+   ],
+   "jawapan": 0,
+   "huraian": "Berbeza dengan tahun 1896, perjanjian 1948 menetapkan kuasa Kerajaan Persekutuan dan Kerajaan Negeri.",
+   "bukti": [
+    {
+     "ms": 67,
+     "petikan": "kuasa Kerajaan Persekutuan"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b04-34",
+   "sub": "4.2",
+   "aras": "tinggi",
+   "soalan": "Bagaimanakah pembahagian kuasa dapat mengelakkan pertikaian?",
+   "pilihan": [
+    "Setiap peringkat mengetahui tanggungjawabnya",
+    "Semua keputusan dibuat oleh satu negeri",
+    "Rakyat tidak perlu mematuhi undang-undang",
+    "Setiap negeri bebas menggubal dasar pertahanan"
+   ],
+   "jawapan": 0,
+   "huraian": "Senarai kuasa yang jelas mengurangkan pertindihan tugas.",
+   "bukti": [
+    {
+     "ms": 68,
+     "petikan": "permasalahan antara kedua-dua peringkat kerajaan"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b04-35",
+   "sub": "4.2",
+   "aras": "tinggi",
+   "soalan": "Mengapakah Kerajaan Tempatan dianggap paling dekat dengan rakyat?",
+   "pilihan": [
+    "Perkhidmatannya digunakan dalam kehidupan harian",
+    "Ketuanya dipilih oleh Parlimen setiap tahun",
+    "Kuasanya melebihi Kerajaan Persekutuan",
+    "Tugasnya menguruskan hubungan luar negara"
+   ],
+   "jawapan": 0,
+   "huraian": "Kebersihan, saliran, jalan dan kemudahan awam dirasai secara langsung oleh penduduk.",
+   "bukti": [
+    {
+     "ms": 71,
+     "petikan": "berperanan memberikan perkhidmatan kepada penduduk setempat"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b04-36",
+   "sub": "4.2",
+   "aras": "tinggi",
+   "soalan": "Apakah kewajaran memberikan kuasa tambahan kepada Sarawak dan Sabah?",
+   "pilihan": [
+    "Menghormati keperluan khusus kedua-dua negeri",
+    "Mengasingkan kedua-dua negeri daripada Malaysia",
+    "Mengurangkan bilangan penduduk tempatan",
+    "Menamatkan kuasa Parlimen di seluruh negara"
+   ],
+   "jawapan": 0,
+   "huraian": "Kuasa ini menyesuaikan kemasukan kedua-dua negeri ke dalam Persekutuan dan melindungi adat setempat.",
+   "bukti": [
+    {
+     "ms": 70,
+     "petikan": "bagi menyesuaikan kemasukan"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b04-37",
+   "sub": "4.3",
+   "aras": "tinggi",
+   "soalan": "Apakah persamaan antara RASCOM dengan ESSCOM?",
+   "pilihan": [
+    "Menunjukkan kerjasama Persekutuan dan negeri",
+    "Ditubuhkan khusus untuk menentang komunis",
+    "Beroperasi di Semenanjung Malaysia",
+    "Dibubarkan pada tahun 1995"
+   ],
+   "jawapan": 0,
+   "huraian": "Kedua-duanya menjaga keselamatan kawasan yang terancam, tetapi menghadapi musuh yang berbeza.",
+   "bukti": [
+    {
+     "ms": 78,
+     "petikan": "Negeri melalui RASCOM"
+    },
+    {
+     "ms": 79,
+     "petikan": "kerjasama strategik antara agensi kerajaan"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b04-38",
+   "sub": "4.3",
+   "aras": "tinggi",
+   "soalan": "Mengapakah pemuliharaan taman negara dan taman laut memerlukan kerjasama semua peringkat?",
+   "pilihan": [
+    "Khazanah alam merentas sempadan kuasa dan generasi",
+    "Pelancong hanya melawat kawasan Persekutuan",
+    "Kerajaan Negeri tidak mempunyai sebarang kuasa",
+    "Hidupan liar hanya terdapat di satu negeri"
+   ],
+   "jawapan": 0,
+   "huraian": "Dasar Persekutuan dan kuasa negeri terhadap kawasan perlu diselaraskan demi generasi akan datang.",
+   "bukti": [
+    {
+     "ms": 74,
+     "petikan": "warisan biodiversiti untuk kepentingan generasi kini dan akan datang"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b04-39",
+   "sub": "4.4",
+   "aras": "tinggi",
+   "soalan": "Apakah akibat jika prinsip keluhuran Perlembagaan diabaikan?",
+   "pilihan": [
+    "Undang-undang bercanggah dan sistem menjadi lemah",
+    "Kerjasama antara negeri menjadi lebih erat",
+    "Kerajaan Negeri memperoleh bantuan tambahan",
+    "Pentadbiran negara menjadi lebih cepat dan teratur"
+   ],
+   "jawapan": 0,
+   "huraian": "Perlembagaan menjadi rujukan utama apabila berlaku ketidakselarasan undang-undang.",
+   "bukti": [
+    {
+     "ms": 80,
+     "petikan": "mengukuhkan sistem Persekutuan"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b04-40",
+   "sub": "4.4",
+   "aras": "tinggi",
+   "soalan": "Apakah nilai yang ditunjukkan melalui majlis penyelarasan Persekutuan dengan negeri?",
+   "pilihan": [
+    "Bermusyawarah sebelum membuat keputusan",
+    "Mementingkan kuasa sendiri",
+    "Menyerahkan masalah kepada negara luar",
+    "Mengelak daripada bertanggungjawab"
+   ],
+   "jawapan": 0,
+   "huraian": "Perbincangan membolehkan pandangan negeri dipertimbangkan untuk kemajuan negara.",
+   "bukti": [
+    {
+     "ms": 81,
+     "petikan": "bermusyawarah dalam membuat keputusan"
+    }
+   ],
+   "jenis": "tafsiran"
+  }
+ ],
+ "kertas2": [
+  {
+   "id": "t5b04-a1",
+   "bahagian": "A",
+   "tajuk": "Pembahagian kuasa",
+   "sub": "4.2",
+   "soalan": [
+    {
+     "teks": "Nyatakan perkara dalam Senarai Persekutuan.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Hal ehwal luar negeri",
+       "bukti": [
+        {
+         "ms": 69,
+         "petikan": "Hal ehwal luar negeri"
+        }
+       ]
+      },
+      {
+       "isi": "Pertahanan",
+       "bukti": [
+        {
+         "ms": 69,
+         "petikan": "Pertahanan"
+        }
+       ]
+      },
+      {
+       "isi": "Keselamatan dalam negeri",
+       "bukti": [
+        {
+         "ms": 69,
+         "petikan": "Keselamatan dalam negeri"
+        }
+       ]
+      },
+      {
+       "isi": "Kewarganegaraan",
+       "bukti": [
+        {
+         "ms": 69,
+         "petikan": "Kewarganegaraan"
+        }
+       ]
+      },
+      {
+       "isi": "Kewangan",
+       "bukti": [
+        {
+         "ms": 69,
+         "petikan": "Kewangan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan kuasa Kerajaan Negeri.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "DUN menggubal undang-undang bagi negerinya",
+       "bukti": [
+        {
+         "ms": 70,
+         "petikan": "untuk menggubal undang-undang bagi negerinya"
+        }
+       ]
+      },
+      {
+       "isi": "Mentadbir undang-undang Islam",
+       "bukti": [
+        {
+         "ms": 70,
+         "petikan": "Undang-undang Islam"
+        }
+       ]
+      },
+      {
+       "isi": "Menguruskan tanah, pertanian dan perhutanan",
+       "bukti": [
+        {
+         "ms": 70,
+         "petikan": "Pertanian dan perhutanan"
+        }
+       ]
+      },
+      {
+       "isi": "Mengawal kerajaan tempatan",
+       "bukti": [
+        {
+         "ms": 70,
+         "petikan": "Kerajaan tempatan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Pada pendapat anda, apakah kepentingan pembahagian kuasa yang jelas?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Mengelakkan pertindihan tugas",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Melicinkan pentadbiran",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengelakkan penyalahgunaan kuasa",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Perkhidmatan sampai kepada rakyat dengan cepat",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Hubungan pusat dan negeri lebih baik",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b04-a2",
+   "bahagian": "A",
+   "tajuk": "Kerjasama keselamatan",
+   "sub": "4.3",
+   "soalan": [
+    {
+     "teks": "Nyatakan kementerian dan majlis yang menjaga keselamatan negara.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Kementerian Dalam Negeri",
+       "bukti": [
+        {
+         "ms": 78,
+         "petikan": "Kementerian Dalam"
+        }
+       ]
+      },
+      {
+       "isi": "Kementerian Pertahanan",
+       "bukti": [
+        {
+         "ms": 78,
+         "petikan": "Kementerian Pertahanan (KEMENTAH)"
+        }
+       ]
+      },
+      {
+       "isi": "Majlis Keselamatan Negara",
+       "bukti": [
+        {
+         "ms": 78,
+         "petikan": "Majlis Keselamatan Negara (MKN)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan penubuhan ESSCOM.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Ditubuhkan ekoran pencerobohan pengganas di Lahad Datu",
+       "bukti": [
+        {
+         "ms": 79,
+         "petikan": "di Kampung Tanduo, Lahad Datu"
+        }
+       ]
+      },
+      {
+       "isi": "Meningkatkan keselamatan kawasan timur Sabah",
+       "bukti": [
+        {
+         "ms": 79,
+         "petikan": "meningkatkan keselamatan Kawasan Timur Sabah"
+        }
+       ]
+      },
+      {
+       "isi": "Mengawasi keselamatan 10 daerah",
+       "bukti": [
+        {
+         "ms": 79,
+         "petikan": "mengawasi keselamatan 10 daerah di Pantai Timur Sabah"
+        }
+       ]
+      },
+      {
+       "isi": "Mengintegrasikan kerjasama agensi keselamatan",
+       "bukti": [
+        {
+         "ms": 79,
+         "petikan": "ESSCOM mengintegrasikan kerjasama agensi"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Apakah peranan rakyat dalam membantu menjaga keselamatan negara?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Melaporkan perkara yang mencurigakan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Tidak menyebarkan berita palsu",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mematuhi arahan pihak berkuasa",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyertai pasukan beruniform atau rukun tetangga",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Tidak melindungi pendatang tanpa izin",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b04-b1",
+   "bahagian": "B",
+   "tajuk": "Kerjasama Kerajaan Persekutuan dan Kerajaan Negeri",
+   "sub": "4.3",
+   "soalan": [
+    {
+     "teks": "Huraikan kerjasama dalam pembangunan sosioekonomi.",
+     "markah": 7,
+     "skema": [
+      {
+       "isi": "Kerajaan Persekutuan memberikan bantuan kewangan dan kepakaran",
+       "bukti": [
+        {
+         "ms": 72,
+         "petikan": "yang dapat memberikan bantuan kewangan dan kepakaran"
+        }
+       ]
+      },
+      {
+       "isi": "Kerajaan Negeri menyediakan tanah",
+       "bukti": [
+        {
+         "ms": 72,
+         "petikan": "menyediakan tanah untuk tujuan pembangunan"
+        }
+       ]
+      },
+      {
+       "isi": "FELDA mengurus rancangan pembangunan tanah baharu",
+       "bukti": [
+        {
+         "ms": 72,
+         "petikan": "Federal Land Development Authority (FELDA)"
+        }
+       ]
+      },
+      {
+       "isi": "FELCRA memulihkan tanah terbiar",
+       "bukti": [
+        {
+         "ms": 72,
+         "petikan": "Kerajaan Negeri yang terbiar di seluruh negara"
+        }
+       ]
+      },
+      {
+       "isi": "Pembangunan In-Situ menyediakan kemudahan asas desa",
+       "bukti": [
+        {
+         "ms": 72,
+         "petikan": "kemudahan asas, rumah rakyat"
+        }
+       ]
+      },
+      {
+       "isi": "Pembangunan wilayah baharu selepas tahun 1970",
+       "bukti": [
+        {
+         "ms": 73,
+         "petikan": "Selepas tahun 1970, kerjasama sosioekonomi diperluas"
+        }
+       ]
+      },
+      {
+       "isi": "Pembangunan Koridor Wilayah selepas tahun 2005",
+       "bukti": [
+        {
+         "ms": 73,
+         "petikan": "Selepas tahun 2005, kerjasama sosioekonomi"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan kerjasama dalam penyediaan perumahan rakyat.",
+     "markah": 5,
+     "skema": [
+      {
+       "isi": "Kementerian Kerajaan Tempatan dan Perumahan menggiatkan perumahan kos rendah",
+       "bukti": [
+        {
+         "ms": 76,
+         "petikan": "1964 untuk menggiatkan usaha menyediakan"
+        }
+       ]
+      },
+      {
+       "isi": "Kerajaan Negeri menjual tanah pada harga rendah",
+       "bukti": [
+        {
+         "ms": 76,
+         "petikan": "tanah yang dijual pada harga rendah"
+        }
+       ]
+      },
+      {
+       "isi": "Program Perumahan Rakyat dilaksanakan",
+       "bukti": [
+        {
+         "ms": 77,
+         "petikan": "Program Perumahan Rakyat (PPR)"
+        }
+       ]
+      },
+      {
+       "isi": "Kerajaan Negeri menubuhkan agensi pembangunan negeri",
+       "bukti": [
+        {
+         "ms": 77,
+         "petikan": "pembangunan negeri seperti Perbadanan"
+        }
+       ]
+      },
+      {
+       "isi": "Majlis Perumahan Negara merangka strategi rumah mampu milik",
+       "bukti": [
+        {
+         "ms": 77,
+         "petikan": "Pada tahun 2014, Majlis Perumahan Negara ditubuhkan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Bagaimanakah kerjasama pelbagai pihak dapat meningkatkan kesejahteraan rakyat?",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Kos pembangunan dapat dikongsi",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Kepakaran dapat digabungkan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Bantuan sampai kepada golongan sasaran",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Peluang pekerjaan bertambah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Jurang bandar dan luar bandar berkurang",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Projek siap dengan lebih cepat",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Alam sekitar dapat dipelihara",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Keselamatan kawasan terjamin",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Kepercayaan rakyat kepada kerajaan meningkat",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b04-b2",
+   "bahagian": "B",
+   "tajuk": "Perkembangan dan kekukuhan sistem Persekutuan",
+   "sub": "4.4",
+   "soalan": [
+    {
+     "teks": "Jelaskan perkembangan sistem Persekutuan di negara kita.",
+     "markah": 6,
+     "skema": [
+      {
+       "isi": "1896: empat negeri Melayu membentuk Negeri-negeri Melayu Bersekutu",
+       "bukti": [
+        {
+         "ms": 66,
+         "petikan": "empat buah negeri Melayu ditubuhkan"
+        }
+       ]
+      },
+      {
+       "isi": "1927: Majlis Mesyuarat Persekutuan distruktur semula",
+       "bukti": [
+        {
+         "ms": 67,
+         "petikan": "pada tahun 1927 untuk"
+        }
+       ]
+      },
+      {
+       "isi": "1946: Malayan Union berbentuk kesatuan",
+       "bukti": [
+        {
+         "ms": 67,
+         "petikan": "Malayan Union ini turut"
+        }
+       ]
+      },
+      {
+       "isi": "1948: kuasa Kerajaan Persekutuan dan Kerajaan Negeri ditetapkan",
+       "bukti": [
+        {
+         "ms": 67,
+         "petikan": "kuasa Kerajaan Persekutuan"
+        }
+       ]
+      },
+      {
+       "isi": "1957: Persekutuan Tanah Melayu merdeka",
+       "bukti": [
+        {
+         "ms": 67,
+         "petikan": "Pada 31 Ogos 1957, muncul Persekutuan"
+        }
+       ]
+      },
+      {
+       "isi": "1963: Persekutuan Malaysia dibentuk",
+       "bukti": [
+        {
+         "ms": 67,
+         "petikan": "Pada 16 September 1963, berdasarkan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Huraikan faktor yang mengukuhkan sistem Persekutuan.",
+     "markah": 6,
+     "skema": [
+      {
+       "isi": "Perlembagaan menjadi undang-undang tertinggi",
+       "bukti": [
+        {
+         "ms": 80,
+         "petikan": "Perlembagaan Persekutuan diangkat sebagai undang-undang"
+        }
+       ]
+      },
+      {
+       "isi": "Undang-undang Parlimen dan DUN tidak boleh bertentangan dengan Perlembagaan",
+       "bukti": [
+        {
+         "ms": 80,
+         "petikan": "tidak boleh bertentangan dengan peruntukan Perlembagaan"
+        }
+       ]
+      },
+      {
+       "isi": "Undang-undang Persekutuan mengatasi undang-undang Negeri yang tidak selaras",
+       "bukti": [
+        {
+         "ms": 80,
+         "petikan": "Persekutuan hendaklah mengatasi undang-undang Negeri"
+        }
+       ]
+      },
+      {
+       "isi": "Mesyuarat Menteri Besar dan Ketua Menteri diadakan",
+       "bukti": [
+        {
+         "ms": 80,
+         "petikan": "membincangkan pelaksanaan sesuatu dasar"
+        }
+       ]
+      },
+      {
+       "isi": "Majlis Kewangan Negara mentadbir hal kewangan",
+       "bukti": [
+        {
+         "ms": 81,
+         "petikan": "dengan kewangan seperti pemberian"
+        }
+       ]
+      },
+      {
+       "isi": "Majlis Tanah Negara membentuk dasar tanah",
+       "bukti": [
+        {
+         "ms": 81,
+         "petikan": "penggunaan tanah untuk kegiatan"
+        }
+       ]
+      },
+      {
+       "isi": "Setiausaha Persekutuan mengeratkan hubungan dengan Sarawak dan Sabah",
+       "bukti": [
+        {
+         "ms": 81,
+         "petikan": "mengeratkan hubungan antara Kerajaan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Apakah tanggungjawab rakyat dan pemimpin untuk mengekalkan kekukuhan Persekutuan?",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Mematuhi Perlembagaan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghormati hak setiap negeri",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Berbincang untuk menyelesaikan masalah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengutamakan kepentingan negara",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mentadbir dengan amanah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menolak sentimen yang memecahbelahkan negeri",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Memahami budaya negeri lain",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengundi secara bertanggungjawab",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Membayar cukai dan mematuhi undang-undang",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

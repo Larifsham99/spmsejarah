@@ -2,7 +2,7 @@
 
 Aplikasi web untuk calon SPM Sejarah (1249): nota, latih tubi Kertas 1, latihan Kertas 2, percubaan bermasa dan ulang kaji soalan salah. Tiada log masuk; kemajuan disimpan dalam pelayar pengguna.
 
-**Kandungan sekarang:** Bab 1 hingga 3 bagi Tingkatan 4 dan Tingkatan 5. Semuanya 252 soalan objektif, 12 struktur dan 12 esei.
+**Kandungan sekarang:** Bab 1 hingga 5 bagi Tingkatan 4 dan Tingkatan 5. Semuanya 416 soalan objektif, 20 struktur dan 20 esei.
 
 ## Jalankan
 
@@ -50,8 +50,9 @@ Arahan kedua memerlukan `pdftotext`. Ia membuktikan setiap petikan bukti wujud p
 
 ## Percanggahan dalam buku teks
 
-Tarikh yang berikut sengaja tidak disoal:
+Perkara yang berikut sengaja tidak disoal:
 
 - Tingkatan 5, hlm. 33 menulis 1887 bagi mesyuarat pertama Majlis Negeri Perak, tetapi hlm. 25 menulis 1877. Aplikasi menggunakan 1877.
 - Tingkatan 4, hlm. 28 menulis 1899 bagi Perisytiharan Kemerdekaan Filipina, sedangkan tarikh yang lazim diterima ialah 12 Jun 1898.
 - Tingkatan 4, hlm. 58 (kapsyen gambar) menulis 1939 bagi pendudukan semula Rhineland, sedangkan tahun yang lazim diterima ialah 1936.
+- Tingkatan 4, hlm. 103 menyenaraikan Frederick Weld dan Cecil Clementi Smith sebagai penentang Malayan Union (1946), sedangkan kedua-duanya telah meninggal dunia masing-masing pada tahun 1891 dan 1916 (Wikipedia).

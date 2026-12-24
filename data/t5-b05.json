@@ -1,0 +1,1852 @@
+{
+ "id": "t5-b05",
+ "tingkatan": 5,
+ "bab": 5,
+ "tajuk": "Pembentukan Malaysia",
+ "sumber": {
+  "nama": "Sejarah Tingkatan 5 (KSSM)",
+  "penulis": "Dr. Mohd bin Samsudin, Dr. Azharudin bin Mohamed Dali, Ridzuan bin Hasan, Ishak bin Saidoo",
+  "penerbit": "Dewan Bahasa dan Pustaka untuk Kementerian Pendidikan Malaysia",
+  "tahun": 2020,
+  "isbn": "978-983-49-2870-4",
+  "url": "https://ecentral.my/buku-teks-sejarah-tingkatan-5/"
+ },
+ "garisMasa": [
+  {
+   "nama": "Tunku mengumumkan cadangan Malaysia",
+   "abad": "27 Mei 1961",
+   "bukti": [
+    {
+     "ms": 94,
+     "petikan": "pembentukan Malaysia pada 27 Mei 1961"
+    }
+   ]
+  },
+  {
+   "nama": "JSKM ditubuhkan",
+   "abad": "23 Julai 1961",
+   "bukti": [
+    {
+     "ms": 99,
+     "petikan": "23 Julai 1961"
+    }
+   ]
+  },
+  {
+   "nama": "Suruhanjaya Cobbold dibentuk",
+   "abad": "Januari 1962",
+   "bukti": [
+    {
+     "ms": 100,
+     "petikan": "dibentuk secara rasmi pada bulan Januari 1962"
+    }
+   ]
+  },
+  {
+   "nama": "JAK ditubuhkan",
+   "abad": "Ogos 1962",
+   "bukti": [
+    {
+     "ms": 102,
+     "petikan": "pada bulan Ogos 1962"
+    }
+   ]
+  },
+  {
+   "nama": "Referendum Singapura",
+   "abad": "September 1962",
+   "bukti": [
+    {
+     "ms": 100,
+     "petikan": "Satu referendum diadakan di Singapura"
+    }
+   ]
+  },
+  {
+   "nama": "Indonesia mengumumkan konfrontasi",
+   "abad": "20 Januari 1963",
+   "bukti": [
+    {
+     "ms": 106,
+     "petikan": "Pada 20 Januari 1963, Dr. Subandrio"
+    }
+   ]
+  },
+  {
+   "nama": "Perjanjian Malaysia ditandatangani",
+   "abad": "9 Julai 1963",
+   "bukti": [
+    {
+     "ms": 103,
+     "petikan": "ditandatangani pada 9 Julai 1963 di London"
+    }
+   ]
+  },
+  {
+   "nama": "Malaysia diisytiharkan",
+   "abad": "16 September 1963",
+   "bukti": [
+    {
+     "ms": 104,
+     "petikan": "Malaysia diisytiharkan pada 16 September 1963"
+    }
+   ]
+  },
+  {
+   "nama": "Hubungan Indonesia – Malaysia dipulihkan",
+   "abad": "11 Ogos 1966",
+   "bukti": [
+    {
+     "ms": 109,
+     "petikan": "di Jakarta pada 11 Ogos 1966"
+    }
+   ]
+  }
+ ],
+ "tokoh": [
+  {
+   "nama": "Tunku Abdul Rahman Putra al-Haj",
+   "peranan": "Mencadangkan dan mengumumkan pembentukan Malaysia.",
+   "bukti": [
+    {
+     "ms": 94,
+     "petikan": "Tunku Abdul Rahman Putra al-Haj mengumumkan pembentukan Malaysia"
+    }
+   ]
+  },
+  {
+   "nama": "Donald Stephens (Fuad Stephens)",
+   "peranan": "Pemimpin UNKO dan pengerusi JSKM.",
+   "bukti": [
+    {
+     "ms": 99,
+     "petikan": "Donald Stephens dilantik menjadi pengerusi JSKM"
+    }
+   ]
+  },
+  {
+   "nama": "Datu Mustapha Datu Harun",
+   "peranan": "Pemimpin USNO dan Yang di-Pertua Negeri Sabah yang pertama.",
+   "bukti": [
+    {
+     "ms": 96,
+     "petikan": "yang dipimpin oleh Datu Mustapha Datu Harun"
+    }
+   ]
+  },
+  {
+   "nama": "Temenggung Jugah anak Barieng",
+   "peranan": "Pemimpin PESAKA yang menyokong Malaysia.",
+   "bukti": [
+    {
+     "ms": 95,
+     "petikan": "PESAKA pimpinan Temenggung"
+    }
+   ]
+  },
+  {
+   "nama": "Stephen Kalong Ningkan",
+   "peranan": "Pemimpin SNAP dan Ketua Menteri Sarawak.",
+   "bukti": [
+    {
+     "ms": 104,
+     "petikan": "Stephen Kalong Ningkan dilantik menjadi Ketua Menteri"
+    }
+   ]
+  },
+  {
+   "nama": "Lord Cobbold",
+   "peranan": "Pengerusi suruhanjaya yang meninjau pandangan rakyat.",
+   "bukti": [
+    {
+     "ms": 100,
+     "petikan": "Lord Cobbold dilantik menjadi Pengerusi"
+    }
+   ]
+  },
+  {
+   "nama": "Tun Abdul Razak Hussein",
+   "peranan": "Timbalan pengerusi JAK dan penandatangan persetujuan damai 1966.",
+   "bukti": [
+    {
+     "ms": 109,
+     "petikan": "Tun Abdul Razak Hussein"
+    }
+   ]
+  }
+ ],
+ "nota": [
+  {
+   "sub": "5.1",
+   "tajuk": "Konsep gagasan Malaysia",
+   "poin": [
+    {
+     "teks": "Penggabungan bekas tanah jajahan British di Asia Tenggara.",
+     "bukti": [
+      {
+       "ms": 90,
+       "petikan": "menggabungkan beberapa bekas tanah jajahan British"
+      }
+     ]
+    },
+    {
+     "teks": "Melayu Raya: idea awal nasionalis yang tidak berjaya.",
+     "bukti": [
+      {
+       "ms": 90,
+       "petikan": "termasuklah Melayu Raya oleh gerakan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "5.2",
+   "tajuk": "Perkembangan idea dan rasional",
+   "poin": [
+    {
+     "teks": "Idea British: Lord Brassey (1887), MacDonald (1951), Templer (1952), Tory (1960).",
+     "bukti": [
+      {
+       "ms": 91,
+       "petikan": "Cadangan terawal dikemukakan oleh Lord Brassey"
+      }
+     ]
+    },
+    {
+     "teks": "Idea tempatan: Al-Imam, Melayu Raya, Tunku dan Datu Mustapha.",
+     "bukti": [
+      {
+       "ms": 92,
+       "petikan": "Majalah Al-Imam menggesa penyatuan"
+      }
+     ]
+    },
+    {
+     "teks": "Rasional: keselamatan, komposisi penduduk, kemerdekaan dan pembangunan.",
+     "bukti": [
+      {
+       "ms": 93,
+       "petikan": "keseimbangan komposisi penduduk, mempercepat kemerdekaan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "5.3",
+   "tajuk": "Reaksi",
+   "poin": [
+    {
+     "teks": "Sarawak menyokong: BARJASA, PANAS, PESAKA, SCA. Awalnya menentang: SUPP dan SNAP.",
+     "bukti": [
+      {
+       "ms": 95,
+       "petikan": "BARJASA yang dipimpin oleh"
+      }
+     ]
+    },
+    {
+     "teks": "Sabah: USNO menyokong sejak awal, UNKO kemudiannya menyokong.",
+     "bukti": [
+      {
+       "ms": 96,
+       "petikan": "kemudiannya menyokong pembentukan Malaysia"
+      }
+     ]
+    },
+    {
+     "teks": "Singapura: PAP menyokong, Barisan Sosialis menentang.",
+     "bukti": [
+      {
+       "ms": 97,
+       "petikan": "Barisan Sosialis juga menentang"
+      }
+     ]
+    },
+    {
+     "teks": "Jiran: Thailand menyokong, Filipina menuntut Sabah, Indonesia berubah pendirian.",
+     "bukti": [
+      {
+       "ms": 106,
+       "petikan": "Kerajaan Indonesia tidak menentang pada peringkat awal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "5.4",
+   "tajuk": "Langkah pembentukan",
+   "poin": [
+    {
+     "teks": "Lawatan pemimpin dan JSKM memberikan penerangan.",
+     "bukti": [
+      {
+       "ms": 99,
+       "petikan": "Meyakinkan penduduk Sarawak dan Sabah tentang"
+      }
+     ]
+    },
+    {
+     "teks": "Suruhanjaya Cobbold: dua pertiga penduduk menyokong.",
+     "bukti": [
+      {
+       "ms": 100,
+       "petikan": "Menyatakan dua pertiga penduduk menyokong"
+      }
+     ]
+    },
+    {
+     "teks": "JAK mengusulkan 18 perkara bagi Sarawak dan 20 perkara bagi Sabah.",
+     "bukti": [
+      {
+       "ms": 102,
+       "petikan": "mengusulkan 18 perkara bagi Sarawak dan 20 perkara bagi Sabah"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "5.5",
+   "tajuk": "Perjanjian dan pengisytiharan",
+   "poin": [
+    {
+     "teks": "Perjanjian Malaysia ditandatangani di London pada 9 Julai 1963.",
+     "bukti": [
+      {
+       "ms": 103,
+       "petikan": "ditandatangani pada 9 Julai 1963 di London"
+      }
+     ]
+    },
+    {
+     "teks": "Pengisytiharan ditangguhkan sementara menunggu laporan PBB.",
+     "bukti": [
+      {
+       "ms": 104,
+       "petikan": "ditangguhkan kerana laporan Setiausaha"
+      }
+     ]
+    },
+    {
+     "teks": "Malaysia diisytiharkan pada 16 September 1963.",
+     "bukti": [
+      {
+       "ms": 104,
+       "petikan": "Malaysia diisytiharkan pada 16 September 1963"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "5.6",
+   "tajuk": "Konfrontasi",
+   "poin": [
+    {
+     "teks": "Serangan: Tebedu (1963), Kalabakan (1963), Labis (1964).",
+     "bukti": [
+      {
+       "ms": 107,
+       "petikan": "Tebedu, Sarawak pada 12 April 1963"
+      }
+     ]
+    },
+    {
+     "teks": "Malaysia mengambil pendekatan diplomatik.",
+     "bukti": [
+      {
+       "ms": 108,
+       "petikan": "Malaysia menggunakan pendekatan diplomatik"
+      }
+     ]
+    },
+    {
+     "teks": "Konfrontasi tamat pada tahun 1966.",
+     "bukti": [
+      {
+       "ms": 109,
+       "petikan": "konfrontasi pada 4 Ogos 1966"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soalan": [
+  {
+   "id": "t5b05-01",
+   "sub": "5.1",
+   "aras": "rendah",
+   "soalan": "Apakah idea penyatuan Alam Melayu yang diperjuangkan oleh nasionalis sebelum Perang Dunia Kedua?",
+   "pilihan": [
+    "Melayu Raya",
+    "Malayan Union",
+    "Barisan Bersatu",
+    "Dinasti Brooke"
+   ],
+   "jawapan": 0,
+   "huraian": "Idea ini bertujuan membebaskan Alam Melayu daripada penjajah tetapi tidak berjaya dilaksanakan.",
+   "bukti": [
+    {
+     "ms": 90,
+     "petikan": "termasuklah Melayu Raya oleh gerakan"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-02",
+   "sub": "5.1",
+   "aras": "rendah",
+   "soalan": "Siapakah yang mencadangkan gagasan Malaysia yang menggabungkan lima wilayah?",
+   "pilihan": [
+    "Tunku Abdul Rahman Putra al-Haj",
+    "Datuk Patinggi Abdul Rahman Ya’kub",
+    "Lee Kuan Yew",
+    "Lord Cobbold"
+   ],
+   "jawapan": 0,
+   "huraian": "Lima wilayah itu ialah Persekutuan Tanah Melayu, Sarawak, Sabah, Singapura dan Brunei.",
+   "bukti": [
+    {
+     "ms": 90,
+     "petikan": "dicadangkan oleh Tunku Abdul Rahman Putra al-Haj"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-03",
+   "sub": "5.2",
+   "aras": "rendah",
+   "soalan": "Siapakah yang mengemukakan cadangan terawal penggabungan wilayah pada tahun 1887?",
+   "pilihan": [
+    "Lord Brassey",
+    "Lord Perth",
+    "Lord Lansdowne",
+    "Lord Cobbold"
+   ],
+   "jawapan": 0,
+   "huraian": "Beliau ialah Pengarah Syarikat Berpiagam Borneo Utara.",
+   "bukti": [
+    {
+     "ms": 91,
+     "petikan": "Cadangan terawal dikemukakan oleh Lord Brassey"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-04",
+   "sub": "5.2",
+   "aras": "rendah",
+   "soalan": "Siapakah pemimpin Sabah yang menyatakan minat bergabung dengan Persekutuan Tanah Melayu pada tahun 1958?",
+   "pilihan": [
+    "Datu Mustapha Datu Harun",
+    "Stephen Kalong Ningkan",
+    "Ong Kee Hui",
+    "Temenggung Jugah"
+   ],
+   "jawapan": 0,
+   "huraian": "Beliau menyatakannya semasa bertemu dengan Tunku di Kuala Lumpur.",
+   "bukti": [
+    {
+     "ms": 92,
+     "petikan": "Datu Mustapha Datu Harun, pemimpin Sabah"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-05",
+   "sub": "5.3",
+   "aras": "rendah",
+   "soalan": "Bilakah Tunku mengumumkan cadangan pembentukan Malaysia di Singapura?",
+   "pilihan": [
+    "27 Mei 1961",
+    "16 Oktober 1961",
+    "9 Julai 1963",
+    "16 September 1963"
+   ],
+   "jawapan": 0,
+   "huraian": "Pengumuman dibuat kepada wartawan asing di Hotel Adelphi.",
+   "bukti": [
+    {
+     "ms": 94,
+     "petikan": "pembentukan Malaysia pada 27 Mei 1961"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-06",
+   "sub": "5.3",
+   "aras": "rendah",
+   "soalan": "Siapakah pemimpin SNAP di Sarawak?",
+   "pilihan": [
+    "Stephen Kalong Ningkan",
+    "Ong Kee Hui",
+    "Abang Haji Mustapha",
+    "Abdul Rahman Ya’kub"
+   ],
+   "jawapan": 0,
+   "huraian": "SNAP pada mulanya menentang, kemudian menyokong pembentukan Malaysia.",
+   "bukti": [
+    {
+     "ms": 95,
+     "petikan": "oleh Stephen Kalong Ningkan"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-07",
+   "sub": "5.3",
+   "aras": "rendah",
+   "soalan": "Siapakah pemimpin Parti Rakyat Brunei yang menentang pembentukan Malaysia?",
+   "pilihan": [
+    "A.M. Azahari",
+    "Lee Kuan Yew",
+    "Donald Stephens",
+    "Wong Pow Nee"
+   ],
+   "jawapan": 0,
+   "huraian": "Beliau mahu menggabungkan Brunei, Sarawak, Sabah dan Kalimantan Utara.",
+   "bukti": [
+    {
+     "ms": 97,
+     "petikan": "Parti Rakyat Brunei yang dipimpin oleh A.M. Azahari"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-08",
+   "sub": "5.3",
+   "aras": "rendah",
+   "soalan": "Negara manakah yang menerima baik pembentukan Malaysia?",
+   "pilihan": [
+    "Thailand",
+    "Filipina",
+    "Jepun",
+    "Belanda"
+   ],
+   "jawapan": 0,
+   "huraian": "Thailand menganggap Malaysia memperkuat usaha ke arah keamanan Asia Tenggara.",
+   "bukti": [
+    {
+     "ms": 97,
+     "petikan": "Kerajaan Thailand memberikan"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-09",
+   "sub": "5.4",
+   "aras": "rendah",
+   "soalan": "Siapakah pengerusi Jawatankuasa Setia Kawan Malaysia (JSKM)?",
+   "pilihan": [
+    "Donald Stephens",
+    "Lord Lansdowne",
+    "Lee Kuan Yew",
+    "Tun Abdul Razak"
+   ],
+   "jawapan": 0,
+   "huraian": "JSKM ditubuhkan pada Julai 1961 dan bermesyuarat sebanyak empat kali.",
+   "bukti": [
+    {
+     "ms": 99,
+     "petikan": "Donald Stephens dilantik menjadi pengerusi JSKM"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-10",
+   "sub": "5.4",
+   "aras": "rendah",
+   "soalan": "Siapakah antara ahli Suruhanjaya Cobbold?",
+   "pilihan": [
+    "Wong Pow Nee",
+    "Datu Mustapha Datu Harun",
+    "Khir Johari",
+    "U Thant"
+   ],
+   "jawapan": 0,
+   "huraian": "Ahli lain ialah Sir Anthony Abell, Sir David Watherston dan Muhammad Ghazali Shafie.",
+   "bukti": [
+    {
+     "ms": 100,
+     "petikan": "Sir Anthony Abell, Sir David Watherston"
+    },
+    {
+     "ms": 101,
+     "petikan": "Wong Pow Nee, Lord Cobbold (Pengerusi)"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-11",
+   "sub": "5.4",
+   "aras": "rendah",
+   "soalan": "Siapakah pengerusi Jawatankuasa Antara Kerajaan (JAK)?",
+   "pilihan": [
+    "Lord Lansdowne",
+    "Lord Cobbold",
+    "Lord Brassey",
+    "Lord Perth"
+   ],
+   "jawapan": 0,
+   "huraian": "Timbalan pengerusinya ialah Tun Abdul Razak Hussein.",
+   "bukti": [
+    {
+     "ms": 102,
+     "petikan": "Jawatankuasa ini dipengerusikan oleh Lord"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-12",
+   "sub": "5.4",
+   "aras": "rendah",
+   "soalan": "Apakah kaedah rakyat Singapura menyatakan pilihan tentang Malaysia pada tahun 1962?",
+   "pilihan": [
+    "Referendum",
+    "Hartal",
+    "Persidangan raja",
+    "Memorandum"
+   ],
+   "jawapan": 0,
+   "huraian": "Referendum ialah pungutan suara rakyat tentang sesuatu dasar.",
+   "bukti": [
+    {
+     "ms": 100,
+     "petikan": "Satu referendum diadakan di Singapura"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-13",
+   "sub": "5.5",
+   "aras": "rendah",
+   "soalan": "Di manakah Perjanjian Malaysia ditandatangani pada 9 Julai 1963?",
+   "pilihan": [
+    "London",
+    "Kuala Lumpur",
+    "Singapura",
+    "Manila"
+   ],
+   "jawapan": 0,
+   "huraian": "Perjanjian ini juga dikenali sebagai Malaysia Agreement (MA63).",
+   "bukti": [
+    {
+     "ms": 103,
+     "petikan": "ditandatangani pada 9 Julai 1963 di London"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-14",
+   "sub": "5.5",
+   "aras": "rendah",
+   "soalan": "Siapakah yang mengetuai rombongan PBB ke Sarawak dan Sabah pada tahun 1963?",
+   "pilihan": [
+    "Laurence Michelmore",
+    "C.V. Narasimhan",
+    "Thanat Khoman",
+    "Sir Geofroy Tory"
+   ],
+   "jawapan": 0,
+   "huraian": "Rombongan itu dihantar melalui United Nations Malaysia Mission (UNMM).",
+   "bukti": [
+    {
+     "ms": 104,
+     "petikan": "Laurence Michelmore, Duta Amerika Syarikat di PBB"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-15",
+   "sub": "5.5",
+   "aras": "rendah",
+   "soalan": "Bilakah Malaysia diisytiharkan?",
+   "pilihan": [
+    "16 September 1963",
+    "31 Ogos 1963",
+    "9 Julai 1963",
+    "14 September 1963"
+   ],
+   "jawapan": 0,
+   "huraian": "Pengisytiharan diadakan serentak di Kuala Lumpur, Sarawak dan Sabah.",
+   "bukti": [
+    {
+     "ms": 104,
+     "petikan": "Malaysia diisytiharkan pada 16 September 1963"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-16",
+   "sub": "5.5",
+   "aras": "rendah",
+   "soalan": "Siapakah Yang di-Pertua Negeri Sabah yang pertama?",
+   "pilihan": [
+    "Datu Mustapha Datu Harun",
+    "Datu Abang Haji Openg",
+    "Donald Stephens",
+    "Temenggung Jugah"
+   ],
+   "jawapan": 0,
+   "huraian": "Datu Abang Haji Openg pula ialah Yang di-Pertua Negeri Sarawak.",
+   "bukti": [
+    {
+     "ms": 105,
+     "petikan": "jawatan sebagai Yang di-Pertua Negeri Sabah"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-17",
+   "sub": "5.6",
+   "aras": "rendah",
+   "soalan": "Siapakah yang mengumumkan dasar konfrontasi Indonesia pada 20 Januari 1963?",
+   "pilihan": [
+    "Dr. Subandrio",
+    "Jeneral Suharto",
+    "Adam Malik",
+    "Dr. Mohammad Hatta"
+   ],
+   "jawapan": 0,
+   "huraian": "Dr. Subandrio ialah Menteri Luar Indonesia.",
+   "bukti": [
+    {
+     "ms": 106,
+     "petikan": "Pada 20 Januari 1963, Dr. Subandrio"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-18",
+   "sub": "5.6",
+   "aras": "rendah",
+   "soalan": "Di manakah tentera Indonesia mendarat pada 12 April 1963 dalam tindakan ketenteraan terawal?",
+   "pilihan": [
+    "Tebedu, Sarawak",
+    "Labis, Johor",
+    "Kalabakan, Sabah",
+    "Lahad Datu, Sabah"
+   ],
+   "jawapan": 0,
+   "huraian": "Peristiwa Kalabakan berlaku pada Disember 1963 dan Labis pada September 1964.",
+   "bukti": [
+    {
+     "ms": 107,
+     "petikan": "Tebedu, Sarawak pada 12 April 1963"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-19",
+   "sub": "5.6",
+   "aras": "rendah",
+   "soalan": "Siapakah yang membawa isu serangan Indonesia ke Majlis Keselamatan PBB?",
+   "pilihan": [
+    "Dr. Ismail Abdul Rahman",
+    "Datu Mustapha Datu Harun",
+    "Stephen Kalong Ningkan",
+    "Dr. Burhanuddin al-Helmi"
+   ],
+   "jawapan": 0,
+   "huraian": "Malaysia memilih cara diplomatik untuk menangani serangan.",
+   "bukti": [
+    {
+     "ms": 107,
+     "petikan": "Dr. Ismail Abdul Rahman membawa isu serangan ini"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-20",
+   "sub": "5.6",
+   "aras": "rendah",
+   "soalan": "Di manakah Persetujuan Normalisasi Hubungan Indonesia – Malaysia ditandatangani pada 11 Ogos 1966?",
+   "pilihan": [
+    "Jakarta",
+    "Manila",
+    "Tokyo",
+    "Bangkok"
+   ],
+   "jawapan": 0,
+   "huraian": "Tun Abdul Razak Hussein menandatangani persetujuan tersebut bagi pihak Malaysia.",
+   "bukti": [
+    {
+     "ms": 109,
+     "petikan": "di Jakarta pada 11 Ogos 1966"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-21",
+   "sub": "5.1",
+   "aras": "sederhana",
+   "soalan": "Mengapakah pegawai British mengemukakan idea penyatuan wilayah mereka di Asia Tenggara?",
+   "pilihan": [
+    "Memudahkan pentadbiran British",
+    "Memenuhi tuntutan Presiden Soekarno",
+    "Mengembalikan kuasa Belanda di rantau ini",
+    "Mengurangkan perdagangan dengan Singapura"
+   ],
+   "jawapan": 0,
+   "huraian": "Wilayah itu hendak diletakkan dalam satu sistem pentadbiran dan ekonomi.",
+   "bukti": [
+    {
+     "ms": 90,
+     "petikan": "memudahkan pentadbiran pihak British"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-22",
+   "sub": "5.2",
+   "aras": "sederhana",
+   "soalan": "Apakah rasional pembentukan Malaysia?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Pembangunan wilayah juga menjadi salah satu faktor.",
+   "bukti": [
+    {
+     "ms": 93,
+     "petikan": "keseimbangan komposisi penduduk, mempercepat kemerdekaan"
+    },
+    {
+     "ms": 93,
+     "petikan": "menganggap Singapura akan menjadi pusat kegiatan komunis"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Membendung ancaman komunis",
+    "Menyeimbangkan komposisi penduduk",
+    "Mempercepat kemerdekaan",
+    "Meneruskan Malayan Union"
+   ]
+  },
+  {
+   "id": "t5b05-23",
+   "sub": "5.2",
+   "aras": "sederhana",
+   "soalan": "Mengapakah idea Melayu Raya tidak berhasil pada tahun 1945?",
+   "pilihan": [
+    "Indonesia merdeka tanpa melibatkan Tanah Melayu",
+    "Singapura menolak menyertai Tanah Melayu",
+    "British menubuhkan Suruhanjaya Cobbold",
+    "Sarawak dan Sabah telah menjadi negara merdeka"
+   ],
+   "jawapan": 0,
+   "huraian": "Presiden Soekarno mengisytiharkan kemerdekaan Indonesia sahaja.",
+   "bukti": [
+    {
+     "ms": 92,
+     "petikan": "kemerdekaan Indonesia pada tahun 1945 tanpa"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-24",
+   "sub": "5.3",
+   "aras": "sederhana",
+   "soalan": "Apakah parti yang menyokong pembentukan Malaysia?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 2,
+   "huraian": "Barisan Sosialis di Singapura menganggap Malaysia sebagai penjajahan baharu.",
+   "bukti": [
+    {
+     "ms": 95,
+     "petikan": "BARJASA yang dipimpin oleh"
+    },
+    {
+     "ms": 97,
+     "petikan": "Barisan Sosialis juga menentang"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "BARJASA",
+    "Barisan Sosialis",
+    "PANAS",
+    "USNO"
+   ]
+  },
+  {
+   "id": "t5b05-25",
+   "sub": "5.3",
+   "aras": "sederhana",
+   "soalan": "Mengapakah Filipina menentang pembentukan Malaysia?",
+   "pilihan": [
+    "Menuntut wilayah Sabah",
+    "Menuntut wilayah Sarawak",
+    "Menyokong Barisan Sosialis",
+    "Mahu menyertai Malaysia"
+   ],
+   "jawapan": 0,
+   "huraian": "Presiden Macapagal membuat tuntutan tersebut.",
+   "bukti": [
+    {
+     "ms": 97,
+     "petikan": "pembentukan Malaysia kerana"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-26",
+   "sub": "5.3",
+   "aras": "sederhana",
+   "soalan": "Mengapakah penduduk Sabah curiga terhadap gagasan Malaysia pada peringkat awal?",
+   "pilihan": [
+    "Mereka berasa tiada keperluan untuk bergabung",
+    "Mereka mahu bergabung dengan Thailand",
+    "Mereka telah mencapai kemerdekaan penuh",
+    "Mereka tidak dibenarkan berniaga oleh British"
+   ],
+   "jawapan": 0,
+   "huraian": "Perdagangan sedang berkembang dan keselamatan dijamin oleh tentera British.",
+   "bukti": [
+    {
+     "ms": 96,
+     "petikan": "keperluan untuk bergabung"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-27",
+   "sub": "5.4",
+   "aras": "sederhana",
+   "soalan": "Apakah tujuan penubuhan JSKM?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "JSKM juga menyediakan ruang untuk mencapai kata sepakat.",
+   "bukti": [
+    {
+     "ms": 99,
+     "petikan": "Meyakinkan penduduk Sarawak dan Sabah tentang"
+    },
+    {
+     "ms": 99,
+     "petikan": "Mengumpulkan pandangan tentang pembentukan Malaysia"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Meyakinkan penduduk Sarawak dan Sabah",
+    "Mengumpulkan pandangan tentang Malaysia",
+    "Menyebarkan maklumat tentang Malaysia",
+    "Menggubal dasar konfrontasi"
+   ]
+  },
+  {
+   "id": "t5b05-28",
+   "sub": "5.4",
+   "aras": "sederhana",
+   "soalan": "Apakah syor atau dapatan Suruhanjaya Cobbold?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 2,
+   "huraian": "Suruhanjaya ini melawat 35 pusat di Sarawak dan Sabah.",
+   "bukti": [
+    {
+     "ms": 100,
+     "petikan": "Menyatakan dua pertiga penduduk menyokong"
+    },
+    {
+     "ms": 100,
+     "petikan": "Mengesyorkan agar Perlembagaan Persekutuan Tanah Melayu 1957"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Dua pertiga penduduk menyokong Malaysia",
+    "Singapura menjadi ibu negara Malaysia",
+    "Perlembagaan 1957 dijadikan asas perlembagaan baharu",
+    "Jaminan khas diberikan kepada Sarawak dan Sabah"
+   ]
+  },
+  {
+   "id": "t5b05-29",
+   "sub": "5.4",
+   "aras": "sederhana",
+   "soalan": "Apakah tujuan JAK ditubuhkan?",
+   "pilihan": [
+    "Menyediakan rangka perlembagaan",
+    "Menguruskan pilihan raya Singapura",
+    "Menyelesaikan konfrontasi Indonesia",
+    "Melantik Yang di-Pertua Negeri"
+   ],
+   "jawapan": 0,
+   "huraian": "JAK juga melindungi kepentingan Sarawak dan Sabah.",
+   "bukti": [
+    {
+     "ms": 102,
+     "petikan": "JAK bertujuan menyediakan rangka perlembagaan"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-30",
+   "sub": "5.5",
+   "aras": "sederhana",
+   "soalan": "Mengapakah pengisytiharan Malaysia pada 31 Ogos 1963 ditangguhkan?",
+   "pilihan": [
+    "Menunggu laporan misi PBB",
+    "Menunggu referendum Singapura",
+    "Menunggu persetujuan Thailand",
+    "Menunggu konfrontasi berakhir"
+   ],
+   "jawapan": 0,
+   "huraian": "Laporan hanya siap pada 14 September 1963.",
+   "bukti": [
+    {
+     "ms": 104,
+     "petikan": "ditangguhkan kerana laporan Setiausaha"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-31",
+   "sub": "5.5",
+   "aras": "sederhana",
+   "soalan": "Berapakah kerusi Parlimen yang diperuntukkan kepada Sarawak, Sabah dan Singapura dalam Perjanjian Malaysia?",
+   "pilihan": [
+    "24, 16 dan 15",
+    "15, 24 dan 16",
+    "16, 15 dan 24",
+    "24, 15 dan 16"
+   ],
+   "jawapan": 0,
+   "huraian": "Sarawak mendapat bilangan kerusi yang paling banyak antara tiga negeri itu.",
+   "bukti": [
+    {
+     "ms": 103,
+     "petikan": "15 kerusi; Sarawak 24 kerusi"
+    }
+   ]
+  },
+  {
+   "id": "t5b05-32",
+   "sub": "5.6",
+   "aras": "sederhana",
+   "soalan": "Apakah usaha diplomatik untuk menamatkan konfrontasi?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 2,
+   "huraian": "Malaysia menggunakan rundingan dan bukan serangan terhadap Indonesia.",
+   "bukti": [
+    {
+     "ms": 108,
+     "petikan": "Malaysia menggunakan pendekatan diplomatik"
+    },
+    {
+     "ms": 108,
+     "petikan": "peringkat menteri di Bangkok"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Pertemuan di Tokyo",
+    "Serangan balas ke Jakarta",
+    "Rundingan di Manila",
+    "Persidangan di Bangkok"
+   ]
+  },
+  {
+   "id": "t5b05-33",
+   "sub": "5.2",
+   "aras": "tinggi",
+   "soalan": "Bagaimanakah faktor keselamatan mempengaruhi keputusan Tunku menerima Singapura?",
+   "pilihan": [
+    "Ancaman komunis lebih mudah dikawal dari dalam Persekutuan",
+    "Tentera Singapura dapat menggantikan tentera British",
+    "Singapura mempunyai penduduk paling sedikit di rantau ini",
+    "Indonesia meminta Singapura dimasukkan ke dalam Malaysia"
+   ],
+   "jawapan": 0,
+   "huraian": "Penyatuan memberikan Kerajaan Persekutuan kuasa keselamatan dan pertahanan di Singapura.",
+   "bukti": [
+    {
+     "ms": 93,
+     "petikan": "Persekutuan dalam bidang keselamatan dan pertahanan bagi membendung"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b05-34",
+   "sub": "5.3",
+   "aras": "tinggi",
+   "soalan": "SNAP mula-mula menentang, kemudian menyokong Malaysia. Apakah yang dapat dirumuskan?",
+   "pilihan": [
+    "Penerangan dan perbincangan dapat mengubah pendirian",
+    "Parti politik tidak mempunyai prinsip perjuangan",
+    "Paksaan ialah cara terbaik mendapatkan sokongan",
+    "Pandangan rakyat Sarawak tidak pernah dipertimbangkan"
+   ],
+   "jawapan": 0,
+   "huraian": "Perubahan itu berdasarkan cadangan JSKM yang menyediakan ruang perbincangan.",
+   "bukti": [
+    {
+     "ms": 95,
+     "petikan": "SNAP kemudiannya menyokong berdasarkan cadangan"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b05-35",
+   "sub": "5.4",
+   "aras": "tinggi",
+   "soalan": "Mengapakah Suruhanjaya Cobbold penting dalam pembentukan Malaysia?",
+   "pilihan": [
+    "Pandangan rakyat dijadikan asas keputusan",
+    "Keputusan dibuat sepenuhnya oleh British",
+    "Bantahan Indonesia berjaya dihentikan",
+    "Singapura terus dikeluarkan daripada rancangan"
+   ],
+   "jawapan": 0,
+   "huraian": "Suruhanjaya meninjau reaksi penduduk sebelum Malaysia dibentuk.",
+   "bukti": [
+    {
+     "ms": 100,
+     "petikan": "penduduk di Sarawak dan Sabah"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b05-36",
+   "sub": "5.4",
+   "aras": "tinggi",
+   "soalan": "Mengapakah jaminan khas kepada Sarawak dan Sabah wajar diberikan?",
+   "pilihan": [
+    "Melindungi hak dan kepentingan rakyat kedua-dua negeri",
+    "Membolehkan kedua-dua negeri mengawal Singapura",
+    "Mengurangkan kuasa semua Kerajaan Negeri yang lain",
+    "Menghalang kedua-dua negeri daripada membangun"
+   ],
+   "jawapan": 0,
+   "huraian": "Sejarah, budaya dan pentadbiran kedua-dua negeri berbeza. Jaminan membina keyakinan untuk bergabung.",
+   "bukti": [
+    {
+     "ms": 102,
+     "petikan": "untuk menjamin hak serta kepentingan rakyat"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b05-37",
+   "sub": "5.5",
+   "aras": "tinggi",
+   "soalan": "Apakah nilai utama yang membawa kepada kejayaan Perjanjian Malaysia 1963?",
+   "pilihan": [
+    "Kesepakatan dan tolak ansur",
+    "Persaingan antara wilayah",
+    "Kekuatan pasukan tentera",
+    "Kepatuhan kepada satu pihak"
+   ],
+   "jawapan": 0,
+   "huraian": "Semua pihak berunding dan hak setiap negeri diiktiraf.",
+   "bukti": [
+    {
+     "ms": 103,
+     "petikan": "mengiktiraf hak yang sama kepada semua negeri dalam Malaysia"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b05-38",
+   "sub": "5.5",
+   "aras": "tinggi",
+   "soalan": "Apakah kesan laporan PBB terhadap kedudukan Malaysia di peringkat antarabangsa?",
+   "pilihan": [
+    "Mengesahkan bahawa penduduk menerima Malaysia",
+    "Membuktikan Malaysia dibentuk secara paksaan",
+    "Menamatkan semua bantahan Indonesia serta-merta",
+    "Memberikan Sabah kepada Filipina secara rasmi"
+   ],
+   "jawapan": 0,
+   "huraian": "Tinjauan pihak luar menguatkan bukti sokongan, walaupun konfrontasi berterusan selepas itu.",
+   "bukti": [
+    {
+     "ms": 104,
+     "petikan": "penduduk Sarawak dan Sabah yang menerima pembentukan Malaysia"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b05-39",
+   "sub": "5.6",
+   "aras": "tinggi",
+   "soalan": "Mengapakah pendekatan diplomatik Malaysia dianggap bijak semasa konfrontasi?",
+   "pilihan": [
+    "Mengelakkan peperangan yang lebih besar",
+    "Membolehkan Malaysia menguasai Indonesia",
+    "Menjadikan rakyat tidak perlu bersatu",
+    "Menghapuskan keperluan pasukan keselamatan"
+   ],
+   "jawapan": 0,
+   "huraian": "Rundingan membawa kepada pemulihan hubungan kedua-dua negara.",
+   "bukti": [
+    {
+     "ms": 107,
+     "petikan": "Kaedah provokasi tidak mengubah pendirian Malaysia"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b05-40",
+   "sub": "5.6",
+   "aras": "tinggi",
+   "soalan": "Apakah iktibar konfrontasi kepada rakyat Malaysia hari ini?",
+   "pilihan": [
+    "Bersatu padu dan tidak mudah percaya khabar angin",
+    "Memutuskan hubungan dengan negara jiran",
+    "Menyerahkan pertahanan kepada kuasa asing",
+    "Mengelak daripada menyertai pertubuhan dunia"
+   ],
+   "jawapan": 0,
+   "huraian": "Perpaduan rakyat dan maklumat yang benar menguatkan negara semasa krisis.",
+   "bukti": [
+    {
+     "ms": 109,
+     "petikan": "kestabilan negara dan mengelakkan"
+    }
+   ],
+   "jenis": "tafsiran"
+  }
+ ],
+ "kertas2": [
+  {
+   "id": "t5b05-a1",
+   "bahagian": "A",
+   "tajuk": "Rasional pembentukan Malaysia",
+   "sub": "5.2",
+   "soalan": [
+    {
+     "teks": "Nyatakan rasional idea pembentukan Malaysia.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Keselamatan",
+       "bukti": [
+        {
+         "ms": 93,
+         "petikan": "iaitu keselamatan"
+        }
+       ]
+      },
+      {
+       "isi": "Keseimbangan komposisi penduduk",
+       "bukti": [
+        {
+         "ms": 93,
+         "petikan": "keseimbangan komposisi penduduk, mempercepat kemerdekaan"
+        }
+       ]
+      },
+      {
+       "isi": "Mempercepat kemerdekaan",
+       "bukti": [
+        {
+         "ms": 93,
+         "petikan": "keseimbangan komposisi penduduk, mempercepat kemerdekaan"
+        }
+       ]
+      },
+      {
+       "isi": "Pembangunan wilayah",
+       "bukti": [
+        {
+         "ms": 93,
+         "petikan": "Pembangunan Wilayah"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan idea penggabungan yang dikemukakan oleh pegawai British.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Lord Brassey mencadangkan penggabungan Sarawak, Sabah, negeri Melayu dan NNS",
+       "bukti": [
+        {
+         "ms": 91,
+         "petikan": "penggabungan Sarawak, Sabah, negeri Melayu dan NNS"
+        }
+       ]
+      },
+      {
+       "isi": "Malcolm MacDonald mencadangkan satu entiti politik dan ekonomi",
+       "bukti": [
+        {
+         "ms": 91,
+         "petikan": "satu entiti politik dan ekonomi"
+        }
+       ]
+      },
+      {
+       "isi": "Templer meminta penggabungan disegerakan bagi tujuan keselamatan",
+       "bukti": [
+        {
+         "ms": 91,
+         "petikan": "disegerakan bagi tujuan keselamatan"
+        }
+       ]
+      },
+      {
+       "isi": "Tory mencadangkan penyatuan Singapura dan Tanah Melayu atas kepentingan ekonomi",
+       "bukti": [
+        {
+         "ms": 91,
+         "petikan": "atas kepentingan ekonomi"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Pada pendapat anda, apakah kelebihan bergabung dalam sebuah negara yang besar?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Pertahanan lebih kuat",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Pasaran ekonomi lebih luas",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Sumber dapat dikongsi",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Kedudukan di peringkat antarabangsa lebih kukuh",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Pengalaman budaya lebih kaya",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b05-a2",
+   "bahagian": "A",
+   "tajuk": "Konfrontasi",
+   "sub": "5.6",
+   "soalan": [
+    {
+     "teks": "Nyatakan serangan Indonesia semasa konfrontasi.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Pendaratan di Tebedu, Sarawak",
+       "bukti": [
+        {
+         "ms": 107,
+         "petikan": "Tebedu, Sarawak pada 12 April 1963"
+        }
+       ]
+      },
+      {
+       "isi": "Berbalas tembakan di Kalabakan, Sabah",
+       "bukti": [
+        {
+         "ms": 107,
+         "petikan": "Kalabakan, Sabah"
+        }
+       ]
+      },
+      {
+       "isi": "Pendaratan gerila di Labis, Johor",
+       "bukti": [
+        {
+         "ms": 107,
+         "petikan": "Indonesia di Labis, Johor"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan usaha menamatkan konfrontasi.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "U Thant mengutus wakil untuk berunding",
+       "bukti": [
+        {
+         "ms": 108,
+         "petikan": "wakilnya C.V. Narasimhan"
+        }
+       ]
+      },
+      {
+       "isi": "Tunku bertemu dengan Presiden Soekarno di Tokyo",
+       "bukti": [
+        {
+         "ms": 108,
+         "petikan": "untuk bertemu di Tokyo pada 1963"
+        }
+       ]
+      },
+      {
+       "isi": "Tun Abdul Razak menghadiri mesyuarat Menteri Luar di Manila",
+       "bukti": [
+        {
+         "ms": 108,
+         "petikan": "Menteri Luar di Manila pada"
+        }
+       ]
+      },
+      {
+       "isi": "Persetujuan pemulihan hubungan ditandatangani di Jakarta",
+       "bukti": [
+        {
+         "ms": 109,
+         "petikan": "di Jakarta pada 11 Ogos 1966"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Bagaimanakah negara patut mengekalkan hubungan baik dengan negara jiran?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Berunding apabila berlaku perselisihan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghormati kedaulatan negara lain",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Meningkatkan perdagangan bersama",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengadakan pertukaran budaya dan pelajar",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Bekerjasama menangani bencana",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b05-b1",
+   "bahagian": "B",
+   "tajuk": "Langkah pembentukan Malaysia",
+   "sub": "5.4",
+   "soalan": [
+    {
+     "teks": "Terangkan tujuan penubuhan JSKM.",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Meyakinkan penduduk Sarawak dan Sabah",
+       "bukti": [
+        {
+         "ms": 99,
+         "petikan": "Meyakinkan penduduk Sarawak dan Sabah tentang"
+        }
+       ]
+      },
+      {
+       "isi": "Menyediakan ruang perbincangan",
+       "bukti": [
+        {
+         "ms": 99,
+         "petikan": "Menyediakan ruang perbincangan bagi mendapatkan kata sepakat"
+        }
+       ]
+      },
+      {
+       "isi": "Mengumpulkan pandangan tentang pembentukan Malaysia",
+       "bukti": [
+        {
+         "ms": 99,
+         "petikan": "Mengumpulkan pandangan tentang pembentukan Malaysia"
+        }
+       ]
+      },
+      {
+       "isi": "Menyebarkan maklumat berkaitan dengan Malaysia",
+       "bukti": [
+        {
+         "ms": 99,
+         "petikan": "Menyebarkan maklumat berkaitan dengan Malaysia"
+        }
+       ]
+      },
+      {
+       "isi": "Mempercepat pembentukan Malaysia",
+       "bukti": [
+        {
+         "ms": 99,
+         "petikan": "Memupuk aktiviti penghebahan dan mempercepat"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Huraikan peranan Suruhanjaya Cobbold dan JAK.",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Suruhanjaya Cobbold melawat 35 pusat di Sarawak dan Sabah",
+       "bukti": [
+        {
+         "ms": 100,
+         "petikan": "Suruhanjaya ini melawat 35 pusat lawatan"
+        }
+       ]
+      },
+      {
+       "isi": "Mendapati dua pertiga penduduk menyokong Malaysia",
+       "bukti": [
+        {
+         "ms": 100,
+         "petikan": "Menyatakan dua pertiga penduduk menyokong"
+        }
+       ]
+      },
+      {
+       "isi": "Mengesyorkan Perlembagaan 1957 sebagai asas",
+       "bukti": [
+        {
+         "ms": 100,
+         "petikan": "Mengesyorkan agar Perlembagaan Persekutuan Tanah Melayu 1957"
+        }
+       ]
+      },
+      {
+       "isi": "Mencadangkan kuasa autonomi dan jaminan khas",
+       "bukti": [
+        {
+         "ms": 100,
+         "petikan": "Mencadangkan kuasa autonomi dan jaminan khas"
+        }
+       ]
+      },
+      {
+       "isi": "JAK menyediakan rangka perlembagaan",
+       "bukti": [
+        {
+         "ms": 102,
+         "petikan": "JAK bertujuan menyediakan rangka perlembagaan"
+        }
+       ]
+      },
+      {
+       "isi": "JAK melindungi kepentingan Sarawak dan Sabah",
+       "bukti": [
+        {
+         "ms": 102,
+         "petikan": "melindungi kepentingan Sarawak dan Sabah"
+        }
+       ]
+      },
+      {
+       "isi": "JAK mempunyai lima jawatankuasa kecil",
+       "bukti": [
+        {
+         "ms": 102,
+         "petikan": "JAK mempunyai lima jawatankuasa"
+        }
+       ]
+      },
+      {
+       "isi": "JAK mengusulkan 18 perkara bagi Sarawak dan 20 perkara bagi Sabah",
+       "bukti": [
+        {
+         "ms": 102,
+         "petikan": "mengusulkan 18 perkara bagi Sarawak dan 20 perkara bagi Sabah"
+        }
+       ]
+      },
+      {
+       "isi": "JAK mencadangkan peruntukan kerusi Parlimen",
+       "bukti": [
+        {
+         "ms": 102,
+         "petikan": "sebanyak 24 kerusi hendaklah"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Mengapakah pandangan rakyat penting sebelum keputusan besar dibuat?",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Keputusan mendapat sokongan yang luas",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Hak rakyat dihormati",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Kebimbangan rakyat dapat diatasi awal",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Bantahan dapat dikurangkan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Kerajaan memahami keperluan setempat",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Amalan demokrasi diperkukuh",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Kepercayaan kepada pemimpin meningkat",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Dasar lebih adil kepada semua kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Rakyat sedia bekerjasama melaksanakannya",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b05-b2",
+   "bahagian": "B",
+   "tajuk": "Reaksi dan Perjanjian Malaysia",
+   "sub": "5.3",
+   "soalan": [
+    {
+     "teks": "Huraikan reaksi tempatan dan negara jiran terhadap gagasan Malaysia.",
+     "markah": 7,
+     "skema": [
+      {
+       "isi": "Persekutuan Tanah Melayu menyambut baik",
+       "bukti": [
+        {
+         "ms": 95,
+         "petikan": "mendapat sambutan baik daripada penduduk"
+        }
+       ]
+      },
+      {
+       "isi": "BARJASA, PANAS, PESAKA dan SCA di Sarawak menyokong",
+       "bukti": [
+        {
+         "ms": 95,
+         "petikan": "BARJASA yang dipimpin oleh"
+        }
+       ]
+      },
+      {
+       "isi": "SUPP dan SNAP menentang pada peringkat awal",
+       "bukti": [
+        {
+         "ms": 95,
+         "petikan": "SUPP yang dipimpin oleh Ong Kee Hui"
+        }
+       ]
+      },
+      {
+       "isi": "USNO di Sabah menyokong sejak awal",
+       "bukti": [
+        {
+         "ms": 96,
+         "petikan": "menyokong idea pembentukan Malaysia sejak"
+        }
+       ]
+      },
+      {
+       "isi": "PAP di Singapura menyambut baik",
+       "bukti": [
+        {
+         "ms": 97,
+         "petikan": "menyambut baik rancangan ini"
+        }
+       ]
+      },
+      {
+       "isi": "Parti Rakyat Brunei menentang",
+       "bukti": [
+        {
+         "ms": 97,
+         "petikan": "Parti Rakyat Brunei yang dipimpin oleh A.M. Azahari"
+        }
+       ]
+      },
+      {
+       "isi": "Filipina menentang kerana menuntut Sabah",
+       "bukti": [
+        {
+         "ms": 97,
+         "petikan": "pembentukan Malaysia kerana"
+        }
+       ]
+      },
+      {
+       "isi": "Thailand memberikan reaksi positif",
+       "bukti": [
+        {
+         "ms": 97,
+         "petikan": "Kerajaan Thailand memberikan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan inti pati Perjanjian Malaysia 1963.",
+     "markah": 5,
+     "skema": [
+      {
+       "isi": "Sarawak, Sabah dan Singapura menjadi ahli Persekutuan Malaysia",
+       "bukti": [
+        {
+         "ms": 103,
+         "petikan": "Sarawak, Sabah dan Singapura akan menjadi ahli"
+        }
+       ]
+      },
+      {
+       "isi": "British mengiktiraf kedaulatan ketiga-tiga negeri dalam Malaysia",
+       "bukti": [
+        {
+         "ms": 103,
+         "petikan": "Kerajaan British akan mengiktiraf kedaulatan"
+        }
+       ]
+      },
+      {
+       "isi": "Sarawak dan Sabah boleh menubuhkan kabinet negeri",
+       "bukti": [
+        {
+         "ms": 103,
+         "petikan": "Sarawak dan Sabah menubuhkan kabinet negeri"
+        }
+       ]
+      },
+      {
+       "isi": "Tempoh peralihan diberikan",
+       "bukti": [
+        {
+         "ms": 103,
+         "petikan": "Memperuntukkan tempoh masa peralihan"
+        }
+       ]
+      },
+      {
+       "isi": "Kerusi Parlimen diagihkan",
+       "bukti": [
+        {
+         "ms": 103,
+         "petikan": "15 kerusi; Sarawak 24 kerusi"
+        }
+       ]
+      },
+      {
+       "isi": "Bumiputera Sarawak dan Sabah diiktiraf seperti orang Melayu",
+       "bukti": [
+        {
+         "ms": 103,
+         "petikan": "Penduduk bumiputera di Sarawak dan Sabah mendapat pengiktirafan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Bagaimanakah anda dapat menghargai pembentukan Malaysia?",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Menyambut Hari Malaysia dengan penuh penghayatan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mempelajari sejarah Sarawak dan Sabah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghormati adat dan bahasa kaum lain",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Bersahabat dengan rakan dari negeri lain",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Melawat tempat bersejarah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengibarkan Jalur Gemilang dengan betul",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Tidak menyebarkan kandungan yang memecahbelahkan rakyat",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyokong barangan tempatan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghargai jasa tokoh pembentukan Malaysia",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
