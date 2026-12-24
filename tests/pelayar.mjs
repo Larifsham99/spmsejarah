@@ -11,7 +11,7 @@ const pelayan = createServer(async (q, r) => {
   try { const d = await readFile(new URL(f, akar)); r.writeHead(200, { 'content-type': JENIS[f.split('.').pop()] }); r.end(d); } catch { r.writeHead(404); r.end(); }
 }).listen(0);
 const asas = `http://localhost:${pelayan.address().port}/`;
-const bank = (await Promise.all(['t4-b01', 't4-b02', 't5-b02'].map(async f => JSON.parse(await readFile(new URL(`data/${f}.json`, akar))).soalan))).flat();
+const bank = (await Promise.all(['t4-b01', 't4-b02', 't4-b03', 't5-b01', 't5-b02', 't5-b03'].map(async f => JSON.parse(await readFile(new URL(`data/${f}.json`, akar))).soalan))).flat();
 const pelayar = await chromium.launch();
 const buka = async (pilihan = {}) => {
   const k = await pelayar.newContext({ viewport: { width: 390, height: 844 }, ...pilihan });
@@ -100,7 +100,7 @@ try {
       assert.match(await p.textContent('.huraian'), /Tingkatan 5 Bab 2/);
       await p.click('text=Tamatkan'); await p.click('text=Pilih latihan lain');
       await p.click('text=Campur semua bab'); await p.locator('.pilih label', { hasText: /^Semua$/ }).last().click();
-      assert.equal(await p.textContent('#kira'), '128 soalan');
+      assert.equal(await p.textContent('#kira'), `${bank.length} soalan`);
       await p.goto(asas + '#kertas2'); await p.waitForSelector('[data-id=t5b02-a1]');
       await foto(p, 'pilih-bab');
       assert.deepEqual(p.ralat, []);

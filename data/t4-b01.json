@@ -447,7 +447,7 @@
     "Sistem Pembesar Empat Lipatan",
     "Sistem Residen",
     "Sistem Kapitan",
-    "Sistem Persekutuan"
+    "Sistem Penasihat British"
    ],
    "jawapan": 0,
    "huraian": "Pemerintahan beraja Melaka diperkukuh dengan Sistem Pembesar Empat Lipatan.",
@@ -487,7 +487,7 @@
     "Laksamana Cheng Ho",
     "I-Tsing",
     "Tomé Pires",
-    "Ibn Battuta"
+    "Maharaja Yung-lo sendiri"
    ],
    "jawapan": 0,
    "huraian": "Dinasti Ming menghantar beberapa utusan ke Melaka, termasuk yang diketuai oleh Laksamana Cheng Ho.",
@@ -586,8 +586,8 @@
    "pilihan": [
     "Penghulu Bendahari",
     "Syahbandar",
-    "Bentara",
-    "Temenggung"
+    "Penghulu mukim",
+    "Laksamana diraja"
    ],
    "jawapan": 0,
    "huraian": "Penghulu Bendahari menguruskan perbendaharaan, manakala Syahbandar mengutip cukai di pelabuhan.",
@@ -792,7 +792,7 @@
    "soalan": "Mengapakah kerajaan Alam Melayu melaksanakan undang-undang?",
    "pilihan": [
     "Memastikan kesejahteraan kerajaan",
-    "Menarik campur tangan Barat",
+    "Menarik campur tangan kuasa Barat",
     "Menghapuskan kuasa pembesar",
     "Menggantikan peranan raja"
    ],
@@ -979,7 +979,7 @@
     "Bermesyuarat dengan semua orang di dalam kapal",
     "Membayar ufti kepada Bendahara",
     "Menunggu selama empat hari",
-    "Menyerahkan kapal kepada malim"
+    "Menyerahkan pimpinan kapal kepada malim muda"
    ],
    "jawapan": 0,
    "huraian": "Walaupun nakhoda berkuasa penuh, Fasal 13.3 memerlukan persetujuan melalui mesyuarat.",
@@ -1077,7 +1077,7 @@
    "pilihan": [
     "Ketaatan rakyat kepada raja bertambah kukuh",
     "Pembesar mengambil alih kuasa raja",
-    "Rakyat bebas memilih raja baharu",
+    "Rakyat bebas memilih raja baharu setiap tahun",
     "Wilayah pengaruh tidak diperlukan"
    ],
    "jawapan": 0,
@@ -1162,7 +1162,7 @@
     "Mengelakkan tindakan sewenang-wenang oleh pemerintah",
     "Membolehkan pembesar menggugurkan sultan",
     "Mengurangkan sumber pendapatan kerajaan",
-    "Menghentikan hubungan dengan kerajaan lain"
+    "Menghentikan hubungan dagang dengan kerajaan lain"
    ],
    "jawapan": 0,
    "huraian": "Permuafakatan menjadikan keputusan lebih seimbang dan mengelakkan tindakan sewenang-wenang.",
@@ -1249,7 +1249,7 @@
    "pilihan": [
     "Kesetiaan kepada Raja dan Negara",
     "Kepercayaan kepada Tuhan",
-    "Kesopanan dan Kesusilaan",
+    "Kesopanan dan Kesusilaan rakyat",
     "Keluhuran Perlembagaan"
    ],
    "jawapan": 0,

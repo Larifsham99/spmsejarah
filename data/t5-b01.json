@@ -1,0 +1,1715 @@
+{
+ "id": "t5-b01",
+ "tingkatan": 5,
+ "bab": 1,
+ "tajuk": "Kedaulatan Negara",
+ "sumber": {
+  "nama": "Sejarah Tingkatan 5 (KSSM)",
+  "penulis": "Dr. Mohd bin Samsudin, Dr. Azharudin bin Mohamed Dali, Ridzuan bin Hasan, Ishak bin Saidoo",
+  "penerbit": "Dewan Bahasa dan Pustaka untuk Kementerian Pendidikan Malaysia",
+  "tahun": 2020,
+  "isbn": "978-983-49-2870-4",
+  "url": "https://ecentral.my/buku-teks-sejarah-tingkatan-5/"
+ },
+ "garisMasa": [
+  {
+   "nama": "Kemerdekaan Tanah Melayu",
+   "abad": "31 Ogos 1957",
+   "bukti": [
+    {
+     "ms": 4,
+     "petikan": "31 Ogos 1957"
+    }
+   ]
+  },
+  {
+   "nama": "Menjadi anggota PBB",
+   "abad": "17 September 1957",
+   "bukti": [
+    {
+     "ms": 7,
+     "petikan": "pada 17 September 1957"
+    }
+   ]
+  },
+  {
+   "nama": "Pembentukan Malaysia",
+   "abad": "16 September 1963",
+   "bukti": [
+    {
+     "ms": 4,
+     "petikan": "16 September 1963"
+    }
+   ]
+  },
+  {
+   "nama": "Deklarasi Hubungan Persahabatan PBB",
+   "abad": "1970",
+   "bukti": [
+    {
+     "ms": 7,
+     "petikan": "Deklarasi Hubungan Persahabatan PBB 1970"
+    }
+   ]
+  }
+ ],
+ "tokoh": [
+  {
+   "nama": "Aristotle",
+   "peranan": "Kedaulatan merujuk kerajaan yang terikat oleh undang-undang.",
+   "bukti": [
+    {
+     "ms": 5,
+     "petikan": "kerajaan yang terikat oleh undang-undang"
+    }
+   ]
+  },
+  {
+   "nama": "Ibnu Khaldun",
+   "peranan": "Kedaulatan berasaskan semangat kekitaan bangsa.",
+   "bukti": [
+    {
+     "ms": 5,
+     "petikan": "semangat kekitaan bangsanya"
+    }
+   ]
+  },
+  {
+   "nama": "Jean Bodin",
+   "peranan": "Kedaulatan bersifat kekal dan kuasanya tidak terbatas.",
+   "bukti": [
+    {
+     "ms": 5,
+     "petikan": "mempunyai sifat kekal dan mempunyai kuasa tidak terbatas"
+    }
+   ]
+  },
+  {
+   "nama": "Tunku Abdul Rahman Putra al-Haj",
+   "peranan": "Kedaulatan dibina atas kebebasan dan keadilan.",
+   "bukti": [
+    {
+     "ms": 5,
+     "petikan": "Kedaulatan dibina berdasarkan prinsip kebebasan dan keadilan"
+    }
+   ]
+  },
+  {
+   "nama": "Tun Mohamed Salleh Abas",
+   "peranan": "Kedaulatan ialah asas negara merdeka tanpa telunjuk asing.",
+   "bukti": [
+    {
+     "ms": 5,
+     "petikan": "dalam negeri tanpa telunjuk asing"
+    }
+   ]
+  }
+ ],
+ "nota": [
+  {
+   "sub": "1.1",
+   "tajuk": "Konsep kedaulatan",
+   "poin": [
+    {
+     "teks": "Kekuasaan tertinggi dan kewibawaan negara yang bebas.",
+     "bukti": [
+      {
+       "ms": 4,
+       "petikan": "Kedaulatan ditakrifkan sebagai kekuasaan tertinggi dan kewibawaan"
+      }
+     ]
+    },
+    {
+     "teks": "Empat jenis: tradisional, moden, undang-undang dan antarabangsa.",
+     "bukti": [
+      {
+       "ms": 6,
+       "petikan": "kedaulatan tradisional, kedaulatan moden"
+      }
+     ]
+    },
+    {
+     "teks": "Kedaulatan undang-undang: kerajaan dan rakyat terikat oleh undang-undang.",
+     "bukti": [
+      {
+       "ms": 7,
+       "petikan": "rakyat terikat oleh undang-undang"
+      }
+     ]
+    },
+    {
+     "teks": "Kedaulatan antarabangsa: pengiktirafan PBB.",
+     "bukti": [
+      {
+       "ms": 7,
+       "petikan": "Kedaulatan antarabangsa merujuk pengiktirafan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "1.2",
+   "tajuk": "Ciri negara yang berdaulat",
+   "poin": [
+    {
+     "teks": "Empat ciri: pemerintahan, sempadan, perundangan dan rakyat.",
+     "bukti": [
+      {
+       "ms": 8,
+       "petikan": "mempunyai pemerintahan, mempunyai sempadan, mempunyai perundangan"
+      }
+     ]
+    },
+    {
+     "teks": "Malaysia mengamalkan Raja Berperlembagaan dan Demokrasi Berparlimen.",
+     "bukti": [
+      {
+       "ms": 8,
+       "petikan": "sistem Raja Berperlembagaan dan Demokrasi"
+      }
+     ]
+    },
+    {
+     "teks": "Perundangan berpandukan Perlembagaan Persekutuan.",
+     "bukti": [
+      {
+       "ms": 9,
+       "petikan": "berpandukan Perlembagaan Persekutuan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "1.3",
+   "tajuk": "Kepentingan mewujudkan negara berdaulat",
+   "poin": [
+    {
+     "teks": "Pentadbiran berkesan tanpa campur tangan pihak luar.",
+     "bukti": [
+      {
+       "ms": 10,
+       "petikan": "pentadbiran tanpa campur tangan"
+      }
+     ]
+    },
+    {
+     "teks": "Ekonomi makmur melalui pertanian, perindustrian dan perdagangan.",
+     "bukti": [
+      {
+       "ms": 10,
+       "petikan": "Pembangunan ekonomi meliputi bidang pertanian"
+      }
+     ]
+    },
+    {
+     "teks": "Kesejahteraan sosial melalui pendidikan dan semangat muhibah.",
+     "bukti": [
+      {
+       "ms": 11,
+       "petikan": "semangat perpaduan dalam kalangan"
+      }
+     ]
+    },
+    {
+     "teks": "Hubungan luar negara yang cemerlang.",
+     "bukti": [
+      {
+       "ms": 11,
+       "petikan": "memberikan hak kepada negara untuk menjalinkan hubungan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "1.4",
+   "tajuk": "Langkah mempertahankan kedaulatan",
+   "poin": [
+    {
+     "teks": "Kestabilan politik dan ekonomi: pentadbiran cekap dan rakyat patuh undang-undang.",
+     "bukti": [
+      {
+       "ms": 12,
+       "petikan": "Mewujudkan pentadbiran yang cekap"
+      }
+     ]
+    },
+    {
+     "teks": "Perpaduan kaum: bahasa kebangsaan, Rukun Negara dan toleransi.",
+     "bukti": [
+      {
+       "ms": 13,
+       "petikan": "bertoleransi dan saling menghormati"
+      }
+     ]
+    },
+    {
+     "teks": "Patriotisme: menghormati lambang negara dan menghargai tokoh.",
+     "bukti": [
+      {
+       "ms": 14,
+       "petikan": "Jalur Gemilang, Jata Negara dan lagu Negaraku"
+      }
+     ]
+    },
+    {
+     "teks": "Pertahanan: perjanjian, aset moden dan rakyat yang peka.",
+     "bukti": [
+      {
+       "ms": 15,
+       "petikan": "Mengadakan perjanjian pertahanan"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soalan": [
+  {
+   "id": "t5b01-01",
+   "sub": "1.1",
+   "aras": "rendah",
+   "soalan": "Apakah takrif kedaulatan dalam bahasa Yunani?",
+   "pilihan": [
+    "Agung atau tertinggi",
+    "Bebas berniaga",
+    "Taat setia rakyat",
+    "Persahabatan antara negara"
+   ],
+   "jawapan": 0,
+   "huraian": "Perkataan Yunani supernuus atau superanus bermaksud agung atau tertinggi.",
+   "bukti": [
+    {
+     "ms": 4,
+     "petikan": "bermaksud agung atau tertinggi"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-02",
+   "sub": "1.1",
+   "aras": "rendah",
+   "soalan": "Apakah kata asal bagi kedaulatan dalam bahasa Arab?",
+   "pilihan": [
+    "Daulah",
+    "Superanus",
+    "Sovereignty",
+    "Durbar"
+   ],
+   "jawapan": 0,
+   "huraian": "Daulah bermaksud kuasa pemerintahan sesebuah kerajaan.",
+   "bukti": [
+    {
+     "ms": 4,
+     "petikan": "berasal daripada kata daulah yang bermaksud"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-03",
+   "sub": "1.1",
+   "aras": "rendah",
+   "soalan": "Siapakah tokoh yang mengaitkan kedaulatan dengan semangat kekitaan bangsa?",
+   "pilihan": [
+    "Ibnu Khaldun",
+    "Aristotle",
+    "Jean Bodin",
+    "Tun Mohamed Salleh Abas"
+   ],
+   "jawapan": 0,
+   "huraian": "Menurut Ibnu Khaldun, semangat kekitaan dan semangat beragama menyebabkan sesuatu bangsa rela berkorban.",
+   "bukti": [
+    {
+     "ms": 5,
+     "petikan": "semangat kekitaan bangsanya"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-04",
+   "sub": "1.1",
+   "aras": "rendah",
+   "soalan": "Siapakah tokoh yang menyatakan bahawa kedaulatan mempunyai sifat kekal dan kuasa tidak terbatas?",
+   "pilihan": [
+    "Jean Bodin",
+    "Ibnu Khaldun",
+    "Tunku Abdul Rahman",
+    "Aristotle"
+   ],
+   "jawapan": 0,
+   "huraian": "Jean Bodin ialah ahli falsafah politik Perancis.",
+   "bukti": [
+    {
+     "ms": 5,
+     "petikan": "mempunyai sifat kekal dan mempunyai kuasa tidak terbatas"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-05",
+   "sub": "1.1",
+   "aras": "rendah",
+   "soalan": "Siapakah tokoh yang menyatakan bahawa kedaulatan dibina berdasarkan prinsip kebebasan dan keadilan?",
+   "pilihan": [
+    "Tunku Abdul Rahman Putra al-Haj",
+    "Jean Bodin",
+    "Ibnu Khaldun",
+    "Tun Dr. Mohamed Salleh Abas"
+   ],
+   "jawapan": 0,
+   "huraian": "Beliau menekankan perjuangan untuk kebajikan dan kesejahteraan rakyat.",
+   "bukti": [
+    {
+     "ms": 5,
+     "petikan": "Kedaulatan dibina berdasarkan prinsip kebebasan dan keadilan"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-06",
+   "sub": "1.1",
+   "aras": "rendah",
+   "soalan": "Apakah jenis kedaulatan yang merujuk pemerintahan berkuasa mutlak?",
+   "pilihan": [
+    "Kedaulatan tradisional",
+    "Kedaulatan moden",
+    "Kedaulatan undang-undang",
+    "Kedaulatan antarabangsa"
+   ],
+   "jawapan": 0,
+   "huraian": "Kedaulatan tradisional wujud sejak tamadun awal manusia.",
+   "bukti": [
+    {
+     "ms": 6,
+     "petikan": "Kedaulatan tradisional merujuk sistem pemerintahan"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-07",
+   "sub": "1.1",
+   "aras": "rendah",
+   "soalan": "Prinsip Rukun Negara yang keempat berkait dengan jenis kedaulatan yang mana?",
+   "pilihan": [
+    "Kedaulatan undang-undang",
+    "Kedaulatan tradisional",
+    "Kedaulatan antarabangsa",
+    "Kedaulatan moden"
+   ],
+   "jawapan": 0,
+   "huraian": "Kedaulatan undang-undang ialah prinsip keempat Rukun Negara.",
+   "bukti": [
+    {
+     "ms": 7,
+     "petikan": "menjadi prinsip keempat dalam Rukun Negara"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-08",
+   "sub": "1.1",
+   "aras": "rendah",
+   "soalan": "Bilakah Persekutuan Tanah Melayu diterima sebagai anggota PBB?",
+   "pilihan": [
+    "17 September 1957",
+    "31 Ogos 1957",
+    "16 September 1963",
+    "9 Ogos 1965"
+   ],
+   "jawapan": 0,
+   "huraian": "Persekutuan Tanah Melayu menjadi anggota yang ke-82.",
+   "bukti": [
+    {
+     "ms": 7,
+     "petikan": "pada 17 September 1957"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-09",
+   "sub": "1.2",
+   "aras": "rendah",
+   "soalan": "Siapakah Ketua Utama Negara Malaysia?",
+   "pilihan": [
+    "Yang di-Pertuan Agong",
+    "Perdana Menteri",
+    "Ketua Hakim Negara",
+    "Speaker Dewan Rakyat"
+   ],
+   "jawapan": 0,
+   "huraian": "Perdana Menteri pula ialah Ketua Kerajaan.",
+   "bukti": [
+    {
+     "ms": 8,
+     "petikan": "Ketua Utama Negara ialah Yang"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-10",
+   "sub": "1.2",
+   "aras": "rendah",
+   "soalan": "Apakah garis pemisah antara negeri atau negara?",
+   "pilihan": [
+    "Sempadan",
+    "Perundangan",
+    "Perwakilan",
+    "Kedaulatan"
+   ],
+   "jawapan": 0,
+   "huraian": "Sempadan Malaysia diakui oleh masyarakat antarabangsa.",
+   "bukti": [
+    {
+     "ms": 8,
+     "petikan": "Sempadan merupakan garis pemisah antara negeri atau negara"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-11",
+   "sub": "1.2",
+   "aras": "rendah",
+   "soalan": "Apakah yang menjadi panduan asas kepada sistem perundangan Malaysia?",
+   "pilihan": [
+    "Perlembagaan Persekutuan",
+    "Deklarasi PBB",
+    "Charter of Justice",
+    "Undang-Undang Laut Melaka"
+   ],
+   "jawapan": 0,
+   "huraian": "Sistem perundangan negara berpandukan Perlembagaan Persekutuan.",
+   "bukti": [
+    {
+     "ms": 9,
+     "petikan": "berpandukan Perlembagaan Persekutuan"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-12",
+   "sub": "1.2",
+   "aras": "rendah",
+   "soalan": "Badan manakah yang menggubal undang-undang di Malaysia?",
+   "pilihan": [
+    "Parlimen",
+    "Mahkamah Persekutuan",
+    "Majlis Angkatan Tentera",
+    "Suruhanjaya Pilihan Raya"
+   ],
+   "jawapan": 0,
+   "huraian": "Parlimen menggubal dan menentukan sistem perundangan negara.",
+   "bukti": [
+    {
+     "ms": 9,
+     "petikan": "Parlimen bertanggungjawab menggubal"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-13",
+   "sub": "1.2",
+   "aras": "rendah",
+   "soalan": "Apakah maksud Demokrasi Berparlimen?",
+   "pilihan": [
+    "Demokrasi melalui perwakilan yang dipilih dalam pilihan raya",
+    "Pemerintahan raja berkuasa mutlak",
+    "Pemerintahan oleh raja tanpa Parlimen dan pilihan raya",
+    "Pelantikan semua wakil rakyat oleh ketua pasukan tentera"
+   ],
+   "jawapan": 0,
+   "huraian": "Rakyat memilih wakil melalui proses pilihan raya.",
+   "bukti": [
+    {
+     "ms": 8,
+     "petikan": "perwakilan melalui proses pilihan raya"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-14",
+   "sub": "1.3",
+   "aras": "rendah",
+   "soalan": "Siapakah Perdana Menteri Malaysia kedua yang memantau program pertanian di luar bandar?",
+   "pilihan": [
+    "Tun Abdul Razak Hussein",
+    "Tun Hussein Onn",
+    "Tunku Abdul Rahman Putra al-Haj",
+    "Tun Dr. Mahathir Mohamad"
+   ],
+   "jawapan": 0,
+   "huraian": "Beliau melawat kawasan luar bandar untuk memantau program pertanian.",
+   "bukti": [
+    {
+     "ms": 10,
+     "petikan": "Perdana Menteri Malaysia kedua"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-15",
+   "sub": "1.3",
+   "aras": "rendah",
+   "soalan": "Melalui apakah hubungan Malaysia dengan negara lain dibentuk?",
+   "pilihan": [
+    "Dasar luar negara",
+    "Dasar pendidikan",
+    "Undang-Undang Tubuh negeri",
+    "Rukun Negara"
+   ],
+   "jawapan": 0,
+   "huraian": "Hubungan luar dibentuk melalui penggubalan dasar luar negara.",
+   "bukti": [
+    {
+     "ms": 11,
+     "petikan": "dibentuk melalui penggubalan dasar luar"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-16",
+   "sub": "1.3",
+   "aras": "rendah",
+   "soalan": "Kejayaan pasukan bola sepak kebangsaan melayakkan diri ke Sukan Olimpik 1972 menunjukkan kepentingan apa?",
+   "pilihan": [
+    "Kerjasama pelbagai kaum",
+    "Persaingan antara negeri",
+    "Bantuan tentera asing",
+    "Pengasingan kaum dalam sukan"
+   ],
+   "jawapan": 0,
+   "huraian": "Pasukan itu diwakili oleh pemain berbilang kaum.",
+   "bukti": [
+    {
+     "ms": 11,
+     "petikan": "ke Sukan Olimpik 1972"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-17",
+   "sub": "1.4",
+   "aras": "rendah",
+   "soalan": "Apakah maksud patriotisme?",
+   "pilihan": [
+    "Perasaan cinta yang mendalam terhadap negara",
+    "Peluasan kuasa ke negara lain",
+    "Kebebasan membuat undang-undang sendiri",
+    "Kepatuhan kepada kuasa asing"
+   ],
+   "jawapan": 0,
+   "huraian": "Patriotisme termasuk kesanggupan mempertahankan sejarah, bahasa, warisan dan budaya.",
+   "bukti": [
+    {
+     "ms": 14,
+     "petikan": "Patriotisme ialah perasaan cinta yang mendalam terhadap negara"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-18",
+   "sub": "1.4",
+   "aras": "rendah",
+   "soalan": "Apakah mata pelajaran teras yang diwajibkan untuk memupuk patriotisme?",
+   "pilihan": [
+    "Sejarah",
+    "Geografi",
+    "Ekonomi",
+    "Perniagaan"
+   ],
+   "jawapan": 0,
+   "huraian": "Mata pelajaran Sejarah melahirkan generasi yang peka terhadap sejarah negara.",
+   "bukti": [
+    {
+     "ms": 14,
+     "petikan": "Mewajibkan mata pelajaran Sejarah"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-19",
+   "sub": "1.4",
+   "aras": "rendah",
+   "soalan": "Apakah lambang negara yang perlu dihormati oleh rakyat?",
+   "pilihan": [
+    "Jalur Gemilang",
+    "Bendera PBB",
+    "Lambang parti politik",
+    "Cap dagang"
+   ],
+   "jawapan": 0,
+   "huraian": "Lambang negara yang lain termasuk Jata Negara dan lagu Negaraku.",
+   "bukti": [
+    {
+     "ms": 14,
+     "petikan": "Jalur Gemilang, Jata Negara dan lagu Negaraku"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-20",
+   "sub": "1.4",
+   "aras": "rendah",
+   "soalan": "Apakah tujuan aset ketenteraan negara dimodenkan?",
+   "pilihan": [
+    "Mengukuhkan pasukan pertahanan negara",
+    "Mengurangkan bilangan tentera",
+    "Meluaskan wilayah ke negara jiran",
+    "Menggantikan pasukan polis"
+   ],
+   "jawapan": 0,
+   "huraian": "Pemodenan aset ialah antara langkah pemerintah mengukuhkan pertahanan.",
+   "bukti": [
+    {
+     "ms": 15,
+     "petikan": "Memodenkan aset ketenteraan"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-21",
+   "sub": "1.1",
+   "aras": "sederhana",
+   "soalan": "Apakah jenis kedaulatan yang diamalkan oleh sesebuah negara?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 2,
+   "huraian": "Jenis yang keempat ialah kedaulatan moden.",
+   "bukti": [
+    {
+     "ms": 6,
+     "petikan": "kedaulatan tradisional, kedaulatan moden"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Kedaulatan tradisional",
+    "Kedaulatan persendirian",
+    "Kedaulatan undang-undang",
+    "Kedaulatan antarabangsa"
+   ]
+  },
+  {
+   "id": "t5b01-22",
+   "sub": "1.1",
+   "aras": "sederhana",
+   "soalan": "Mengapakah badan kehakiman yang bebas diwujudkan?",
+   "pilihan": [
+    "Memelihara dan melaksanakan kedaulatan undang-undang",
+    "Menggubal dasar luar negara",
+    "Memilih wakil rakyat",
+    "Mengetuai angkatan tentera semasa negara darurat"
+   ],
+   "jawapan": 0,
+   "huraian": "Badan kehakiman yang bebas dan berwibawa menjamin keadilan.",
+   "bukti": [
+    {
+     "ms": 7,
+     "petikan": "untuk memelihara dan melaksanakan kedaulatan"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-23",
+   "sub": "1.1",
+   "aras": "sederhana",
+   "soalan": "Selepas Perang Dunia Pertama, kedaulatan moden dikaitkan dengan nasionalisme. Apakah unsur yang digunakan?",
+   "pilihan": [
+    "Persamaan rumpun bangsa dan bahasa",
+    "Penguasaan tanah jajahan yang luas",
+    "Kekuasaan mutlak raja",
+    "Persamaan mata wang"
+   ],
+   "jawapan": 0,
+   "huraian": "Unsur persamaan rumpun bangsa dan bahasa digunakan untuk membentuk negara bangsa.",
+   "bukti": [
+    {
+     "ms": 6,
+     "petikan": "persamaan rumpun bangsa dan bahasa"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-24",
+   "sub": "1.2",
+   "aras": "sederhana",
+   "soalan": "Apakah ciri negara yang berdaulat?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Ciri yang keempat ialah mempunyai perundangan. Tanah jajahan bukan ciri negara berdaulat.",
+   "bukti": [
+    {
+     "ms": 8,
+     "petikan": "mempunyai pemerintahan, mempunyai sempadan, mempunyai perundangan"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Mempunyai pemerintahan",
+    "Mempunyai sempadan",
+    "Mempunyai tanah jajahan",
+    "Mempunyai rakyat"
+   ]
+  },
+  {
+   "id": "t5b01-25",
+   "sub": "1.2",
+   "aras": "sederhana",
+   "soalan": "Apakah institusi beraja yang disebut dalam Perlembagaan Persekutuan?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 2,
+   "huraian": "Terdapat tiga institusi beraja. Jemaah Menteri ialah badan eksekutif.",
+   "bukti": [
+    {
+     "ms": 8,
+     "petikan": "Institusi Beraja pada peringkat negeri dan"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Yang di-Pertuan Agong",
+    "Jemaah Menteri",
+    "Institusi Beraja peringkat negeri",
+    "Majlis Raja-Raja"
+   ]
+  },
+  {
+   "id": "t5b01-26",
+   "sub": "1.2",
+   "aras": "sederhana",
+   "soalan": "Apakah kepentingan penetapan sempadan negara?",
+   "pilihan": [
+    "Memudahkan pentadbiran dan pertahanan",
+    "Menghentikan perdagangan antarabangsa",
+    "Menghapuskan kuasa kerajaan negeri",
+    "Mengehadkan hubungan diplomatik"
+   ],
+   "jawapan": 0,
+   "huraian": "Sempadan memudahkan pemerintahan, pentadbiran, pertahanan dan pembangunan ekonomi.",
+   "bukti": [
+    {
+     "ms": 8,
+     "petikan": "Penetapan sempadan memudahkan urusan pemerintahan"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-27",
+   "sub": "1.2",
+   "aras": "sederhana",
+   "soalan": "Apakah yang menyatukan rakyat Malaysia yang berbilang kaum?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Rakyat berbeza kaum, agama dan adat resam, tetapi disatukan oleh unsur kebangsaan.",
+   "bukti": [
+    {
+     "ms": 9,
+     "petikan": "kebudayaan, Rukun Negara serta"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Satu bahasa dan kebudayaan",
+    "Rukun Negara",
+    "Identiti nasional yang sama",
+    "Keturunan yang sama"
+   ]
+  },
+  {
+   "id": "t5b01-28",
+   "sub": "1.3",
+   "aras": "sederhana",
+   "soalan": "Bagaimanakah kedaulatan membantu keberkesanan pentadbiran negara?",
+   "pilihan": [
+    "Urusan dijalankan tanpa campur tangan pihak luar",
+    "Semua kuasa diserahkan kepada kerajaan negeri",
+    "Dasar negara ditentukan oleh negara jiran",
+    "Undang-undang tidak lagi diperlukan"
+   ],
+   "jawapan": 0,
+   "huraian": "Kedaulatan memberikan kebebasan kepada negara untuk menjalankan urusan pentadbirannya.",
+   "bukti": [
+    {
+     "ms": 10,
+     "petikan": "pentadbiran tanpa campur tangan"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-29",
+   "sub": "1.3",
+   "aras": "sederhana",
+   "soalan": "Apakah kepentingan mewujudkan negara berdaulat?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Kepentingan yang lain ialah kecemerlangan hubungan luar negara.",
+   "bukti": [
+    {
+     "ms": 10,
+     "petikan": "kesejahteraan sosial dan kecemerlangan hubungan luar negara"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Keberkesanan pentadbiran",
+    "Kemakmuran ekonomi",
+    "Kesejahteraan sosial",
+    "Penguasaan negara jiran"
+   ]
+  },
+  {
+   "id": "t5b01-30",
+   "sub": "1.4",
+   "aras": "sederhana",
+   "soalan": "Apakah peranan pemerintah untuk mewujudkan kestabilan politik dan kemakmuran ekonomi?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 3,
+   "huraian": "Pemerintah perlu mengelakkan rasuah, bukan membiarkannya.",
+   "bukti": [
+    {
+     "ms": 12,
+     "petikan": "Mewujudkan pentadbiran yang cekap"
+    },
+    {
+     "ms": 12,
+     "petikan": "Mengelakkan amalan rasuah dalam pentadbiran"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Membiarkan rasuah",
+    "Mewujudkan pentadbiran yang cekap",
+    "Mengagihkan kekayaan negara secara adil",
+    "Melaksanakan undang-undang dengan berkesan"
+   ]
+  },
+  {
+   "id": "t5b01-31",
+   "sub": "1.4",
+   "aras": "sederhana",
+   "soalan": "Apakah peranan rakyat dalam mengekalkan perpaduan kaum?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Program kemasyarakatan dapat memupuk kerjasama antara kaum.",
+   "bukti": [
+    {
+     "ms": 13,
+     "petikan": "Menggunakan bahasa kebangsaan"
+    },
+    {
+     "ms": 13,
+     "petikan": "Memahami dan menghormati agama"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Menggunakan bahasa kebangsaan",
+    "Menghormati agama dan budaya kaum lain",
+    "Bergaul dengan kaum sendiri sahaja",
+    "Melibatkan diri dalam program kemasyarakatan"
+   ]
+  },
+  {
+   "id": "t5b01-32",
+   "sub": "1.4",
+   "aras": "sederhana",
+   "soalan": "Apakah contoh kepekaan rakyat terhadap isu keselamatan negara?",
+   "pilihan": [
+    "Memberikan maklumat tentang pencerobohan sempadan",
+    "Menggubal undang-undang keselamatan",
+    "Menandatangani perjanjian pertahanan dengan negara lain",
+    "Memodenkan aset ketenteraan"
+   ],
+   "jawapan": 0,
+   "huraian": "Tiga pilihan yang lain ialah peranan pemerintah.",
+   "bukti": [
+    {
+     "ms": 15,
+     "petikan": "pencerobohan sempadan negara"
+    }
+   ]
+  },
+  {
+   "id": "t5b01-33",
+   "sub": "1.1",
+   "aras": "tinggi",
+   "soalan": "Apakah persamaan pandangan Aristotle dan Jean Bodin tentang kedaulatan?",
+   "pilihan": [
+    "Kedaulatan ialah kuasa tertinggi dalam negara",
+    "Kedaulatan bergantung kepada negara lain",
+    "Kedaulatan hanya wujud dalam republik",
+    "Kedaulatan berasaskan kekayaan negara"
+   ],
+   "jawapan": 0,
+   "huraian": "Kedua-duanya melihat kedaulatan sebagai kuasa tertinggi. Bodin menekankan kuasa yang tidak terbatas, manakala Aristotle menekankan ikatan undang-undang.",
+   "bukti": [
+    {
+     "ms": 5,
+     "petikan": "Kedaulatan merupakan kuasa tertinggi dalam sistem pemerintahan"
+    },
+    {
+     "ms": 5,
+     "petikan": "Kedaulatan merupakan kuasa tertinggi dalam sesebuah negara"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b01-34",
+   "sub": "1.1",
+   "aras": "tinggi",
+   "soalan": "Mengapakah keanggotaan dalam PBB penting kepada negara yang baru merdeka?",
+   "pilihan": [
+    "Kedaulatannya diiktiraf oleh dunia",
+    "Pentadbirannya diambil alih oleh PBB",
+    "Sempadannya dibuka kepada semua negara",
+    "Undang-undangnya digubal oleh negara lain"
+   ],
+   "jawapan": 0,
+   "huraian": "Pengiktirafan antarabangsa membuktikan bahawa negara itu bebas, merdeka dan berdaulat.",
+   "bukti": [
+    {
+     "ms": 7,
+     "petikan": "mengiktiraf negara kita sebagai negara yang bebas, merdeka dan berdaulat"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b01-35",
+   "sub": "1.2",
+   "aras": "tinggi",
+   "soalan": "Apakah akibat jika rakyat tidak mematuhi undang-undang negara?",
+   "pilihan": [
+    "Keamanan dan keadilan terjejas",
+    "Kedaulatan bertambah kukuh",
+    "Perpaduan rakyat meningkat",
+    "Pentadbiran menjadi lebih cekap"
+   ],
+   "jawapan": 0,
+   "huraian": "Perundangan memelihara kesejahteraan dan melindungi rakyat. Tanpa kepatuhan, tujuan ini tidak tercapai.",
+   "bukti": [
+    {
+     "ms": 9,
+     "petikan": "menjamin keadilan dan melindungi rakyat"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b01-36",
+   "sub": "1.3",
+   "aras": "tinggi",
+   "soalan": "Bagaimanakah hubungan diplomatik yang baik membantu mempertahankan kedaulatan?",
+   "pilihan": [
+    "Konflik dapat dielakkan dan kerjasama bertambah",
+    "Negara tidak lagi memerlukan pertahanan",
+    "Negara lain boleh menentukan dasar negara",
+    "Sempadan negara tidak perlu dijaga"
+   ],
+   "jawapan": 0,
+   "huraian": "Hubungan baik membolehkan perjanjian dan kerjasama dalam pelbagai bidang.",
+   "bukti": [
+    {
+     "ms": 11,
+     "petikan": "mengadakan perjanjian dan kerjasama dalam pelbagai bidang"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b01-37",
+   "sub": "1.3",
+   "aras": "tinggi",
+   "soalan": "Mengapakah kesejahteraan sosial perlu seiring dengan kemakmuran ekonomi?",
+   "pilihan": [
+    "Rakyat yang bersatu dan berilmu memajukan negara",
+    "Ekonomi boleh berkembang tanpa rakyat",
+    "Pendidikan mengurangkan sumbangan rakyat",
+    "Perpaduan tidak berkait dengan pembangunan"
+   ],
+   "jawapan": 0,
+   "huraian": "Pendidikan melahirkan generasi yang dapat menyumbang kepada pembangunan negara.",
+   "bukti": [
+    {
+     "ms": 11,
+     "petikan": "Negara dapat melahirkan generasi yang"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b01-38",
+   "sub": "1.4",
+   "aras": "tinggi",
+   "soalan": "“Kedaulatan negara bergantung pada warganya yang bersatu.” Apakah maksud titah ini?",
+   "pilihan": [
+    "Perpaduan ialah asas kekuatan negara",
+    "Kedaulatan ialah tugas tentera semata-mata",
+    "Rakyat perlu bergantung pada negara luar",
+    "Perbezaan kaum menghalang kemerdekaan"
+   ],
+   "jawapan": 0,
+   "huraian": "Rakyat yang bersatu lebih sukar dipecahkan oleh ancaman luar mahupun dalaman.",
+   "bukti": [
+    {
+     "ms": 13,
+     "petikan": "warganya yang bersatu"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b01-39",
+   "sub": "1.4",
+   "aras": "tinggi",
+   "soalan": "Seorang murid menerima mesej dalam talian yang menghina agama kaum lain. Apakah tindakan yang paling wajar?",
+   "pilihan": [
+    "Tidak menyebarkannya dan melaporkannya",
+    "Menyebarkannya kepada rakan",
+    "Membalas dengan hinaan",
+    "Menyimpannya untuk dijadikan gurauan"
+   ],
+   "jawapan": 0,
+   "huraian": "Tindakan ini selaras dengan tanggungjawab memahami dan menghormati agama serta budaya pelbagai kaum.",
+   "bukti": [
+    {
+     "ms": 13,
+     "petikan": "Memahami dan menghormati agama"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b01-40",
+   "sub": "1.4",
+   "aras": "tinggi",
+   "soalan": "Mengapakah rasuah mengancam kedaulatan negara?",
+   "pilihan": [
+    "Kepercayaan rakyat dan kestabilan negara terjejas",
+    "Pentadbiran menjadi terlalu cekap",
+    "Kekayaan negara diagihkan dengan lebih adil",
+    "Undang-undang lebih mudah dikuatkuasakan"
+   ],
+   "jawapan": 0,
+   "huraian": "Kedaulatan bergantung pada pentadbiran yang cekap dan kerjasama rakyat. Rasuah merosakkan kedua-duanya.",
+   "bukti": [
+    {
+     "ms": 12,
+     "petikan": "Mengelakkan amalan rasuah dalam pentadbiran"
+    }
+   ],
+   "jenis": "tafsiran"
+  }
+ ],
+ "kertas2": [
+  {
+   "id": "t5b01-a1",
+   "bahagian": "A",
+   "tajuk": "Konsep kedaulatan",
+   "sub": "1.1",
+   "soalan": [
+    {
+     "teks": "Nyatakan jenis kedaulatan.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Kedaulatan tradisional",
+       "bukti": [
+        {
+         "ms": 6,
+         "petikan": "kedaulatan tradisional, kedaulatan moden"
+        }
+       ]
+      },
+      {
+       "isi": "Kedaulatan moden",
+       "bukti": [
+        {
+         "ms": 6,
+         "petikan": "kedaulatan tradisional, kedaulatan moden"
+        }
+       ]
+      },
+      {
+       "isi": "Kedaulatan undang-undang",
+       "bukti": [
+        {
+         "ms": 6,
+         "petikan": "undang-undang dan kedaulatan antarabangsa"
+        }
+       ]
+      },
+      {
+       "isi": "Kedaulatan antarabangsa",
+       "bukti": [
+        {
+         "ms": 6,
+         "petikan": "undang-undang dan kedaulatan antarabangsa"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan kedaulatan undang-undang.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Kerajaan dan rakyat terikat oleh undang-undang",
+       "bukti": [
+        {
+         "ms": 7,
+         "petikan": "rakyat terikat oleh undang-undang"
+        }
+       ]
+      },
+      {
+       "isi": "Menjamin keadilan dalam masyarakat",
+       "bukti": [
+        {
+         "ms": 7,
+         "petikan": "keadilan dalam kehidupan bermasyarakat"
+        }
+       ]
+      },
+      {
+       "isi": "Menjadikan negara aman, stabil dan makmur",
+       "bukti": [
+        {
+         "ms": 7,
+         "petikan": "menjadikan negara aman, stabil dan makmur"
+        }
+       ]
+      },
+      {
+       "isi": "Badan kehakiman yang bebas diwujudkan",
+       "bukti": [
+        {
+         "ms": 7,
+         "petikan": "kehakiman yang bebas dan berwibawa diwujudkan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Pada pendapat anda, mengapakah negara yang berdaulat dihormati oleh negara lain?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Bebas membuat keputusan sendiri",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mempunyai pemerintahan yang stabil",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mempunyai sempadan yang diakui",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Rakyatnya bersatu padu",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengamalkan hubungan luar yang baik",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b01-a2",
+   "bahagian": "A",
+   "tajuk": "Ciri negara berdaulat",
+   "sub": "1.2",
+   "soalan": [
+    {
+     "teks": "Nyatakan ciri negara yang berdaulat.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Mempunyai pemerintahan",
+       "bukti": [
+        {
+         "ms": 8,
+         "petikan": "mempunyai pemerintahan, mempunyai sempadan, mempunyai perundangan"
+        }
+       ]
+      },
+      {
+       "isi": "Mempunyai sempadan",
+       "bukti": [
+        {
+         "ms": 8,
+         "petikan": "mempunyai pemerintahan, mempunyai sempadan, mempunyai perundangan"
+        }
+       ]
+      },
+      {
+       "isi": "Mempunyai perundangan",
+       "bukti": [
+        {
+         "ms": 8,
+         "petikan": "mempunyai pemerintahan, mempunyai sempadan, mempunyai perundangan"
+        }
+       ]
+      },
+      {
+       "isi": "Mempunyai rakyat",
+       "bukti": [
+        {
+         "ms": 9,
+         "petikan": "Mempunyai Rakyat"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan kepentingan sistem perundangan kepada negara.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Menjadi asas kepada peraturan negara",
+       "bukti": [
+        {
+         "ms": 9,
+         "petikan": "Sistem perundangan menjadi asas kepada"
+        }
+       ]
+      },
+      {
+       "isi": "Memelihara kesejahteraan",
+       "bukti": [
+        {
+         "ms": 9,
+         "petikan": "penting untuk memelihara kesejahteraan"
+        }
+       ]
+      },
+      {
+       "isi": "Menjamin keadilan dan melindungi rakyat",
+       "bukti": [
+        {
+         "ms": 9,
+         "petikan": "menjamin keadilan dan melindungi rakyat"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Apakah usaha murid untuk mengukuhkan identiti nasional?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Menggunakan bahasa kebangsaan dengan baik",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengamalkan prinsip Rukun Negara",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyertai perayaan pelbagai kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Memakai pakaian tradisional pada hari tertentu",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghayati seni dan warisan tempatan",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b01-b1",
+   "bahagian": "B",
+   "tajuk": "Kepentingan negara berdaulat",
+   "sub": "1.3",
+   "soalan": [
+    {
+     "teks": "Huraikan kepentingan mewujudkan negara berdaulat.",
+     "markah": 10,
+     "skema": [
+      {
+       "isi": "Pentadbiran bebas daripada campur tangan luar",
+       "bukti": [
+        {
+         "ms": 10,
+         "petikan": "pentadbiran tanpa campur tangan"
+        }
+       ]
+      },
+      {
+       "isi": "Dasar dilaksanakan melalui Jemaah Menteri dan kementerian",
+       "bukti": [
+        {
+         "ms": 10,
+         "petikan": "Jemaah Menteri dan kementerian"
+        }
+       ]
+      },
+      {
+       "isi": "Pengagihan kuasa Persekutuan dan negeri menjadikan pentadbiran berkesan",
+       "bukti": [
+        {
+         "ms": 10,
+         "petikan": "dilakukan melalui pengagihan kuasa"
+        }
+       ]
+      },
+      {
+       "isi": "Dasar ekonomi dapat dilaksanakan",
+       "bukti": [
+        {
+         "ms": 10,
+         "petikan": "negara melaksanakan dasar kemakmuran ekonomi"
+        }
+       ]
+      },
+      {
+       "isi": "Taraf hidup rakyat berbilang kaum meningkat",
+       "bukti": [
+        {
+         "ms": 10,
+         "petikan": "hidup rakyat berbilang kaum di Malaysia"
+        }
+       ]
+      },
+      {
+       "isi": "Pertanian, perindustrian dan perdagangan dimajukan",
+       "bukti": [
+        {
+         "ms": 10,
+         "petikan": "perindustrian dan perdagangan yang diperkenalkan"
+        }
+       ]
+      },
+      {
+       "isi": "Pendidikan melahirkan generasi berilmu",
+       "bukti": [
+        {
+         "ms": 11,
+         "petikan": "berilmu dan berkemahiran melalui"
+        }
+       ]
+      },
+      {
+       "isi": "Semangat perpaduan dipupuk",
+       "bukti": [
+        {
+         "ms": 11,
+         "petikan": "semangat perpaduan dalam kalangan"
+        }
+       ]
+      },
+      {
+       "isi": "Hubungan diplomatik dapat dijalinkan",
+       "bukti": [
+        {
+         "ms": 11,
+         "petikan": "menjalinkan hubungan diplomatik dan persahabatan"
+        }
+       ]
+      },
+      {
+       "isi": "Perjanjian dan kerjasama dalam pelbagai bidang diadakan",
+       "bukti": [
+        {
+         "ms": 11,
+         "petikan": "mengadakan perjanjian dan kerjasama dalam pelbagai bidang"
+        }
+       ]
+      },
+      {
+       "isi": "Keanggotaan dalam pertubuhan antarabangsa meningkatkan imej negara",
+       "bukti": [
+        {
+         "ms": 11,
+         "petikan": "antarabangsa pula meningkatkan imej negara"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Bagaimanakah anda dapat membantu memakmurkan negara pada masa depan?",
+     "markah": 10,
+     "skema": [
+      {
+       "isi": "Belajar bersungguh-sungguh",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menguasai kemahiran dan teknologi baharu",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Bekerja dengan jujur dan rajin",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menolak rasuah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Membayar cukai apabila bekerja",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Membeli barangan buatan tempatan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Memelihara alam sekitar",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghormati semua kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mematuhi undang-undang",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengundi dengan bertanggungjawab",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyertai kerja sukarela",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b01-b2",
+   "bahagian": "B",
+   "tajuk": "Langkah mempertahankan kedaulatan",
+   "sub": "1.4",
+   "soalan": [
+    {
+     "teks": "Terangkan peranan pemerintah untuk mengukuhkan pertahanan negara.",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Menggubal dasar dan undang-undang keselamatan",
+       "bukti": [
+        {
+         "ms": 15,
+         "petikan": "untuk melindungi keselamatan negara"
+        }
+       ]
+      },
+      {
+       "isi": "Mengadakan perjanjian pertahanan dan latihan bersama",
+       "bukti": [
+        {
+         "ms": 15,
+         "petikan": "Mengadakan perjanjian pertahanan"
+        }
+       ]
+      },
+      {
+       "isi": "Memodenkan aset ketenteraan",
+       "bukti": [
+        {
+         "ms": 15,
+         "petikan": "Memodenkan aset ketenteraan"
+        }
+       ]
+      },
+      {
+       "isi": "Memastikan pasukan keselamatan sentiasa bersiap siaga",
+       "bukti": [
+        {
+         "ms": 15,
+         "petikan": "sentiasa bersiap siaga menghadapi"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Jelaskan peranan rakyat dalam mempertahankan kedaulatan negara.",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Memberikan kesetiaan kepada raja dan negara",
+       "bukti": [
+        {
+         "ms": 12,
+         "petikan": "Memberikan kesetiaan kepada raja dan negara"
+        }
+       ]
+      },
+      {
+       "isi": "Menyokong usaha dan dasar kerajaan",
+       "bukti": [
+        {
+         "ms": 12,
+         "petikan": "Menyokong segala usaha dan dasar kerajaan"
+        }
+       ]
+      },
+      {
+       "isi": "Mematuhi undang-undang",
+       "bukti": [
+        {
+         "ms": 12,
+         "petikan": "Mematuhi undang-undang negara"
+        }
+       ]
+      },
+      {
+       "isi": "Menggunakan bahasa kebangsaan dan menghayati Rukun Negara",
+       "bukti": [
+        {
+         "ms": 13,
+         "petikan": "Menggunakan bahasa kebangsaan"
+        }
+       ]
+      },
+      {
+       "isi": "Menghormati agama dan budaya pelbagai kaum",
+       "bukti": [
+        {
+         "ms": 13,
+         "petikan": "Memahami dan menghormati agama"
+        }
+       ]
+      },
+      {
+       "isi": "Menghormati lambang negara",
+       "bukti": [
+        {
+         "ms": 14,
+         "petikan": "Menghormati lambang negara"
+        }
+       ]
+      },
+      {
+       "isi": "Meningkatkan imej negara melalui pendidikan, sukan dan ekonomi",
+       "bukti": [
+        {
+         "ms": 14,
+         "petikan": "Meningkatkan imej negara dengan melakar"
+        }
+       ]
+      },
+      {
+       "isi": "Peka terhadap isu keselamatan negara",
+       "bukti": [
+        {
+         "ms": 15,
+         "petikan": "Peka terhadap isu keselamatan negara"
+        }
+       ]
+      },
+      {
+       "isi": "Menganggotai pasukan keselamatan dan sukarelawan",
+       "bukti": [
+        {
+         "ms": 15,
+         "petikan": "Menganggotai pasukan keselamatan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Apakah cabaran kepada kedaulatan negara pada masa ini dan cara mengatasinya?",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Penyebaran berita palsu melalui media sosial",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyemak kesahihan maklumat sebelum berkongsi",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Isu perkauman yang menggugat perpaduan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengadakan program perpaduan di sekolah dan komuniti",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Pencerobohan sempadan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengetatkan kawalan sempadan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Ancaman siber",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengukuhkan keselamatan siber negara",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Amalan rasuah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menguatkuasakan undang-undang dengan tegas",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

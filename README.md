@@ -2,7 +2,7 @@
 
 Aplikasi web untuk calon SPM Sejarah (1249): nota, latih tubi Kertas 1, latihan Kertas 2, percubaan bermasa dan ulang kaji soalan salah. Tiada log masuk; kemajuan disimpan dalam pelayar pengguna.
 
-**Kandungan sekarang:** Tingkatan 4 Bab 1 dan 2, Tingkatan 5 Bab 2. Semuanya 128 soalan objektif, 6 struktur dan 6 esei.
+**Kandungan sekarang:** Bab 1 hingga 3 bagi Tingkatan 4 dan Tingkatan 5. Semuanya 252 soalan objektif, 12 struktur dan 12 esei.
 
 ## Jalankan
 
@@ -54,3 +54,4 @@ Tarikh yang berikut sengaja tidak disoal:
 
 - Tingkatan 5, hlm. 33 menulis 1887 bagi mesyuarat pertama Majlis Negeri Perak, tetapi hlm. 25 menulis 1877. Aplikasi menggunakan 1877.
 - Tingkatan 4, hlm. 28 menulis 1899 bagi Perisytiharan Kemerdekaan Filipina, sedangkan tarikh yang lazim diterima ialah 12 Jun 1898.
+- Tingkatan 4, hlm. 58 (kapsyen gambar) menulis 1939 bagi pendudukan semula Rhineland, sedangkan tahun yang lazim diterima ialah 1936.

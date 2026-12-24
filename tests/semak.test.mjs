@@ -42,3 +42,12 @@ test('petikan yang tiada pada halaman dikesan', () => {
   assert.match(r.salah[0], /^b: /);
   assert.equal(r.jumlah, 2);
 });
+test('jawapan betul tidak boleh diteka kerana ia pilihan yang paling panjang', () => semua.forEach(d => {
+  const q = d.soalan.filter(x => !x.pernyataan);
+  const nyata = q.filter(x => {
+    const lain = Math.max(...x.pilihan.filter((_, i) => i !== x.jawapan).map(o => o.length));
+    const n = x.pilihan[x.jawapan].length;
+    return n > lain * 1.2 && n - lain >= 6;
+  });
+  assert.deepEqual(nyata.map(x => x.id), []);
+}));

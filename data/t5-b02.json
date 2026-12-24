@@ -365,7 +365,7 @@
    "pilihan": [
     "Menyatukan mahkamah di Singapura, Melaka dan Pulau Pinang",
     "Mewujudkan Mahkamah Tinggi Borneo",
-    "Menubuhkan Majlis Negeri Perak",
+    "Menubuhkan Majlis Negeri di Perak, Selangor dan Pahang",
     "Memisahkan Singapura daripada Malaysia"
    ],
    "jawapan": 0,
@@ -585,7 +585,7 @@
    "pilihan": [
     "Perjanjian Persekutuan Tanah Melayu 1948",
     "Perjanjian Pangkor 1874",
-    "Charter of Justice 1826",
+    "Charter of Justice 1826 di Negeri-negeri Selat",
     "Perjanjian Malaysia 1963"
    ],
    "jawapan": 0,
@@ -686,7 +686,7 @@
     "Tunku Abdul Rahman Putra al-Haj",
     "Tun Abdul Razak Hussein",
     "Sir Gerald Templer",
-    "Raja Muda Yusuf"
+    "Tun Dr. Ismail Abdul Rahman"
    ],
    "jawapan": 0,
    "huraian": "Usul pindaan itu dibawa oleh Tunku Abdul Rahman selaku Perdana Menteri.",
@@ -888,7 +888,7 @@
    "pilihan": [
     "Memberikan kebebasan kepada rakyat memilih wakil",
     "Melantik hakim Mahkamah Persekutuan",
-    "Memilih Yang di-Pertuan Agong",
+    "Memilih Yang di-Pertuan Agong setiap lima tahun",
     "Meminda sempadan negara"
    ],
    "jawapan": 0,
@@ -906,9 +906,9 @@
    "aras": "sederhana",
    "soalan": "Apakah tanggungjawab Yang di-Pertuan Agong berkaitan dengan kaum di Malaysia?",
    "pilihan": [
-    "Memelihara kedudukan istimewa bumiputera dan kepentingan sah kaum lain",
+    "Memelihara kedudukan istimewa bumiputera dan hak sah kaum lain",
     "Menentukan bahasa ibunda setiap kaum",
-    "Menjalankan pilihan raya bagi setiap kaum",
+    "Menjalankan pilihan raya yang berasingan bagi setiap kaum",
     "Mengutip cukai daripada setiap kaum"
    ],
    "jawapan": 0,
@@ -946,10 +946,10 @@
    "aras": "sederhana",
    "soalan": "Apakah peranan Mahkamah Persekutuan?",
    "pilihan": [
-    "Mendengar pertikaian antara Kerajaan Persekutuan dengan Kerajaan Negeri",
+    "Mendengar pertikaian Kerajaan Persekutuan dengan Kerajaan Negeri",
     "Menggubal undang-undang negara",
     "Melantik Yang di-Pertua Negeri",
-    "Menjalankan pilihan raya negeri"
+    "Menjalankan pilihan raya bagi Parlimen dan Dewan Undangan Negeri"
    ],
    "jawapan": 0,
    "huraian": "Mahkamah Persekutuan juga mendengar persoalan perlembagaan.",
@@ -1080,7 +1080,7 @@
     "Rakyat hilang kepercayaan terhadap kerajaan",
     "Demokrasi menjadi lebih kukuh",
     "Hak rakyat bertambah",
-    "Parlimen tidak memerlukan ahli"
+    "Parlimen tidak lagi memerlukan ahli yang dipilih"
    ],
    "jawapan": 0,
    "huraian": "Suruhanjaya Pilihan Raya ditubuhkan untuk memastikan keadilan, kerana kerajaan memperoleh mandat daripada undi rakyat.",
@@ -1143,7 +1143,7 @@
     "Perubahan besar dibuat melalui proses undang-undang",
     "Parlimen tidak mempunyai kuasa",
     "Perlembagaan tidak boleh diubah",
-    "Mahkamah menentukan sempadan negara"
+    "Mahkamah berkuasa menentukan keahlian setiap negeri"
    ],
    "jawapan": 0,
    "huraian": "Keluarnya Singapura diputuskan melalui usul yang dibentangkan dan diluluskan di Parlimen.",

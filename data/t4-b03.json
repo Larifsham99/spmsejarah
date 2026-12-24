@@ -1,0 +1,2009 @@
+{
+ "id": "t4-b03",
+ "tingkatan": 4,
+ "bab": 3,
+ "tajuk": "Konflik Dunia dan Pendudukan Jepun di Negara Kita",
+ "sumber": {
+  "nama": "Sejarah Tingkatan 4 (KSSM)",
+  "penulis": "Ridzuan bin Hasan, Sharifah Afidah binti Syed Hamid, Muslimin bin Fadzil, Subramaniam a/l Raman",
+  "penerbit": "Dewan Bahasa dan Pustaka untuk Kementerian Pendidikan Malaysia",
+  "tahun": 2019,
+  "isbn": "978-983-49-2517-8",
+  "url": "https://ecentral.my/buku-teks-sejarah-tingkatan-4/"
+ },
+ "garisMasa": [
+  {
+   "nama": "Perang Dunia Pertama bermula",
+   "abad": "1914",
+   "bukti": [
+    {
+     "ms": 54,
+     "petikan": "28 Julai 1914"
+    }
+   ]
+  },
+  {
+   "nama": "Perjanjian Versailles",
+   "abad": "1919",
+   "bukti": [
+    {
+     "ms": 56,
+     "petikan": "pada 28 Jun 1919"
+    }
+   ]
+  },
+  {
+   "nama": "Jerman menyerang Poland",
+   "abad": "1939",
+   "bukti": [
+    {
+     "ms": 60,
+     "petikan": "Jerman menyerang Poland pada bulan September"
+    }
+   ]
+  },
+  {
+   "nama": "Jepun menyerang Tanah Melayu",
+   "abad": "8 Disember 1941",
+   "bukti": [
+    {
+     "ms": 68,
+     "petikan": "bermula di Tanah Melayu pada 8 Disember 1941"
+    }
+   ]
+  },
+  {
+   "nama": "Singapura ditawan",
+   "abad": "15 Februari 1942",
+   "bukti": [
+    {
+     "ms": 69,
+     "petikan": "15 Februari 1942"
+    }
+   ]
+  },
+  {
+   "nama": "Pemberontakan Jesselton",
+   "abad": "1943",
+   "bukti": [
+    {
+     "ms": 79,
+     "petikan": "Pada bulan Oktober 1943"
+    }
+   ]
+  },
+  {
+   "nama": "Pendaratan di Normandy",
+   "abad": "1944",
+   "bukti": [
+    {
+     "ms": 63,
+     "petikan": "pada Jun 1944"
+    }
+   ]
+  },
+  {
+   "nama": "Bom atom di Hiroshima dan Nagasaki",
+   "abad": "6 dan 9 Ogos 1945",
+   "bukti": [
+    {
+     "ms": 82,
+     "petikan": "6 Ogos 1945"
+    }
+   ]
+  },
+  {
+   "nama": "Pendudukan Jepun tamat",
+   "abad": "12 September 1945",
+   "bukti": [
+    {
+     "ms": 83,
+     "petikan": "15 Februari 1942 hingga 12 September 1945"
+    }
+   ]
+  }
+ ],
+ "tokoh": [
+  {
+   "nama": "Leftenan Adnan Saidi",
+   "peranan": "Perwira Rejimen Askar Melayu di Bukit Candu.",
+   "bukti": [
+    {
+     "ms": 74,
+     "petikan": "Melayu seperti Leftenan Adnan Saidi"
+    }
+   ]
+  },
+  {
+   "nama": "Tengku Mahmood Mahyiddeen",
+   "peranan": "Pemimpin pasukan Melayu Force 136, digelar “Harimau Malaya”.",
+   "bukti": [
+    {
+     "ms": 76,
+     "petikan": "Pemimpin pasukan Melayu Force 136"
+    }
+   ]
+  },
+  {
+   "nama": "Yeop Mahidin Mohamed Shariff",
+   "peranan": "Pemimpin Wataniah Pahang.",
+   "bukti": [
+    {
+     "ms": 77,
+     "petikan": "Pemimpin Wataniah Pahang"
+    }
+   ]
+  },
+  {
+   "nama": "Sybil Kathigasu",
+   "peranan": "Jururawat yang membantu gerila anti-Jepun di Perak.",
+   "bukti": [
+    {
+     "ms": 78,
+     "petikan": "membantu mangsa perang dan gerila anti-Jepun di Perak"
+    }
+   ]
+  },
+  {
+   "nama": "Gurchan Singh",
+   "peranan": "Menyebarkan risalah anti-Jepun dengan nama “Lion of Malaya”.",
+   "bukti": [
+    {
+     "ms": 78,
+     "petikan": "menggunakan nama samaran"
+    }
+   ]
+  },
+  {
+   "nama": "Albert Kwok",
+   "peranan": "Mengetuai Pemberontakan Jesselton.",
+   "bukti": [
+    {
+     "ms": 79,
+     "petikan": "yang diketuai oleh Albert Kwok"
+    }
+   ]
+  },
+  {
+   "nama": "Kiai Salleh",
+   "peranan": "Menubuhkan Tentera Selempang Merah.",
+   "bukti": [
+    {
+     "ms": 84,
+     "petikan": "Tentera Selempang Merah"
+    }
+   ]
+  },
+  {
+   "nama": "Dato’ Onn Jaafar",
+   "peranan": "Pegawai Daerah Batu Pahat yang mendamaikan pergaduhan kaum.",
+   "bukti": [
+    {
+     "ms": 85,
+     "petikan": "mengatur perundingan antara Kiai Salleh"
+    }
+   ]
+  }
+ ],
+ "nota": [
+  {
+   "sub": "3.1",
+   "tajuk": "Nasionalisme sebelum perang dunia",
+   "poin": [
+    {
+     "teks": "British mengawal idea Islah melalui Enakmen Undang-Undang Islam 1904 dan badan penyiasat.",
+     "bukti": [
+      {
+       "ms": 52,
+       "petikan": "Islam 1904 bagi memastikan sesiapa yang mencetak"
+      }
+     ]
+    },
+    {
+     "teks": "Penentangan Tok Janggut dipengaruhi perkembangan empayar Uthmaniyah.",
+     "bukti": [
+      {
+       "ms": 52,
+       "petikan": "penduduk di Pasir Puteh, Kelantan"
+      }
+     ]
+    },
+    {
+     "teks": "“Cerita Tekukur” menyampaikan mesej kemerdekaan secara berselindung.",
+     "bukti": [
+      {
+       "ms": 53,
+       "petikan": "disampaikan secara berselindung"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "3.2",
+   "tajuk": "Latar belakang perang dunia",
+   "poin": [
+    {
+     "teks": "Punca Perang Dunia Pertama: persaingan imperialis, pakatan ketenteraan dan krisis Balkan.",
+     "bukti": [
+      {
+       "ms": 54,
+       "petikan": "pembentukan pakatan ketenteraan"
+      }
+     ]
+    },
+    {
+     "teks": "Perjanjian Versailles menghukum Jerman dan menubuhkan Liga Bangsa-Bangsa.",
+     "bukti": [
+      {
+       "ms": 56,
+       "petikan": "penubuhan Liga Bangsa-Bangsa"
+      }
+     ]
+    },
+    {
+     "teks": "Kesan: pemerintahan beraja runtuh di Jerman, Austria-Hungary, Rusia dan Uthmaniyah.",
+     "bukti": [
+      {
+       "ms": 57,
+       "petikan": "beraja di Jerman, Austria-Hungary, Rusia dan empayar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "3.3",
+   "tajuk": "Perang Dunia Kedua di Eropah",
+   "poin": [
+    {
+     "teks": "Punca: fasisme dan nazisme, Perjanjian Versailles, kegagalan Liga Bangsa-Bangsa.",
+     "bukti": [
+      {
+       "ms": 58,
+       "petikan": "Perjanjian Versailles dan kegagalan Liga Bangsa-Bangsa"
+      }
+     ]
+    },
+    {
+     "teks": "Jerman menyerang Poland dengan strategi Blitzkrieg.",
+     "bukti": [
+      {
+       "ms": 60,
+       "petikan": "serangan Blitzkrieg bagi menakluki"
+      }
+     ]
+    },
+    {
+     "teks": "Jerman kalah di Stalingrad, kemudian Bersekutu mendarat di Normandy.",
+     "bukti": [
+      {
+       "ms": 62,
+       "petikan": "Rusia di Stalingrad pada bulan Januari 1943"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "3.4",
+   "tajuk": "Perang Dunia Kedua di Asia Pasifik",
+   "poin": [
+    {
+     "teks": "Jepun meluaskan kuasa untuk industri, pengaruh tentera dan orde baharu Asia.",
+     "bukti": [
+      {
+       "ms": 64,
+       "petikan": "keperluan perindustrian, pengaruh golongan tentera"
+      }
+     ]
+    },
+    {
+     "teks": "Sekatan ekonomi mendorong Jepun menguasai Asia Tenggara.",
+     "bukti": [
+      {
+       "ms": 65,
+       "petikan": "menghalang Jepun daripada memperoleh bahan mentah"
+      }
+     ]
+    },
+    {
+     "teks": "Perang bermula dengan serangan terhadap Tanah Melayu dan Pearl Harbour.",
+     "bukti": [
+      {
+       "ms": 66,
+       "petikan": "Harbour, Hawaii, iaitu pangkalan tentera laut"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "3.5",
+   "tajuk": "Faktor kedatangan Jepun",
+   "poin": [
+    {
+     "teks": "Bahan mentah: bijih timah, getah dan minyak di Miri.",
+     "bukti": [
+      {
+       "ms": 68,
+       "petikan": "mendapatkan sumber minyak, terutama di Miri"
+      }
+     ]
+    },
+    {
+     "teks": "Strategik: pangkalan Singapura dan laluan ke Sumatera serta Jawa.",
+     "bukti": [
+      {
+       "ms": 68,
+       "petikan": "membuka laluan penguasaan Jepun terhadap"
+      }
+     ]
+    },
+    {
+     "teks": "Propaganda “Asia untuk Orang Asia”.",
+     "bukti": [
+      {
+       "ms": 68,
+       "petikan": "Asia untuk Orang Asia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "3.6",
+   "tajuk": "Dasar pendudukan Jepun",
+   "poin": [
+    {
+     "teks": "Pentadbiran tentera, Kempeitai dan pembahagian wilayah.",
+     "bukti": [
+      {
+       "ms": 70,
+       "petikan": "Pasukan polis tentera yang ditubuhkan"
+      }
+     ]
+    },
+    {
+     "teks": "Ekonomi kawalan dan wang pokok pisang menyebabkan inflasi.",
+     "bukti": [
+      {
+       "ms": 71,
+       "petikan": "terlalu banyak wang tetapi kekurangan barangan"
+      }
+     ]
+    },
+    {
+     "teks": "Sosial: sekolah Jepun, bahasa Nippon Go dan catuan makanan.",
+     "bukti": [
+      {
+       "ms": 72,
+       "petikan": "Pengajaran bahasa Jepun (Nippon Go)"
+      }
+     ]
+    },
+    {
+     "teks": "Layanan berbeza mengikut kaum. Ramai buruh terkorban di Landasan Kereta Api Maut.",
+     "bukti": [
+      {
+       "ms": 73,
+       "petikan": "Landasan Kereta Api Maut adalah antara bukti"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "3.7",
+   "tajuk": "Perjuangan rakyat menentang Jepun",
+   "poin": [
+    {
+     "teks": "Rejimen Askar Melayu bertempur di Kelantan dan Singapura.",
+     "bukti": [
+      {
+       "ms": 74,
+       "petikan": "Dua batalion Rejimen Askar Melayu"
+      }
+     ]
+    },
+    {
+     "teks": "MPAJA ialah gerakan anti-Jepun terbesar di Tanah Melayu.",
+     "bukti": [
+      {
+       "ms": 75,
+       "petikan": "merupakan gerakan anti-Jepun yang terbesar di Tanah"
+      }
+     ]
+    },
+    {
+     "teks": "Force 136 bekerjasama dengan Askar Melayu Setia, Wataniah dan gerila Kedah.",
+     "bukti": [
+      {
+       "ms": 77,
+       "petikan": "gerila Melayu bekerjasama"
+      }
+     ]
+    },
+    {
+     "teks": "Sarawak: Operasi Semut. Sabah: Pemberontakan Jesselton.",
+     "bukti": [
+      {
+       "ms": 79,
+       "petikan": "Operasi Semut ialah siri operasi peninjauan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "3.8",
+   "tajuk": "Nasionalisme semasa pendudukan Jepun",
+   "poin": [
+    {
+     "teks": "Ahli KMM dibebaskan, tetapi KMM dibubarkan pada Jun 1942.",
+     "bukti": [
+      {
+       "ms": 80,
+       "petikan": "membubarkan KMM kerana tindakan pemimpinnya"
+      }
+     ]
+    },
+    {
+     "teks": "KRIS mahu merdeka bersama-sama dengan Indonesia.",
+     "bukti": [
+      {
+       "ms": 81,
+       "petikan": "mencapai kemerdekaan Tanah Melayu"
+      }
+     ]
+    },
+    {
+     "teks": "Peribumi Sarawak memperoleh pengalaman mentadbir.",
+     "bukti": [
+      {
+       "ms": 81,
+       "petikan": "menjadikan peribumi Sarawak lebih yakin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "3.9",
+   "tajuk": "Selepas kekalahan Jepun",
+   "poin": [
+    {
+     "teks": "Jepun menyerah kalah pada 15 Ogos 1945 selepas bom atom.",
+     "bukti": [
+      {
+       "ms": 82,
+       "petikan": "15 Ogos 1945"
+      }
+     ]
+    },
+    {
+     "teks": "Bintang Tiga menguasai Tanah Melayu lebih kurang 14 hari.",
+     "bukti": [
+      {
+       "ms": 84,
+       "petikan": "Selama lebih kurang 14 hari Tanah Melayu berada di bawah"
+      }
+     ]
+    },
+    {
+     "teks": "Orang Melayu bangkit. Dato’ Onn dan Raja-raja Melayu mengusahakan perdamaian.",
+     "bukti": [
+      {
+       "ms": 85,
+       "petikan": "Raja-raja Melayu berperanan penting"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soalan": [
+  {
+   "id": "t4b03-01",
+   "sub": "3.1",
+   "aras": "rendah",
+   "soalan": "Apakah undang-undang tahun 1904 yang membendung penyebaran idea gerakan Islam dari Timur Tengah?",
+   "pilihan": [
+    "Enakmen Undang-Undang Islam",
+    "Akta Hasutan",
+    "Ordinan Kawalan Barangan",
+    "Enakmen Tanah Simpanan"
+   ],
+   "jawapan": 0,
+   "huraian": "Sesiapa yang mencetak dan mengedarkan tulisan agama dan politik Islam tanpa izin sultan boleh dipenjarakan.",
+   "bukti": [
+    {
+     "ms": 52,
+     "petikan": "Islam 1904 bagi memastikan sesiapa yang mencetak"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-02",
+   "sub": "3.1",
+   "aras": "rendah",
+   "soalan": "Di manakah penentangan Tok Janggut berlaku?",
+   "pilihan": [
+    "Pasir Puteh, Kelantan",
+    "Pasir Salak, Perak",
+    "Naning, Melaka",
+    "Raub, Pahang"
+   ],
+   "jawapan": 0,
+   "huraian": "Penentangan ini mempertahankan agama Islam dan hak penduduk tempatan.",
+   "bukti": [
+    {
+     "ms": 52,
+     "petikan": "penduduk di Pasir Puteh, Kelantan"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-03",
+   "sub": "3.2",
+   "aras": "rendah",
+   "soalan": "Siapakah putera mahkota yang dibunuh sehingga mencetuskan Perang Dunia Pertama?",
+   "pilihan": [
+    "Archduke Ferdinand",
+    "Kaiser Wilhelm II",
+    "Tsar Nicholas II",
+    "Sultan Mehmed VI"
+   ],
+   "jawapan": 0,
+   "huraian": "Putera Mahkota Austria-Hungary dan isterinya, Sophie, dibunuh oleh seorang pemuda Serbia.",
+   "bukti": [
+    {
+     "ms": 54,
+     "petikan": "Ferdinand, Putera Mahkota Austria-Hungary"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-04",
+   "sub": "3.2",
+   "aras": "rendah",
+   "soalan": "Negara manakah yang menjadi anggota Pakatan Bertiga?",
+   "pilihan": [
+    "Britain, Perancis dan Rusia",
+    "Jerman, Itali dan Jepun",
+    "Austria-Hungary, Jerman dan Bulgaria",
+    "Amerika Syarikat, China dan Belanda"
+   ],
+   "jawapan": 0,
+   "huraian": "Jerman dan Austria-Hungary pula membentuk Kuasa Tengah.",
+   "bukti": [
+    {
+     "ms": 54,
+     "petikan": "Britain, Perancis dan Rusia"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-05",
+   "sub": "3.2",
+   "aras": "rendah",
+   "soalan": "Bilakah Perjanjian Versailles ditandatangani?",
+   "pilihan": [
+    "28 Jun 1919",
+    "28 Julai 1914",
+    "18 Januari 1919",
+    "3 September 1945"
+   ],
+   "jawapan": 0,
+   "huraian": "Perjanjian ini ditandatangani antara Pakatan Bertiga dengan Jerman.",
+   "bukti": [
+    {
+     "ms": 56,
+     "petikan": "pada 28 Jun 1919"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-06",
+   "sub": "3.2",
+   "aras": "rendah",
+   "soalan": "Apakah pertubuhan yang ditubuhkan melalui Perjanjian Versailles untuk keamanan dunia?",
+   "pilihan": [
+    "Liga Bangsa-Bangsa",
+    "Pertubuhan Bangsa-Bangsa Bersatu",
+    "Kuasa Bersekutu",
+    "Pakatan Tiga Negara"
+   ],
+   "jawapan": 0,
+   "huraian": "Pertubuhan ini juga bertujuan menggalakkan kerjasama antarabangsa.",
+   "bukti": [
+    {
+     "ms": 56,
+     "petikan": "penubuhan Liga Bangsa-Bangsa"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-07",
+   "sub": "3.3",
+   "aras": "rendah",
+   "soalan": "Siapakah pemimpin gerakan fasisme di Itali?",
+   "pilihan": [
+    "Benito Mussolini",
+    "Adolf Hitler",
+    "Joseph Stalin",
+    "Winston Churchill"
+   ],
+   "jawapan": 0,
+   "huraian": "Parti Fasis menguasai kerajaan Itali pada tahun 1922.",
+   "bukti": [
+    {
+     "ms": 58,
+     "petikan": "pimpinan Benito Mussolini"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-08",
+   "sub": "3.3",
+   "aras": "rendah",
+   "soalan": "Peristiwa manakah yang memulakan Perang Dunia Kedua di Eropah?",
+   "pilihan": [
+    "Jerman menyerang Poland",
+    "Itali menyerang Habsyah",
+    "Jepun menakluki Manchuria",
+    "Jerman menyerang Rusia"
+   ],
+   "jawapan": 0,
+   "huraian": "Selepas serangan pada September 1939, Britain dan Perancis mengisytiharkan perang terhadap Jerman.",
+   "bukti": [
+    {
+     "ms": 60,
+     "petikan": "Jerman menyerang Poland pada bulan September"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-09",
+   "sub": "3.3",
+   "aras": "rendah",
+   "soalan": "Apakah maksud Blitzkrieg?",
+   "pilihan": [
+    "Serangan kilat",
+    "Perang parit",
+    "Sekatan ekonomi",
+    "Gencatan senjata"
+   ],
+   "jawapan": 0,
+   "huraian": "Strategi ini menggabungkan pengeboman udara dengan serangan kereta kebal dan tentera bermotosikal.",
+   "bukti": [
+    {
+     "ms": 60,
+     "petikan": "Blitzkrieg bermaksud serangan kilat"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-10",
+   "sub": "3.3",
+   "aras": "rendah",
+   "soalan": "Apakah nama kod operasi pendaratan tentera Bersekutu di Normandy?",
+   "pilihan": [
+    "D-Day",
+    "Operasi Barbarossa",
+    "Operasi Zipper",
+    "Operasi Semut"
+   ],
+   "jawapan": 0,
+   "huraian": "Pendaratan berlaku pada Jun 1944.",
+   "bukti": [
+    {
+     "ms": 63,
+     "petikan": "D-Day"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-11",
+   "sub": "3.4",
+   "aras": "rendah",
+   "soalan": "Siapakah Perdana Menteri Jepun yang mengheret Jepun ke kancah perang pada tahun 1941?",
+   "pilihan": [
+    "Hideki Tojo",
+    "Tomoyuki Yamashita",
+    "Seishiro Itagaki",
+    "Hirohito"
+   ],
+   "jawapan": 0,
+   "huraian": "Jeneral Hideki Tojo menjadi Perdana Menteri pada Oktober 1941.",
+   "bukti": [
+    {
+     "ms": 64,
+     "petikan": "Pada Oktober 1941, Jeneral Hideki Tojo"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-12",
+   "sub": "3.4",
+   "aras": "rendah",
+   "soalan": "Apakah pangkalan tentera laut Amerika Syarikat yang diserang oleh Jepun?",
+   "pilihan": [
+    "Pearl Harbour",
+    "Pulau Hainan",
+    "Teluk Cam Ranh",
+    "Normandy"
+   ],
+   "jawapan": 0,
+   "huraian": "Serangan ini bertujuan melumpuhkan armada laut Amerika Syarikat.",
+   "bukti": [
+    {
+     "ms": 66,
+     "petikan": "Harbour, Hawaii, iaitu pangkalan tentera laut"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-13",
+   "sub": "3.5",
+   "aras": "rendah",
+   "soalan": "Bilakah serangan Jepun bermula di Tanah Melayu?",
+   "pilihan": [
+    "8 Disember 1941",
+    "16 Disember 1941",
+    "15 Februari 1942",
+    "15 Ogos 1945"
+   ],
+   "jawapan": 0,
+   "huraian": "Serangan terhadap Sarawak dan Sabah bermula pada 16 Disember 1941.",
+   "bukti": [
+    {
+     "ms": 68,
+     "petikan": "bermula di Tanah Melayu pada 8 Disember 1941"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-14",
+   "sub": "3.5",
+   "aras": "rendah",
+   "soalan": "Apakah nama dua kapal perang British yang ditenggelamkan di perairan Kuantan?",
+   "pilihan": [
+    "Repulse dan Prince of Wales",
+    "Kapunda dan Repulse",
+    "Victoria dan Prince of Wales",
+    "Albion dan Kapunda"
+   ],
+   "jawapan": 0,
+   "huraian": "Kedua-dua kapal itu dihantar untuk menyekat kemaraan Jepun.",
+   "bukti": [
+    {
+     "ms": 69,
+     "petikan": "Kapal Repulse dan Prince"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-15",
+   "sub": "3.6",
+   "aras": "rendah",
+   "soalan": "Apakah nama Singapura semasa pendudukan Jepun?",
+   "pilihan": [
+    "Syonan-to",
+    "Kita Boruneo",
+    "Malai Baru",
+    "Koa Kunrenjo"
+   ],
+   "jawapan": 0,
+   "huraian": "Syonan-to bermaksud Pulau Cahaya Selatan.",
+   "bukti": [
+    {
+     "ms": 70,
+     "petikan": "Syonan-to (Pulau Cahaya Selatan)"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-16",
+   "sub": "3.6",
+   "aras": "rendah",
+   "soalan": "Apakah pasukan polis tentera Jepun yang terkenal dengan kekejaman?",
+   "pilihan": [
+    "Kempeitai",
+    "Giyu Gun",
+    "Giyu Tai",
+    "Romusha"
+   ],
+   "jawapan": 0,
+   "huraian": "Kempeitai menyeksa dan membunuh sesiapa yang disyaki menentang Jepun.",
+   "bukti": [
+    {
+     "ms": 70,
+     "petikan": "Pasukan polis tentera yang ditubuhkan"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-17",
+   "sub": "3.6",
+   "aras": "rendah",
+   "soalan": "Apakah gelaran mata wang yang dikeluarkan oleh Jepun di negara kita?",
+   "pilihan": [
+    "Wang pokok pisang",
+    "Wang pokok kelapa",
+    "Wang syiling emas",
+    "Wang kertas Selat"
+   ],
+   "jawapan": 0,
+   "huraian": "Mata wang ini dicetak tanpa kawalan.",
+   "bukti": [
+    {
+     "ms": 71,
+     "petikan": "wang pokok pisang"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-18",
+   "sub": "3.7",
+   "aras": "rendah",
+   "soalan": "Siapakah perwira Rejimen Askar Melayu dalam pertempuran di Bukit Candu?",
+   "pilihan": [
+    "Leftenan Adnan Saidi",
+    "Kapten Ibrahim Ismail",
+    "Albert Kwok",
+    "Mejar Yeop Mahidin"
+   ],
+   "jawapan": 0,
+   "huraian": "Pertempuran di Singapura itu menampilkan keberanian Askar Melayu.",
+   "bukti": [
+    {
+     "ms": 74,
+     "petikan": "Melayu seperti Leftenan Adnan Saidi"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-19",
+   "sub": "3.7",
+   "aras": "rendah",
+   "soalan": "Siapakah pemimpin Wataniah Pahang?",
+   "pilihan": [
+    "Yeop Mahidin Mohamed Shariff",
+    "Tengku Mahmood Mahyiddeen",
+    "Lim Bo Seng",
+    "Datu Mustapha Datu Harun"
+   ],
+   "jawapan": 0,
+   "huraian": "Sultan Abu Bakar menjadi Pemerintah Kehormat pasukan ini.",
+   "bukti": [
+    {
+     "ms": 77,
+     "petikan": "Yeop Mahidin Mohamed Shariff"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-20",
+   "sub": "3.7",
+   "aras": "rendah",
+   "soalan": "Siapakah pemimpin Pemberontakan Jesselton?",
+   "pilihan": [
+    "Albert Kwok",
+    "Gurchan Singh",
+    "Kiai Salleh",
+    "Ibrahim Alla Ditta"
+   ],
+   "jawapan": 0,
+   "huraian": "Pemberontakan ini juga dikenali sebagai Double Tenth.",
+   "bukti": [
+    {
+     "ms": 79,
+     "petikan": "yang diketuai oleh Albert Kwok"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-21",
+   "sub": "3.8",
+   "aras": "rendah",
+   "soalan": "Siapakah yang mengetuai Giyu Gun?",
+   "pilihan": [
+    "Ibrahim Haji Yaakob",
+    "Onan Haji Siraj",
+    "Dr. Burhanuddin al-Helmi",
+    "Abang Haji Openg"
+   ],
+   "jawapan": 0,
+   "huraian": "Onan Haji Siraj pula mengetuai Giyu Tai.",
+   "bukti": [
+    {
+     "ms": 80,
+     "petikan": "Ibrahim Haji Yaakob mengetuai Giyu"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-22",
+   "sub": "3.9",
+   "aras": "rendah",
+   "soalan": "Siapakah yang menubuhkan Tentera Selempang Merah di Johor?",
+   "pilihan": [
+    "Kiai Salleh",
+    "Dato’ Onn Jaafar",
+    "Tuan Haji Bakri",
+    "Yeop Mahidin"
+   ],
+   "jawapan": 0,
+   "huraian": "Pasukan ini menentang Bintang Tiga.",
+   "bukti": [
+    {
+     "ms": 84,
+     "petikan": "Tentera Selempang Merah"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-23",
+   "sub": "3.1",
+   "aras": "sederhana",
+   "soalan": "Apakah maksud tersirat “sangkar emas” dalam “Cerita Tekukur”?",
+   "pilihan": [
+    "Kehilangan kemerdekaan negeri Melayu",
+    "Kekayaan pedagang Melayu",
+    "Kemajuan pendidikan Inggeris di bandar",
+    "Keindahan istana raja"
+   ],
+   "jawapan": 0,
+   "huraian": "Kisah haiwan digunakan kerana undang-undang British mengawal penerbitan akhbar.",
+   "bukti": [
+    {
+     "ms": 53,
+     "petikan": "yang kehilangan"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-24",
+   "sub": "3.2",
+   "aras": "sederhana",
+   "soalan": "Apakah faktor yang mencetuskan Perang Dunia Pertama?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Liga Bangsa-Bangsa hanya ditubuhkan selepas Perang Dunia Pertama.",
+   "bukti": [
+    {
+     "ms": 54,
+     "petikan": "pembentukan pakatan ketenteraan"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Persaingan kuasa imperialis",
+    "Pakatan ketenteraan",
+    "Kegagalan Liga Bangsa-Bangsa",
+    "Krisis rantau Balkan"
+   ]
+  },
+  {
+   "id": "t4b03-25",
+   "sub": "3.2",
+   "aras": "sederhana",
+   "soalan": "Apakah syarat yang dikenakan ke atas Jerman dalam Perjanjian Versailles?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Jerman juga bertanggungjawab terhadap kemusnahan akibat perang.",
+   "bukti": [
+    {
+     "ms": 56,
+     "petikan": "Mengehadkan saiz angkatan tentera"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Membayar pampasan",
+    "Mengehadkan saiz tentera",
+    "Menyerahkan tanah jajahan",
+    "Menyertai Kuasa Bersekutu"
+   ]
+  },
+  {
+   "id": "t4b03-26",
+   "sub": "3.3",
+   "aras": "sederhana",
+   "soalan": "Mengapakah Liga Bangsa-Bangsa dianggap gagal?",
+   "pilihan": [
+    "Tidak dapat menangani krisis pencerobohan",
+    "Terlalu banyak menjatuhkan hukuman",
+    "Menggalakkan penjajahan Jerman",
+    "Mengisytiharkan perang terhadap Itali"
+   ],
+   "jawapan": 0,
+   "huraian": "Liga ini juga gagal menguatkuasakan perjanjian pelucutan senjata.",
+   "bukti": [
+    {
+     "ms": 59,
+     "petikan": "menangani krisis pencerobohan"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-27",
+   "sub": "3.3",
+   "aras": "sederhana",
+   "soalan": "Mengapakah Operasi Barbarossa gagal?",
+   "pilihan": [
+    "Tentera Jerman kehabisan bekalan pada musim sejuk",
+    "Rusia menerima syarat damai Jerman",
+    "Itali berpaling tadah dan menyerang tentera Jerman",
+    "Hitler membatalkan serangan pada awalnya"
+   ],
+   "jawapan": 0,
+   "huraian": "Perang yang panjang menyebabkan peluru, minyak dan makanan kehabisan.",
+   "bukti": [
+    {
+     "ms": 62,
+     "petikan": "menyebabkan tentera Jerman kehabisan peluru, minyak dan"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-28",
+   "sub": "3.4",
+   "aras": "sederhana",
+   "soalan": "Apakah sebab Jepun melaksanakan dasar peluasan kuasa?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 2,
+   "huraian": "Jepun memerlukan bahan mentah dan pasaran, manakala golongan tentera menguasai politik.",
+   "bukti": [
+    {
+     "ms": 64,
+     "petikan": "keperluan perindustrian, pengaruh golongan tentera"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Keperluan perindustrian",
+    "Desakan Liga Bangsa-Bangsa",
+    "Pengaruh golongan tentera",
+    "Mewujudkan orde baharu Asia"
+   ]
+  },
+  {
+   "id": "t4b03-29",
+   "sub": "3.4",
+   "aras": "sederhana",
+   "soalan": "Mengapakah pihak Bersekutu mengenakan sekatan ekonomi terhadap Jepun?",
+   "pilihan": [
+    "Menghalang Jepun daripada memperoleh bahan mentah",
+    "Memaksa Jepun menyertai Liga Bangsa-Bangsa",
+    "Menggalakkan industri Jepun",
+    "Membantu Jepun menguasai Indochina"
+   ],
+   "jawapan": 0,
+   "huraian": "Bahan mentah itu diperlukan untuk industri dan operasi perang.",
+   "bukti": [
+    {
+     "ms": 65,
+     "petikan": "menghalang Jepun daripada memperoleh bahan mentah"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-30",
+   "sub": "3.5",
+   "aras": "sederhana",
+   "soalan": "Apakah kepentingan Singapura kepada Jepun?",
+   "pilihan": [
+    "Pangkalan laut British dan laluan ke Sumatera",
+    "Pengeluar utama petroleum dunia",
+    "Pusat pentadbiran Belanda di Kepulauan Melayu",
+    "Kawasan penanaman padi yang terbesar"
+   ],
+   "jawapan": 0,
+   "huraian": "Penguasaan Singapura membuka laluan kepada telaga minyak di Sumatera.",
+   "bukti": [
+    {
+     "ms": 68,
+     "petikan": "membuka laluan penguasaan Jepun terhadap"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-31",
+   "sub": "3.6",
+   "aras": "sederhana",
+   "soalan": "Negeri manakah yang diletakkan di bawah pentadbiran Thailand semasa pendudukan Jepun?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 3,
+   "huraian": "Negeri yang satu lagi ialah Terengganu.",
+   "bukti": [
+    {
+     "ms": 70,
+     "petikan": "Kedah, Kelantan dan Terengganu dipindahkan"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Pahang",
+    "Perlis",
+    "Kedah",
+    "Kelantan"
+   ]
+  },
+  {
+   "id": "t4b03-32",
+   "sub": "3.6",
+   "aras": "sederhana",
+   "soalan": "Mengapakah inflasi berlaku semasa pendudukan Jepun?",
+   "pilihan": [
+    "Wang terlalu banyak tetapi barangan berkurangan",
+    "Barangan terlalu banyak tetapi wang berkurangan",
+    "Mata wang British masih digunakan",
+    "Penduduk enggan berdagang"
+   ],
+   "jawapan": 0,
+   "huraian": "Mata wang Jepun dicetak tanpa kawalan.",
+   "bukti": [
+    {
+     "ms": 71,
+     "petikan": "terlalu banyak wang tetapi kekurangan barangan"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-33",
+   "sub": "3.7",
+   "aras": "sederhana",
+   "soalan": "Apakah aktiviti rahsia Force 136 dan gerila Melayu?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Aktiviti ini turut membuat persiapan untuk Operasi Zipper.",
+   "bukti": [
+    {
+     "ms": 77,
+     "petikan": "melakukan sabotaj, menyebarkan propaganda"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Mengumpulkan maklumat",
+    "Melakukan sabotaj",
+    "Mencetak mata wang Jepun",
+    "Menyebarkan propaganda"
+   ]
+  },
+  {
+   "id": "t4b03-34",
+   "sub": "3.8",
+   "aras": "sederhana",
+   "soalan": "Mengapakah KMM dibubarkan oleh Jepun pada bulan Jun 1942?",
+   "pilihan": [
+    "Pemimpinnya menuntut kemerdekaan",
+    "Pemimpinnya menyertai MPAJA",
+    "Anggotanya kembali menyokong British",
+    "Tempoh pendaftarannya tamat"
+   ],
+   "jawapan": 0,
+   "huraian": "Jepun tidak berniat memberikan kemerdekaan kepada Tanah Melayu.",
+   "bukti": [
+    {
+     "ms": 80,
+     "petikan": "membubarkan KMM kerana tindakan pemimpinnya"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-35",
+   "sub": "3.9",
+   "aras": "sederhana",
+   "soalan": "Mengapakah Bintang Tiga dapat menguasai Tanah Melayu selepas Jepun menyerah kalah?",
+   "pilihan": [
+    "Tentera British lewat mendarat semula",
+    "Raja-raja Melayu menjemput mereka",
+    "Tentera Jepun menyerahkan kuasa secara rasmi kepada mereka",
+    "Penduduk memilih mereka dalam pilihan raya"
+   ],
+   "jawapan": 0,
+   "huraian": "Kelewatan itu mewujudkan kekosongan kuasa politik.",
+   "bukti": [
+    {
+     "ms": 84,
+     "petikan": "menyebabkan wujud kekosongan kuasa politik"
+    }
+   ]
+  },
+  {
+   "id": "t4b03-36",
+   "sub": "3.1",
+   "aras": "tinggi",
+   "soalan": "Mengapakah penulis Melayu menggunakan watak haiwan dalam karya politik sebelum perang?",
+   "pilihan": [
+    "Mengelakkan tindakan undang-undang British",
+    "Menarik minat pembaca kanak-kanak",
+    "Mematuhi arahan kerajaan British",
+    "Mempromosikan kebudayaan dan haiwan dari luar"
+   ],
+   "jawapan": 0,
+   "huraian": "Mesej kemerdekaan disampaikan secara berselindung kerana kebebasan menulis dikawal.",
+   "bukti": [
+    {
+     "ms": 53,
+     "petikan": "disampaikan secara berselindung"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b03-37",
+   "sub": "3.2",
+   "aras": "tinggi",
+   "soalan": "Bagaimanakah Perjanjian Versailles menyumbang kepada Perang Dunia Kedua?",
+   "pilihan": [
+    "Jerman berasa dihina dan ingin memulihkan kuasanya",
+    "Jerman menjadi terlalu kaya",
+    "Semua negara Eropah berpuas hati",
+    "Liga Bangsa-Bangsa menjadi terlalu kuat dan agresif"
+   ],
+   "jawapan": 0,
+   "huraian": "Pampasan yang tinggi dan kehilangan wilayah menimbulkan ketidakpuasan yang dieksploitasi oleh Hitler.",
+   "bukti": [
+    {
+     "ms": 58,
+     "petikan": "menganggap Perjanjian Versailles tidak adil dan menjejaskan"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b03-38",
+   "sub": "3.3",
+   "aras": "tinggi",
+   "soalan": "Apakah pengajaran daripada kejayaan Kuasa Bersekutu di Normandy?",
+   "pilihan": [
+    "Kerjasama dan perancangan rapi membawa kejayaan",
+    "Kekuatan senjata sahaja sudah mencukupi untuk menang",
+    "Tipu daya tidak berkesan dalam perang",
+    "Setiap negara perlu berjuang sendirian"
+   ],
+   "jawapan": 0,
+   "huraian": "Pihak Bersekutu bekerjasama dan memperdayakan Jerman tentang lokasi pendaratan.",
+   "bukti": [
+    {
+     "ms": 62,
+     "petikan": "bekerjasama dan bermuafakat dalam menghadapi cabaran"
+    },
+    {
+     "ms": 63,
+     "petikan": "berjaya memperdayakan tentera Jerman"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b03-39",
+   "sub": "3.5",
+   "aras": "tinggi",
+   "soalan": "Mengapakah slogan “Asia untuk Orang Asia” dianggap sebagai propaganda?",
+   "pilihan": [
+    "Jepun sebenarnya mahu mengeksploitasi sumber Asia",
+    "Jepun memberikan kemerdekaan kepada semua negara Asia",
+    "Jepun menolak penggunaan slogan",
+    "Jepun bekerjasama dengan penjajah Barat"
+   ],
+   "jawapan": 0,
+   "huraian": "Slogan itu menonjolkan Jepun sebagai pembela, tetapi tujuan sebenar termasuk mendapatkan bahan mentah.",
+   "bukti": [
+    {
+     "ms": 68,
+     "petikan": "antipenjajah Barat dan menonjolkan imej Jepun sebagai pembela negara Asia"
+    },
+    {
+     "ms": 68,
+     "petikan": "Jepun ingin mengeksploitasi kekayaan bahan"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b03-40",
+   "sub": "3.6",
+   "aras": "tinggi",
+   "soalan": "Mengapakah layanan Jepun berbeza mengikut kaum?",
+   "pilihan": [
+    "Mengikut kepentingan politik dan perang Jepun",
+    "Mengikut undang-undang antarabangsa",
+    "Mengikut kehendak Raja-raja Melayu",
+    "Mengikut bilangan penduduk setiap negeri"
+   ],
+   "jawapan": 0,
+   "huraian": "Kerjasama orang Melayu dan India diperlukan, manakala orang Cina dimusuhi akibat Perang China-Jepun.",
+   "bukti": [
+    {
+     "ms": 73,
+     "petikan": "berdasarkan kepentingan"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b03-41",
+   "sub": "3.6",
+   "aras": "tinggi",
+   "soalan": "Penduduk menghasilkan tempe daripada biji getah semasa pendudukan Jepun. Apakah nilai yang ditunjukkan?",
+   "pilihan": [
+    "Kreatif dan berdikari",
+    "Boros dan leka",
+    "Bergantung kepada bantuan luar",
+    "Mementingkan kemewahan"
+   ],
+   "jawapan": 0,
+   "huraian": "Kekurangan makanan mendorong mereka menghasilkan ciptaan daripada bahan tempatan.",
+   "bukti": [
+    {
+     "ms": 72,
+     "petikan": "menghasilkan tempe daripada biji getah"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b03-42",
+   "sub": "3.7",
+   "aras": "tinggi",
+   "soalan": "Apakah yang dibuktikan oleh perjuangan Sybil Kathigasu, Gurchan Singh dan Leftenan Adnan?",
+   "pilihan": [
+    "Semua kaum berkorban untuk mempertahankan tanah air",
+    "Penentangan hanya dilakukan oleh tentera",
+    "Perjuangan dilakukan untuk mendapatkan ganjaran",
+    "Hanya satu kaum yang menentang Jepun"
+   ],
+   "jawapan": 0,
+   "huraian": "Penentangan terhadap Jepun melewati batas bangsa dan melibatkan orang perseorangan serta pasukan.",
+   "bukti": [
+    {
+     "ms": 79,
+     "petikan": "pendudukan Jepun melibatkan semua kaum di negara kita"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b03-43",
+   "sub": "3.8",
+   "aras": "tinggi",
+   "soalan": "Bagaimanakah kejayaan awal Jepun mempengaruhi semangat kemerdekaan penduduk?",
+   "pilihan": [
+    "Mereka sedar bahawa kuasa Barat boleh dikalahkan",
+    "Mereka semakin yakin akan perlindungan British",
+    "Mereka menolak perjuangan politik",
+    "Mereka mahu kekal di bawah penjajah"
+   ],
+   "jawapan": 0,
+   "huraian": "Kekalahan British menghapuskan tanggapan bahawa orang Eropah tidak boleh ditewaskan.",
+   "bukti": [
+    {
+     "ms": 80,
+     "petikan": "mampu mengalahkan orang Eropah"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b03-44",
+   "sub": "3.9",
+   "aras": "tinggi",
+   "soalan": "Apakah iktibar daripada usaha Dato’ Onn Jaafar di Batu Pahat?",
+   "pilihan": [
+    "Perundingan dapat menyelesaikan konflik kaum",
+    "Konflik perlu dibalas dengan kekerasan",
+    "Pemimpin tidak perlu campur tangan",
+    "Keamanan hanya tugas pihak luar"
+   ],
+   "jawapan": 0,
+   "huraian": "Beliau membawa kedua-dua pihak berunding, dan mereka bersetuju bekerjasama.",
+   "bukti": [
+    {
+     "ms": 85,
+     "petikan": "mengatur perundingan antara Kiai Salleh"
+    }
+   ],
+   "jenis": "tafsiran"
+  }
+ ],
+ "kertas2": [
+  {
+   "id": "t4b03-a1",
+   "bahagian": "A",
+   "tajuk": "Perang Dunia Pertama",
+   "sub": "3.2",
+   "soalan": [
+    {
+     "teks": "Nyatakan syarat Perjanjian Versailles ke atas Jerman.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Bertanggungjawab terhadap kemusnahan akibat perang",
+       "bukti": [
+        {
+         "ms": 56,
+         "petikan": "Bertanggungjawab terhadap kemusnahan akibat perang"
+        }
+       ]
+      },
+      {
+       "isi": "Membayar pampasan",
+       "bukti": [
+        {
+         "ms": 56,
+         "petikan": "Membayar pampasan kepada Pakatan Bertiga"
+        }
+       ]
+      },
+      {
+       "isi": "Mengehadkan saiz angkatan tentera",
+       "bukti": [
+        {
+         "ms": 56,
+         "petikan": "Mengehadkan saiz angkatan tentera"
+        }
+       ]
+      },
+      {
+       "isi": "Menyerahkan wilayah dan tanah jajahan",
+       "bukti": [
+        {
+         "ms": 56,
+         "petikan": "Menyerahkan wilayah dan tanah jajahan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan kesan Perang Dunia Pertama terhadap negara kita.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Raja-raja Melayu diminta menandatangani perisytiharan yang menyokong British",
+       "bukti": [
+        {
+         "ms": 57,
+         "petikan": "Melayu diminta menandatangani perisytiharan perang"
+        }
+       ]
+      },
+      {
+       "isi": "Undang-undang berkaitan dengan perang diluluskan",
+       "bukti": [
+        {
+         "ms": 57,
+         "petikan": "undang-undang yang berkaitan dengan"
+        }
+       ]
+      },
+      {
+       "isi": "Hasil bijih timah dan getah membiayai operasi British",
+       "bukti": [
+        {
+         "ms": 57,
+         "petikan": "Wang hasil bijih timah dan getah digunakan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Pada pendapat anda, bagaimanakah peperangan antara negara dapat dielakkan?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Mengadakan rundingan damai",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghormati sempadan negara lain",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mematuhi undang-undang antarabangsa",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengukuhkan peranan PBB",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menjalinkan hubungan diplomatik yang baik",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4b03-a2",
+   "bahagian": "A",
+   "tajuk": "Force 136",
+   "sub": "3.7",
+   "soalan": [
+    {
+     "teks": "Namakan pasukan gerila Melayu yang ditubuhkan dengan bantuan Force 136.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Askar Melayu Setia di Hulu Perak",
+       "bukti": [
+        {
+         "ms": 76,
+         "petikan": "Askar Melayu Setia"
+        }
+       ]
+      },
+      {
+       "isi": "Wataniah Pahang",
+       "bukti": [
+        {
+         "ms": 77,
+         "petikan": "Wataniah Pahang ditubuhkan"
+        }
+       ]
+      },
+      {
+       "isi": "Gerila Melayu Kedah",
+       "bukti": [
+        {
+         "ms": 77,
+         "petikan": "Melayu Kedah"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan aktiviti Force 136 dan gerila Melayu.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Mengumpulkan maklumat",
+       "bukti": [
+        {
+         "ms": 77,
+         "petikan": "mengumpulkan maklumat"
+        }
+       ]
+      },
+      {
+       "isi": "Melakukan sabotaj",
+       "bukti": [
+        {
+         "ms": 77,
+         "petikan": "melakukan sabotaj, menyebarkan propaganda"
+        }
+       ]
+      },
+      {
+       "isi": "Menyebarkan propaganda",
+       "bukti": [
+        {
+         "ms": 77,
+         "petikan": "melakukan sabotaj, menyebarkan propaganda"
+        }
+       ]
+      },
+      {
+       "isi": "Membuat persiapan untuk Operasi Zipper",
+       "bukti": [
+        {
+         "ms": 77,
+         "petikan": "membuat persiapan untuk British melancarkan Operasi"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Apakah nilai pejuang yang patut dicontohi oleh murid hari ini?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Berani mempertahankan kebenaran",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Cinta akan negara",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Bekerjasama tanpa mengira kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Tidak mudah berputus asa",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Bijak merancang strategi",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4b03-b1",
+   "bahagian": "B",
+   "tajuk": "Dasar pendudukan Jepun",
+   "sub": "3.6",
+   "soalan": [
+    {
+     "teks": "Huraikan dasar pendudukan Jepun di negara kita.",
+     "markah": 10,
+     "skema": [
+      {
+       "isi": "Pemerintahan tentera diperkenalkan",
+       "bukti": [
+        {
+         "ms": 70,
+         "petikan": "Jepun memperkenalkan pemerintahan tentera"
+        }
+       ]
+      },
+      {
+       "isi": "Singapura diasingkan dan dinamakan Syonan-to",
+       "bukti": [
+        {
+         "ms": 70,
+         "petikan": "Syonan-to (Pulau Cahaya Selatan)"
+        }
+       ]
+      },
+      {
+       "isi": "Empat negeri diletakkan di bawah Thailand",
+       "bukti": [
+        {
+         "ms": 70,
+         "petikan": "Kedah, Kelantan dan Terengganu dipindahkan"
+        }
+       ]
+      },
+      {
+       "isi": "Sarawak, Sabah dan Brunei digabungkan sebagai Kita Boruneo",
+       "bukti": [
+        {
+         "ms": 70,
+         "petikan": "sebagai Kita Boruneo"
+        }
+       ]
+      },
+      {
+       "isi": "Kempeitai menjaga kepentingan pentadbiran Jepun",
+       "bukti": [
+        {
+         "ms": 70,
+         "petikan": "Pasukan polis tentera yang ditubuhkan"
+        }
+       ]
+      },
+      {
+       "isi": "Raja diiktiraf sebagai ketua agama Islam dan adat Melayu",
+       "bukti": [
+        {
+         "ms": 71,
+         "petikan": "kedudukan Raja-raja Melayu sebagai ketua dalam hal ehwal"
+        }
+       ]
+      },
+      {
+       "isi": "Pemimpin tempatan diberi peluang kenaikan pangkat",
+       "bukti": [
+        {
+         "ms": 71,
+         "petikan": "kenaikan pangkat kepada pemimpin tempatan"
+        }
+       ]
+      },
+      {
+       "isi": "Sistem ekonomi kawalan dilaksanakan",
+       "bukti": [
+        {
+         "ms": 71,
+         "petikan": "melaksanakan sistem ekonomi"
+        }
+       ]
+      },
+      {
+       "isi": "Mata wang Jepun menggantikan mata wang British",
+       "bukti": [
+        {
+         "ms": 71,
+         "petikan": "Mata wang Jepun dicetak menggantikan"
+        }
+       ]
+      },
+      {
+       "isi": "Sekolah Inggeris dan Cina ditutup",
+       "bukti": [
+        {
+         "ms": 72,
+         "petikan": "Jepun bertindak menutup sekolah Inggeris"
+        }
+       ]
+      },
+      {
+       "isi": "Bahasa Jepun diajarkan secara meluas",
+       "bukti": [
+        {
+         "ms": 72,
+         "petikan": "Pengajaran bahasa Jepun (Nippon Go)"
+        }
+       ]
+      },
+      {
+       "isi": "Catuan makanan dikuatkuasakan",
+       "bukti": [
+        {
+         "ms": 72,
+         "petikan": "Catuan makanan dikuatkuasakan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Bagaimanakah masyarakat dapat menghadapi krisis kekurangan makanan pada hari ini?",
+     "markah": 10,
+     "skema": [
+      {
+       "isi": "Menanam sayur di rumah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengelakkan pembaziran makanan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Berjimat cermat",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Membantu keluarga yang susah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyertai kebun komuniti",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menggunakan teknologi pertanian moden",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyimpan bekalan secukupnya tanpa menyorok barang",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyokong petani tempatan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mencipta makanan alternatif",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Kerajaan mengawal harga barangan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Meningkatkan penyelidikan pertanian",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4b03-b2",
+   "bahagian": "B",
+   "tajuk": "Keadaan selepas Jepun menyerah kalah",
+   "sub": "3.9",
+   "soalan": [
+    {
+     "teks": "Terangkan tindakan Bintang Tiga selepas kekalahan Jepun.",
+     "markah": 5,
+     "skema": [
+      {
+       "isi": "Mengambil kesempatan daripada kekosongan kuasa",
+       "bukti": [
+        {
+         "ms": 84,
+         "petikan": "menyebabkan wujud kekosongan kuasa politik"
+        }
+       ]
+      },
+      {
+       "isi": "Menguasai bandar, balai polis dan pejabat kerajaan",
+       "bukti": [
+        {
+         "ms": 84,
+         "petikan": "menguasai bandar, balai polis dan pejabat pentadbiran kerajaan"
+        }
+       ]
+      },
+      {
+       "isi": "Menjalankan undang-undang sendiri",
+       "bukti": [
+        {
+         "ms": 84,
+         "petikan": "Bintang Tiga menjalankan undang-undang sendiri"
+        }
+       ]
+      },
+      {
+       "isi": "Menjatuhkan hukuman mati terhadap orang yang bekerjasama dengan Jepun",
+       "bukti": [
+        {
+         "ms": 84,
+         "petikan": "menjatuhkan hukuman mati terhadap sesiapa yang bekerjasama"
+        }
+       ]
+      },
+      {
+       "isi": "Menyeksa dan membunuh anggota polis, askar dan pegawai daerah",
+       "bukti": [
+        {
+         "ms": 84,
+         "petikan": "menyeksa dan membunuh anggota"
+        }
+       ]
+      },
+      {
+       "isi": "Mengganggu urusan keagamaan di surau dan masjid",
+       "bukti": [
+        {
+         "ms": 84,
+         "petikan": "Gangguan Bintang Tiga dalam urusan keagamaan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Jelaskan usaha memulihkan keamanan antara kaum.",
+     "markah": 5,
+     "skema": [
+      {
+       "isi": "Dato’ Onn dilantik menamatkan kekacauan di Batu Pahat",
+       "bukti": [
+        {
+         "ms": 85,
+         "petikan": "menamatkan kekacauan dan memulihkan keamanan di Batu Pahat"
+        }
+       ]
+      },
+      {
+       "isi": "Dato’ Onn mengatur perundingan antara Kiai Salleh dengan ketua Bintang Tiga",
+       "bukti": [
+        {
+         "ms": 85,
+         "petikan": "mengatur perundingan antara Kiai Salleh"
+        }
+       ]
+      },
+      {
+       "isi": "Kiai Salleh membebaskan orang Cina yang ditahan",
+       "bukti": [
+        {
+         "ms": 85,
+         "petikan": "Kiai Salleh membebaskan orang Cina yang ditahan"
+        }
+       ]
+      },
+      {
+       "isi": "Bintang Tiga menamatkan penguasaan Balai Polis Batu Pahat",
+       "bukti": [
+        {
+         "ms": 85,
+         "petikan": "menamatkan penguasaan mereka di Balai Polis"
+        }
+       ]
+      },
+      {
+       "isi": "Sultan Pahang berangkat ke Kuala Lipis untuk menasihati penduduk",
+       "bukti": [
+        {
+         "ms": 85,
+         "petikan": "berangkat ke Kuala Lipis untuk"
+        }
+       ]
+      },
+      {
+       "isi": "Sultan Perak melawat dan memantau beberapa daerah",
+       "bukti": [
+        {
+         "ms": 85,
+         "petikan": "mengadakan lawatan dan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Cadangkan langkah untuk mengekalkan keharmonian kaum di negara kita.",
+     "markah": 10,
+     "skema": [
+      {
+       "isi": "Mengadakan rumah terbuka semasa perayaan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengamalkan Rukun Negara",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyertai kejohanan sukan pelbagai kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Bergotong-royong di kawasan kejiranan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Belajar bahasa kaum lain",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menggunakan bahasa kebangsaan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghormati pantang larang kaum lain",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Tidak menyebarkan isu perkauman",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengagihkan kekayaan negara secara adil",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Berunding apabila berlaku salah faham",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menguatkuasakan undang-undang terhadap penghasut",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

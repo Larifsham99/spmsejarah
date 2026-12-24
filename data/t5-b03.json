@@ -1,0 +1,1811 @@
+{
+ "id": "t5-b03",
+ "tingkatan": 5,
+ "bab": 3,
+ "tajuk": "Raja Berperlembagaan dan Demokrasi Berparlimen",
+ "sumber": {
+  "nama": "Sejarah Tingkatan 5 (KSSM)",
+  "penulis": "Dr. Mohd bin Samsudin, Dr. Azharudin bin Mohamed Dali, Ridzuan bin Hasan, Ishak bin Saidoo",
+  "penerbit": "Dewan Bahasa dan Pustaka untuk Kementerian Pendidikan Malaysia",
+  "tahun": 2020,
+  "isbn": "978-983-49-2870-4",
+  "url": "https://ecentral.my/buku-teks-sejarah-tingkatan-5/"
+ },
+ "garisMasa": [
+  {
+   "nama": "Undang-Undang Tubuh Kerajaan Johor",
+   "abad": "1895",
+   "bukti": [
+    {
+     "ms": 39,
+     "petikan": "Undang-Undang Tubuh Kerajaan Johor 1895"
+    }
+   ]
+  },
+  {
+   "nama": "Durbar pertama",
+   "abad": "1897",
+   "bukti": [
+    {
+     "ms": 42,
+     "petikan": "Durbar dibentuk pada tahun 1897"
+    }
+   ]
+  },
+  {
+   "nama": "Undang-undang Kerajaan Terengganu",
+   "abad": "1911",
+   "bukti": [
+    {
+     "ms": 39,
+     "petikan": "Kerajaan Terengganu 1911"
+    }
+   ]
+  },
+  {
+   "nama": "Persidangan Raja-raja Melayu di Singapura",
+   "abad": "1943",
+   "bukti": [
+    {
+     "ms": 40,
+     "petikan": "bulan Januari 1943"
+    }
+   ]
+  },
+  {
+   "nama": "Malayan Union",
+   "abad": "1946",
+   "bukti": [
+    {
+     "ms": 40,
+     "petikan": "diperkenalkan pada tahun 1946"
+    }
+   ]
+  },
+  {
+   "nama": "Majlis Raja-Raja ditubuhkan",
+   "abad": "1948",
+   "bukti": [
+    {
+     "ms": 43,
+     "petikan": "Majlis Raja-Raja ditubuhkan secara rasmi pada tahun 1948"
+    }
+   ]
+  },
+  {
+   "nama": "Jawatan Yang di-Pertuan Agong",
+   "abad": "1957",
+   "bukti": [
+    {
+     "ms": 46,
+     "petikan": "Jawatan Yang di-Pertuan Agong diwujudkan selepas negara mencapai kemerdekaan"
+    }
+   ]
+  },
+  {
+   "nama": "Persidangan pertama Parlimen",
+   "abad": "1959",
+   "bukti": [
+    {
+     "ms": 52,
+     "petikan": "bulan September 1959"
+    }
+   ]
+  }
+ ],
+ "tokoh": [
+  {
+   "nama": "Tuanku Abdul Rahman ibni Almarhum Tuanku Muhammad",
+   "peranan": "Yang di-Pertuan Agong yang pertama.",
+   "bukti": [
+    {
+     "ms": 41,
+     "petikan": "Agong Pertama, Tuanku Abdul Rahman ibni"
+    }
+   ]
+  },
+  {
+   "nama": "Tunku Abdul Rahman Putra al-Haj",
+   "peranan": "Perdana Menteri Persekutuan Tanah Melayu dan ketua kabinet selepas merdeka.",
+   "bukti": [
+    {
+     "ms": 41,
+     "petikan": "mengangkat sumpah sebagai Perdana"
+    }
+   ]
+  },
+  {
+   "nama": "Sultan Muhammad II",
+   "peranan": "Membentuk Sistem Jemaah Menteri Kelantan pada abad ke-19.",
+   "bukti": [
+    {
+     "ms": 54,
+     "petikan": "Pada abad ke-19, Sultan Muhammad II"
+    }
+   ]
+  }
+ ],
+ "nota": [
+  {
+   "sub": "3.1",
+   "tajuk": "Latar belakang pemerintahan beraja dan Demokrasi Berparlimen",
+   "poin": [
+    {
+     "teks": "Kesultanan Melayu Melaka: raja berkuasa mutlak dan memerintah berdasarkan undang-undang.",
+     "bukti": [
+      {
+       "ms": 38,
+       "petikan": "pemerintah yang berkuasa mutlak"
+      }
+     ]
+    },
+    {
+     "teks": "Zaman British: raja kekal berdaulat walaupun menerima nasihat Residen atau Penasihat.",
+     "bukti": [
+      {
+       "ms": 39,
+       "petikan": "Sistem Residen di NNMB"
+      }
+     ]
+    },
+    {
+     "teks": "Zaman Jepun: raja diiktiraf dalam hal ehwal agama Islam.",
+     "bukti": [
+      {
+       "ms": 40,
+       "petikan": "diiktiraf sebagai ketua dalam hal ehwal agama Islam"
+      }
+     ]
+    },
+    {
+     "teks": "1948: kedaulatan raja dikembalikan selepas Malayan Union digantikan.",
+     "bukti": [
+      {
+       "ms": 40,
+       "petikan": "Kesepakatan Raja-raja Melayu menentang Malayan"
+      }
+     ]
+    },
+    {
+     "teks": "1957: jawatan Yang di-Pertuan Agong diwujudkan.",
+     "bukti": [
+      {
+       "ms": 41,
+       "petikan": "Jawatan Yang di-Pertuan Agong diwujudkan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "3.2",
+   "tajuk": "Institusi Majlis Raja-Raja",
+   "poin": [
+    {
+     "teks": "Bermula dengan Durbar NNMB pada tahun 1897.",
+     "bukti": [
+      {
+       "ms": 42,
+       "petikan": "Durbar dibentuk pada tahun 1897"
+      }
+     ]
+    },
+    {
+     "teks": "Majlis Sultan-Sultan Malayan Union tidak pernah diwujudkan.",
+     "bukti": [
+      {
+       "ms": 43,
+       "petikan": "diwujudkan dalam tempoh Malayan Union"
+      }
+     ]
+    },
+    {
+     "teks": "Majlis Raja-Raja rasmi pada tahun 1948.",
+     "bukti": [
+      {
+       "ms": 43,
+       "petikan": "Majlis Raja-Raja ditubuhkan secara rasmi pada tahun 1948"
+      }
+     ]
+    },
+    {
+     "teks": "Menjadi pengimbang dalam sistem demokrasi.",
+     "bukti": [
+      {
+       "ms": 45,
+       "petikan": "melaksanakan peranan sebagai pengimbang dalam"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "3.3",
+   "tajuk": "Yang di-Pertuan Agong dan Raja",
+   "poin": [
+    {
+     "teks": "Dipilih oleh Majlis Raja-Raja daripada raja di sembilan negeri.",
+     "bukti": [
+      {
+       "ms": 46,
+       "petikan": "dipilih dalam kalangan raja yang memerintah di sembilan buah negeri"
+      }
+     ]
+    },
+    {
+     "teks": "Ketua Utama Negara mengikut Perkara 32.",
+     "bukti": [
+      {
+       "ms": 47,
+       "petikan": "termaktub dalam Perkara 32"
+      }
+     ]
+    },
+    {
+     "teks": "Kuasa eksekutif, perundangan dan kehakiman.",
+     "bukti": [
+      {
+       "ms": 48,
+       "petikan": "meliputi kuasa eksekutif, perundangan dan kehakiman"
+      }
+     ]
+    },
+    {
+     "teks": "Kuasa pengampunan dan pengisytiharan darurat.",
+     "bukti": [
+      {
+       "ms": 49,
+       "petikan": "pengisytiharan darurat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "3.4",
+   "tajuk": "Amalan demokrasi dan pengasingan kuasa",
+   "poin": [
+    {
+     "teks": "Pilihan raya umum diadakan dalam tempoh lima tahun.",
+     "bukti": [
+      {
+       "ms": 50,
+       "petikan": "pilihan raya umum diadakan dalam tempoh lima tahun"
+      }
+     ]
+    },
+    {
+     "teks": "Kebebasan asasi dijamin tetapi tidak mutlak.",
+     "bukti": [
+      {
+       "ms": 51,
+       "petikan": "tidak bersifat mutlak"
+      }
+     ]
+    },
+    {
+     "teks": "Perundangan menggubal undang-undang (Parlimen, DUN).",
+     "bukti": [
+      {
+       "ms": 53,
+       "petikan": "Badan perundangan berfungsi menggubal undang-undang"
+      }
+     ]
+    },
+    {
+     "teks": "Eksekutif melaksanakan dasar (Jemaah Menteri).",
+     "bukti": [
+      {
+       "ms": 54,
+       "petikan": "badan pemerintah yang melaksanakan kuasa eksekutif"
+      }
+     ]
+    },
+    {
+     "teks": "Kehakiman mentafsir undang-undang dan mengadili pertikaian.",
+     "bukti": [
+      {
+       "ms": 55,
+       "petikan": "mengadili pertikaian antara pemerintah"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "3.5",
+   "tajuk": "Keunikan Demokrasi Berparlimen",
+   "poin": [
+    {
+     "teks": "Gabungan raja (tradisional) dan demokrasi (moden).",
+     "bukti": [
+      {
+       "ms": 56,
+       "petikan": "teradun antara unsur tradisional dengan moden"
+      }
+     ]
+    },
+    {
+     "teks": "Semak dan imbang: raja berkecuali dalam politik.",
+     "bukti": [
+      {
+       "ms": 56,
+       "petikan": "raja berkecuali dalam hal politik"
+      }
+     ]
+    },
+    {
+     "teks": "Kuasa budi bicara: melantik Perdana Menteri, tidak memperkenankan pembubaran Parlimen.",
+     "bukti": [
+      {
+       "ms": 57,
+       "petikan": "permintaan pembubaran Parlimen"
+      }
+     ]
+    },
+    {
+     "teks": "Kerjasama politik melalui perkongsian kuasa.",
+     "bukti": [
+      {
+       "ms": 57,
+       "petikan": "ansur, perundingan dan pengorbanan"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soalan": [
+  {
+   "id": "t5b03-01",
+   "sub": "3.1",
+   "aras": "rendah",
+   "soalan": "Apakah kedudukan raja dalam Kesultanan Melayu Melaka?",
+   "pilihan": [
+    "Pemerintah berkuasa mutlak",
+    "Penasihat kepada gabenor",
+    "Wakil yang dipilih rakyat",
+    "Ketua badan kehakiman sahaja"
+   ],
+   "jawapan": 0,
+   "huraian": "Semua kuasa pemerintahan, termasuk pentadbiran, perundangan dan kehakiman, terletak pada raja.",
+   "bukti": [
+    {
+     "ms": 38,
+     "petikan": "pemerintah yang berkuasa mutlak"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-02",
+   "sub": "3.1",
+   "aras": "rendah",
+   "soalan": "Bilakah Undang-Undang Tubuh Kerajaan Johor digubal?",
+   "pilihan": [
+    "1895",
+    "1911",
+    "1897",
+    "1948"
+   ],
+   "jawapan": 0,
+   "huraian": "Undang-undang Terengganu pula digubal pada tahun 1911.",
+   "bukti": [
+    {
+     "ms": 39,
+     "petikan": "Undang-Undang Tubuh Kerajaan Johor 1895"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-03",
+   "sub": "3.1",
+   "aras": "rendah",
+   "soalan": "Apakah sistem pentadbiran yang diperkenalkan oleh British di Negeri-negeri Melayu Bersekutu?",
+   "pilihan": [
+    "Sistem Residen",
+    "Sistem Penasihat",
+    "Sistem Gabenor",
+    "Sistem Kabinet"
+   ],
+   "jawapan": 0,
+   "huraian": "Sistem Penasihat diperkenalkan di Negeri-negeri Melayu Tidak Bersekutu.",
+   "bukti": [
+    {
+     "ms": 39,
+     "petikan": "Sistem Residen di NNMB"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-04",
+   "sub": "3.1",
+   "aras": "rendah",
+   "soalan": "Semasa pendudukan Jepun, Raja-raja Melayu diiktiraf sebagai ketua dalam hal apa?",
+   "pilihan": [
+    "Ehwal agama Islam",
+    "Ketenteraan",
+    "Hubungan luar",
+    "Perundangan negeri"
+   ],
+   "jawapan": 0,
+   "huraian": "Pengiktirafan itu diisytiharkan dalam persidangan di Singapura pada Januari 1943.",
+   "bukti": [
+    {
+     "ms": 40,
+     "petikan": "diiktiraf sebagai ketua dalam hal ehwal agama Islam"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-05",
+   "sub": "3.1",
+   "aras": "rendah",
+   "soalan": "Siapakah Yang di-Pertuan Agong yang pertama?",
+   "pilihan": [
+    "Tuanku Abdul Rahman ibni Almarhum Tuanku Muhammad",
+    "Sultan Hisamuddin Alam Shah ibni Almarhum Sultan Alaiddin Sulaiman Shah",
+    "Tuanku Syed Putra ibni Almarhum Syed Hassan Jamalullail",
+    "Sultan Ismail Nasiruddin Shah"
+   ],
+   "jawapan": 0,
+   "huraian": "Baginda berasal dari Negeri Sembilan.",
+   "bukti": [
+    {
+     "ms": 41,
+     "petikan": "Agong Pertama, Tuanku Abdul Rahman ibni"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-06",
+   "sub": "3.2",
+   "aras": "rendah",
+   "soalan": "Di manakah persidangan Durbar yang pertama diadakan?",
+   "pilihan": [
+    "Kuala Kangsar",
+    "Seremban",
+    "Pekan",
+    "Klang"
+   ],
+   "jawapan": 0,
+   "huraian": "Durbar pertama diadakan di Kuala Kangsar, Perak pada tahun 1897.",
+   "bukti": [
+    {
+     "ms": 42,
+     "petikan": "Persidangan Durbar pertama di Kuala Kangsar"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-07",
+   "sub": "3.2",
+   "aras": "rendah",
+   "soalan": "Siapakah yang mempengerusikan Durbar Negeri-negeri Melayu Bersekutu?",
+   "pilihan": [
+    "Pesuruhjaya Tinggi British",
+    "Sultan Perak",
+    "Residen Selangor",
+    "Gabenor Malayan Union"
+   ],
+   "jawapan": 0,
+   "huraian": "Ahlinya terdiri daripada Raja-raja Melayu, Residen British dan Setiausaha NNMB.",
+   "bukti": [
+    {
+     "ms": 42,
+     "petikan": "Pesuruhjaya Tinggi British"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-08",
+   "sub": "3.2",
+   "aras": "rendah",
+   "soalan": "Bilakah Majlis Raja-Raja ditubuhkan secara rasmi?",
+   "pilihan": [
+    "1948",
+    "1897",
+    "1946",
+    "1957"
+   ],
+   "jawapan": 0,
+   "huraian": "Majlis ini ditubuhkan apabila Persekutuan Tanah Melayu menggantikan Malayan Union.",
+   "bukti": [
+    {
+     "ms": 43,
+     "petikan": "Majlis Raja-Raja ditubuhkan secara rasmi pada tahun 1948"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-09",
+   "sub": "3.2",
+   "aras": "rendah",
+   "soalan": "Siapakah yang mempengerusikan Majlis Sultan-Sultan Malayan Union mengikut peruntukan 1946?",
+   "pilihan": [
+    "Gabenor Malayan Union",
+    "Raja England",
+    "Penyimpan Mohor Besar",
+    "Perdana Menteri"
+   ],
+   "jawapan": 0,
+   "huraian": "Majlis itu diperuntukkan tetapi tidak pernah diwujudkan.",
+   "bukti": [
+    {
+     "ms": 43,
+     "petikan": "Majlis Sultan-Sultan dipengerusikan oleh Gabenor Malayan"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-10",
+   "sub": "3.2",
+   "aras": "rendah",
+   "soalan": "Apakah yang melambangkan kekuasaan dan kedaulatan Raja-raja Melayu?",
+   "pilihan": [
+    "Mohor Besar Raja-Raja",
+    "Jata PBB",
+    "Cap Syarikat Hindia Timur",
+    "Surat watikah Residen"
+   ],
+   "jawapan": 0,
+   "huraian": "Mohor ini disimpan oleh Penyimpan Mohor Besar Raja-Raja.",
+   "bukti": [
+    {
+     "ms": 44,
+     "petikan": "Mohor Besar Raja-Raja melambangkan"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-11",
+   "sub": "3.3",
+   "aras": "rendah",
+   "soalan": "Perkara berapakah dalam Perlembagaan Persekutuan yang menetapkan Yang di-Pertuan Agong sebagai Ketua Utama Negara?",
+   "pilihan": [
+    "Perkara 32",
+    "Perkara 3",
+    "Perkara 152",
+    "Perkara 153"
+   ],
+   "jawapan": 0,
+   "huraian": "Perkara 32 terletak dalam Bahagian IV.",
+   "bukti": [
+    {
+     "ms": 47,
+     "petikan": "termaktub dalam Perkara 32"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-12",
+   "sub": "3.3",
+   "aras": "rendah",
+   "soalan": "Berapakah tempoh pemilihan Yang di-Pertuan Agong?",
+   "pilihan": [
+    "Lima tahun",
+    "Tiga tahun",
+    "Tujuh tahun",
+    "Sepuluh tahun"
+   ],
+   "jawapan": 0,
+   "huraian": "Baginda dipilih oleh Majlis Raja-Raja.",
+   "bukti": [
+    {
+     "ms": 47,
+     "petikan": "Raja bagi tempoh lima tahun"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-13",
+   "sub": "3.3",
+   "aras": "rendah",
+   "soalan": "Siapakah pemerintah tertinggi seluruh Angkatan Tentera Malaysia?",
+   "pilihan": [
+    "Yang di-Pertuan Agong",
+    "Perdana Menteri",
+    "Panglima Angkatan Tentera",
+    "Menteri Pertahanan"
+   ],
+   "jawapan": 0,
+   "huraian": "Baginda dibantu oleh Majlis Angkatan Tentera.",
+   "bukti": [
+    {
+     "ms": 48,
+     "petikan": "pemerintah tertinggi seluruh Angkatan Tentera"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-14",
+   "sub": "3.3",
+   "aras": "rendah",
+   "soalan": "Siapakah Ketua Agama Islam di Melaka, Pulau Pinang, Sarawak dan Sabah?",
+   "pilihan": [
+    "Yang di-Pertuan Agong",
+    "Yang di-Pertua Negeri",
+    "Ketua Menteri",
+    "Mufti Wilayah"
+   ],
+   "jawapan": 0,
+   "huraian": "Baginda juga Ketua Agama Islam di Wilayah Persekutuan dan negeri baginda sendiri.",
+   "bukti": [
+    {
+     "ms": 49,
+     "petikan": "Persekutuan, Melaka, Pulau Pinang, Sarawak"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-15",
+   "sub": "3.4",
+   "aras": "rendah",
+   "soalan": "Apakah tiga komponen Parlimen Malaysia?",
+   "pilihan": [
+    "Yang di-Pertuan Agong, Dewan Rakyat dan Dewan Negara",
+    "Perdana Menteri, Jemaah Menteri dan Dewan Rakyat",
+    "Majlis Raja-Raja, Dewan Negara dan DUN",
+    "Ketua Hakim Negara, Dewan Rakyat dan Dewan Negara"
+   ],
+   "jawapan": 0,
+   "huraian": "Parlimen ialah badan perundangan tertinggi di Malaysia.",
+   "bukti": [
+    {
+     "ms": 53,
+     "petikan": "iaitu Yang di-Pertuan Agong, Dewan Rakyat dan Dewan Negara"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-16",
+   "sub": "3.4",
+   "aras": "rendah",
+   "soalan": "Siapakah yang mengetuai badan kehakiman di Malaysia?",
+   "pilihan": [
+    "Ketua Hakim Negara",
+    "Peguam Negara",
+    "Speaker Dewan Rakyat",
+    "Menteri Undang-undang"
+   ],
+   "jawapan": 0,
+   "huraian": "Kuasa badan kehakiman dilaksanakan oleh mahkamah.",
+   "bukti": [
+    {
+     "ms": 55,
+     "petikan": "Badan kehakiman diketuai oleh Ketua"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-17",
+   "sub": "3.4",
+   "aras": "rendah",
+   "soalan": "Apakah badan eksekutif di peringkat Kerajaan Persekutuan?",
+   "pilihan": [
+    "Jemaah Menteri",
+    "Parlimen",
+    "Mahkamah Atasan",
+    "Majlis Raja-Raja"
+   ],
+   "jawapan": 0,
+   "huraian": "Di peringkat negeri, badan eksekutifnya ialah Majlis Mesyuarat Kerajaan Negeri.",
+   "bukti": [
+    {
+     "ms": 54,
+     "petikan": "Persekutuan ialah Jemaah Menteri manakala"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-18",
+   "sub": "3.4",
+   "aras": "rendah",
+   "soalan": "Apakah badan perundangan di peringkat Kerajaan Negeri?",
+   "pilihan": [
+    "Dewan Undangan Negeri",
+    "Dewan Negara",
+    "Majlis Mesyuarat Kerajaan Negeri",
+    "Mahkamah Syariah"
+   ],
+   "jawapan": 0,
+   "huraian": "DUN menggubal undang-undang bagi negeri masing-masing.",
+   "bukti": [
+    {
+     "ms": 53,
+     "petikan": "ialah Dewan Undangan Negeri (DUN)"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-19",
+   "sub": "3.5",
+   "aras": "rendah",
+   "soalan": "Demokrasi Berparlimen di Malaysia berdasarkan model yang mana?",
+   "pilihan": [
+    "Westminster",
+    "Republik Perancis",
+    "Pemerintahan Meiji",
+    "Liga Bangsa-Bangsa"
+   ],
+   "jawapan": 0,
+   "huraian": "Model Westminster dari England ialah unsur moden dalam pentadbiran negara.",
+   "bukti": [
+    {
+     "ms": 56,
+     "petikan": "model Westminster England"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-20",
+   "sub": "3.5",
+   "aras": "rendah",
+   "soalan": "Pada tahun manakah Parti Perikatan menukar nama kepada Barisan Nasional?",
+   "pilihan": [
+    "1974",
+    "1954",
+    "1962",
+    "1990"
+   ],
+   "jawapan": 0,
+   "huraian": "Perikatan dibentuk pada tahun 1954.",
+   "bukti": [
+    {
+     "ms": 57,
+     "petikan": "Parti Perikatan menukar nama"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-21",
+   "sub": "3.1",
+   "aras": "sederhana",
+   "soalan": "Mengapakah Undang-Undang Tubuh Kerajaan Johor 1895 dan Terengganu 1911 digubal?",
+   "pilihan": [
+    "Menghalang peluasan pengaruh British",
+    "Mewujudkan jawatan Residen",
+    "Menyertai pentadbiran Malayan Union",
+    "Mengurangkan kuasa pembesar"
+   ],
+   "jawapan": 0,
+   "huraian": "Raja, pembesar dan rakyat berusaha mengekalkan kedaulatan negeri.",
+   "bukti": [
+    {
+     "ms": 39,
+     "petikan": "menghalang peluasan"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-22",
+   "sub": "3.1",
+   "aras": "sederhana",
+   "soalan": "Mengapakah Malayan Union digantikan dengan Persekutuan Tanah Melayu 1948?",
+   "pilihan": [
+    "Ditentang oleh Raja-raja dan orang Melayu",
+    "Dibantah oleh kerajaan Jepun",
+    "Tempoh pentadbirannya telah tamat",
+    "Diarahkan oleh Pertubuhan Bangsa-Bangsa Bersatu"
+   ],
+   "jawapan": 0,
+   "huraian": "Kesepakatan Raja-raja Melayu mendapat sokongan orang Melayu.",
+   "bukti": [
+    {
+     "ms": 40,
+     "petikan": "Kesepakatan Raja-raja Melayu menentang Malayan"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-23",
+   "sub": "3.2",
+   "aras": "sederhana",
+   "soalan": "Negeri manakah yang terlibat dalam Durbar NNMB?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 3,
+   "huraian": "Negeri keempat ialah Negeri Sembilan. Kedah bukan negeri dalam NNMB.",
+   "bukti": [
+    {
+     "ms": 42,
+     "petikan": "Pahang dan Negeri Sembilan untuk membincangkan"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Kedah",
+    "Perak",
+    "Selangor",
+    "Pahang"
+   ]
+  },
+  {
+   "id": "t5b03-24",
+   "sub": "3.2",
+   "aras": "sederhana",
+   "soalan": "Apakah fungsi Majlis Raja-Raja?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Pilihan raya dijalankan oleh Suruhanjaya Pilihan Raya.",
+   "bukti": [
+    {
+     "ms": 44,
+     "petikan": "Memilih Yang di-Pertuan"
+    },
+    {
+     "ms": 44,
+     "petikan": "Menjadi Lembaga"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Memilih Yang di-Pertuan Agong",
+    "Menjadi Lembaga Pengampunan bagi kes tertentu",
+    "Menjalankan pilihan raya umum",
+    "Memperkenankan pindaan perlembagaan bagi perkara tertentu"
+   ]
+  },
+  {
+   "id": "t5b03-25",
+   "sub": "3.2",
+   "aras": "sederhana",
+   "soalan": "Dalam mesyuarat manakah Yang di-Pertua Negeri tidak turut serta?",
+   "pilihan": [
+    "Pemilihan Yang di-Pertuan Agong",
+    "Perbincangan dasar negara",
+    "Pelantikan Ketua Audit Negara",
+    "Perubahan sempadan negeri"
+   ],
+   "jawapan": 0,
+   "huraian": "Yang di-Pertua Negeri ialah ahli Majlis Raja-Raja tetapi tidak menyertai mesyuarat khas tentang institusi beraja.",
+   "bukti": [
+    {
+     "ms": 44,
+     "petikan": "tidak turut serta dalam mesyuarat khas melibatkan institusi beraja"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-26",
+   "sub": "3.3",
+   "aras": "sederhana",
+   "soalan": "Apakah kuasa Yang di-Pertuan Agong yang berkaitan dengan Parlimen?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 2,
+   "huraian": "Perbahasan bajet dilakukan oleh ahli Parlimen.",
+   "bukti": [
+    {
+     "ms": 49,
+     "petikan": "memanggil Parlimen bersidang"
+    },
+    {
+     "ms": 49,
+     "petikan": "membubarkan Parlimen"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Memanggil Parlimen bersidang",
+    "Membahaskan bajet negara",
+    "Memberhentikan Parlimen",
+    "Membubarkan Parlimen"
+   ]
+  },
+  {
+   "id": "t5b03-27",
+   "sub": "3.3",
+   "aras": "sederhana",
+   "soalan": "Apakah syarat seseorang boleh dilantik oleh Yang di-Pertuan Agong sebagai Perdana Menteri?",
+   "pilihan": [
+    "Mendapat kepercayaan sebilangan besar ahli Dewan Rakyat",
+    "Pernah berkhidmat sebagai Ketua Hakim Negara Malaysia",
+    "Dicadangkan oleh Dewan Undangan Negeri",
+    "Menjadi ahli Majlis Raja-Raja"
+   ],
+   "jawapan": 0,
+   "huraian": "Calon itu mestilah Ahli Dewan Rakyat dan pelantikan dibuat atas budi bicara baginda.",
+   "bukti": [
+    {
+     "ms": 48,
+     "petikan": "budi bicara baginda mendapat kepercayaan sebilangan besar ahli Dewan"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-28",
+   "sub": "3.4",
+   "aras": "sederhana",
+   "soalan": "Apakah kebebasan asasi yang dijamin oleh Perlembagaan Persekutuan?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Hak berkenaan dengan pendidikan juga dijamin. Semua kebebasan ini tertakluk pada undang-undang.",
+   "bukti": [
+    {
+     "ms": 51,
+     "petikan": "kebebasan diri, kebebasan beragama"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Kebebasan diri",
+    "Kebebasan beragama",
+    "Kebebasan daripada undang-undang",
+    "Kebebasan bersuara"
+   ]
+  },
+  {
+   "id": "t5b03-29",
+   "sub": "3.4",
+   "aras": "sederhana",
+   "soalan": "Apakah tujuan sekatan terhadap kebebasan asasi?",
+   "pilihan": [
+    "Menjamin ketenteraman dan kesejahteraan awam",
+    "Menghapuskan hak rakyat",
+    "Membatalkan pilihan raya",
+    "Mengurangkan bilangan persatuan dan parti politik"
+   ],
+   "jawapan": 0,
+   "huraian": "Kebebasan asasi tidak bersifat mutlak dalam masyarakat demokratik.",
+   "bukti": [
+    {
+     "ms": 51,
+     "petikan": "bertujuan memastikan ketenteraman dan kesejahteraan"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-30",
+   "sub": "3.4",
+   "aras": "sederhana",
+   "soalan": "Apakah tindakan menteri yang tidak bersetuju dengan dasar kerajaan?",
+   "pilihan": [
+    "Meletakkan jawatan sebagai ahli Jemaah Menteri",
+    "Membubarkan Parlimen",
+    "Melantik Perdana Menteri baharu",
+    "Membawa pertikaian itu ke Mahkamah Tentera"
+   ],
+   "jawapan": 0,
+   "huraian": "Ini berkait dengan prinsip tanggungjawab bersama Jemaah Menteri.",
+   "bukti": [
+    {
+     "ms": 54,
+     "petikan": "meletakkan jawatan sebagai ahli Jemaah Menteri"
+    }
+   ]
+  },
+  {
+   "id": "t5b03-31",
+   "sub": "3.5",
+   "aras": "sederhana",
+   "soalan": "Apakah aspek keunikan Demokrasi Berparlimen di negara kita?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Aspek yang keempat ialah kerjasama politik antara kaum.",
+   "bukti": [
+    {
+     "ms": 56,
+     "petikan": "moden, mekanisme semak dan imbang, kuasa budi bicara raja serta kerjasama politik"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Gabungan unsur tradisional dan moden",
+    "Mekanisme semak dan imbang",
+    "Kuasa budi bicara raja",
+    "Pemerintahan oleh satu kaum"
+   ]
+  },
+  {
+   "id": "t5b03-32",
+   "sub": "3.5",
+   "aras": "sederhana",
+   "soalan": "Apakah prinsip yang mendasari kerjasama politik di Malaysia?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Prinsip ini memastikan suara setiap kaum diwakili.",
+   "bukti": [
+    {
+     "ms": 57,
+     "petikan": "ansur, perundingan dan pengorbanan"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Tolak ansur",
+    "Perundingan",
+    "Pengorbanan",
+    "Penguasaan mutlak"
+   ]
+  },
+  {
+   "id": "t5b03-33",
+   "sub": "3.1",
+   "aras": "tinggi",
+   "soalan": "Mengapakah pemerintahan beraja masih kekal walaupun berlaku penjajahan?",
+   "pilihan": [
+    "Raja-raja bijak berdiplomasi dan disokong rakyat",
+    "Penjajah menyerahkan semua kuasa kepada raja",
+    "Raja-raja memerintah dari luar negara",
+    "Rakyat tidak mengetahui kehadiran penjajah"
+   ],
+   "jawapan": 0,
+   "huraian": "Diplomasi dan perjanjian mengekalkan kedaulatan raja. Sokongan rakyat pula terbukti semasa penentangan Malayan Union.",
+   "bukti": [
+    {
+     "ms": 39,
+     "petikan": "diplomasi Raja-raja Melayu membolehkan"
+    },
+    {
+     "ms": 40,
+     "petikan": "dengan sokongan orang Melayu"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b03-34",
+   "sub": "3.2",
+   "aras": "tinggi",
+   "soalan": "Mengapakah Majlis Raja-Raja dianggap sebagai pengimbang dalam sistem demokrasi?",
+   "pilihan": [
+    "Dirundingi dalam pelantikan penting dan hal dasar negara",
+    "Menggantikan peranan Parlimen dalam menggubal undang-undang",
+    "Memilih semua ahli Dewan Rakyat",
+    "Mengetuai semua kementerian"
+   ],
+   "jawapan": 0,
+   "huraian": "Peranan ini memastikan keputusan penting tidak dibuat oleh satu pihak sahaja.",
+   "bukti": [
+    {
+     "ms": 45,
+     "petikan": "melaksanakan peranan sebagai pengimbang dalam"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b03-35",
+   "sub": "3.3",
+   "aras": "tinggi",
+   "soalan": "Mengapakah institusi beraja dianggap sebagai lambang perpaduan?",
+   "pilihan": [
+    "Raja menaungi rakyat tanpa mengira kaum dan politik",
+    "Raja mewakili satu parti politik",
+    "Raja dipilih oleh satu kaum sahaja",
+    "Raja menentukan agama dan parti politik setiap rakyat"
+   ],
+   "jawapan": 0,
+   "huraian": "Kedudukan raja yang berkecuali membolehkan semua rakyat bernaung di bawah institusi yang sama.",
+   "bukti": [
+    {
+     "ms": 47,
+     "petikan": "melangkaui semua agama, bangsa, budaya"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b03-36",
+   "sub": "3.4",
+   "aras": "tinggi",
+   "soalan": "Apakah yang mungkin berlaku jika kuasa pemerintahan dipegang oleh satu badan sahaja?",
+   "pilihan": [
+    "Kuasa mudah disalahgunakan",
+    "Keadilan lebih terjamin",
+    "Semakan menjadi lebih ketat",
+    "Rakyat mempunyai lebih banyak hak"
+   ],
+   "jawapan": 0,
+   "huraian": "Pengasingan kuasa membentuk semak dan imbang supaya kuasa tidak dikuasai oleh seseorang atau sesebuah institusi.",
+   "bukti": [
+    {
+     "ms": 55,
+     "petikan": "tidak dikuasai oleh seseorang atau sesebuah institusi"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b03-37",
+   "sub": "3.4",
+   "aras": "tinggi",
+   "soalan": "Mengapakah hakim mesti bebas daripada pengaruh politik?",
+   "pilihan": [
+    "Supaya keputusan mahkamah adil kepada semua",
+    "Supaya hakim dapat menggubal undang-undang",
+    "Supaya hakim boleh menyertai pilihan raya",
+    "Supaya mahkamah tidak perlu mengikut perlembagaan"
+   ],
+   "jawapan": 0,
+   "huraian": "Kebebasan hakim menjamin integriti badan kehakiman sebagai institusi keadilan.",
+   "bukti": [
+    {
+     "ms": 55,
+     "petikan": "Hakim mestilah bebas daripada pengaruh politik"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b03-38",
+   "sub": "3.4",
+   "aras": "tinggi",
+   "soalan": "Apakah sikap yang wajar bagi warganegara yang layak mengundi?",
+   "pilihan": [
+    "Menilai calon dan manifesto sebelum mengundi",
+    "Mengundi mengikut desakan rakan",
+    "Tidak mengundi kerana satu undi tidak penting",
+    "Menjual undi kepada parti yang kaya"
+   ],
+   "jawapan": 0,
+   "huraian": "Kempen membolehkan rakyat mengenali calon dan memahami manifesto. Undi menentukan pemimpin negara.",
+   "bukti": [
+    {
+     "ms": 50,
+     "petikan": "memahami manifesto parti yang"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b03-39",
+   "sub": "3.5",
+   "aras": "tinggi",
+   "soalan": "Bagaimanakah raja dapat meredakan konflik dalam sistem demokrasi?",
+   "pilihan": [
+    "Bertindak sebagai pihak yang berkecuali",
+    "Menyertai parti politik yang terbesar",
+    "Membatalkan semua undang-undang",
+    "Menghapuskan parti politik"
+   ],
+   "jawapan": 0,
+   "huraian": "Kuasa pengimbang raja dapat meredakan pertikaian parti politik dan perselisihan antara kaum.",
+   "bukti": [
+    {
+     "ms": 56,
+     "petikan": "raja berkecuali dalam hal politik"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b03-40",
+   "sub": "3.5",
+   "aras": "tinggi",
+   "soalan": "Mengapakah perkongsian kuasa penting di negara berbilang kaum?",
+   "pilihan": [
+    "Kepentingan setiap kaum mendapat perhatian",
+    "Satu kaum dapat menguasai kerajaan sepenuhnya",
+    "Pilihan raya tidak lagi diperlukan",
+    "Perundingan dapat dielakkan"
+   ],
+   "jawapan": 0,
+   "huraian": "Kerjasama politik memastikan suara setiap kaum diwakili dalam pemerintahan.",
+   "bukti": [
+    {
+     "ms": 57,
+     "petikan": "memastikan suara setiap kaum diwakili"
+    }
+   ],
+   "jenis": "tafsiran"
+  }
+ ],
+ "kertas2": [
+  {
+   "id": "t5b03-a1",
+   "bahagian": "A",
+   "tajuk": "Majlis Raja-Raja",
+   "sub": "3.2",
+   "soalan": [
+    {
+     "teks": "Nyatakan ahli Durbar NNMB.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Raja-raja Melayu Perak, Selangor, Negeri Sembilan dan Pahang",
+       "bukti": [
+        {
+         "ms": 42,
+         "petikan": "Raja-raja Melayu (Perak"
+        }
+       ]
+      },
+      {
+       "isi": "Residen British di NNMB",
+       "bukti": [
+        {
+         "ms": 42,
+         "petikan": "Residen British di NNMB"
+        }
+       ]
+      },
+      {
+       "isi": "Setiausaha NNMB",
+       "bukti": [
+        {
+         "ms": 42,
+         "petikan": "Setiausaha NNMB"
+        }
+       ]
+      },
+      {
+       "isi": "Pesuruhjaya Tinggi British sebagai pengerusi",
+       "bukti": [
+        {
+         "ms": 42,
+         "petikan": "Pesuruhjaya Tinggi British"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan fungsi Majlis Raja-Raja dalam Perlembagaan Persekutuan.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Memilih Yang di-Pertuan Agong dan timbalannya",
+       "bukti": [
+        {
+         "ms": 44,
+         "petikan": "Memilih Yang di-Pertuan"
+        }
+       ]
+      },
+      {
+       "isi": "Menjadi Lembaga Pengampunan bagi kes tertentu",
+       "bukti": [
+        {
+         "ms": 44,
+         "petikan": "Menjadi Lembaga"
+        }
+       ]
+      },
+      {
+       "isi": "Memperkenankan pindaan perlembagaan bagi perkara tertentu",
+       "bukti": [
+        {
+         "ms": 44,
+         "petikan": "Memperkenankan pindaan"
+        }
+       ]
+      },
+      {
+       "isi": "Memberikan nasihat tentang pelantikan jawatan tertentu",
+       "bukti": [
+        {
+         "ms": 45,
+         "petikan": "Memberikan nasihat berkaitan"
+        }
+       ]
+      },
+      {
+       "isi": "Menjadi rujukan tentang kedudukan istimewa dan kepentingan sah kaum lain",
+       "bukti": [
+        {
+         "ms": 45,
+         "petikan": "Menjadi rujukan dalam perubahan dasar"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Pada pendapat anda, mengapakah kita perlu berbangga dengan Majlis Raja-Raja?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Institusi yang unik di dunia",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Melambangkan kedaulatan negara",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Memelihara warisan bangsa",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menjadi pengimbang kuasa kerajaan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menjaga kepentingan semua kaum",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b03-a2",
+   "bahagian": "A",
+   "tajuk": "Kebebasan asasi",
+   "sub": "3.4",
+   "soalan": [
+    {
+     "teks": "Nyatakan kebebasan asasi dalam Perlembagaan Persekutuan.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Kebebasan diri",
+       "bukti": [
+        {
+         "ms": 51,
+         "petikan": "kebebasan diri, kebebasan beragama"
+        }
+       ]
+      },
+      {
+       "isi": "Kebebasan beragama",
+       "bukti": [
+        {
+         "ms": 51,
+         "petikan": "kebebasan diri, kebebasan beragama"
+        }
+       ]
+      },
+      {
+       "isi": "Hak berkenaan dengan pendidikan",
+       "bukti": [
+        {
+         "ms": 51,
+         "petikan": "hak berkenaan dengan pendidikan"
+        }
+       ]
+      },
+      {
+       "isi": "Kebebasan bersuara, berhimpun dan berpersatuan",
+       "bukti": [
+        {
+         "ms": 51,
+         "petikan": "kebebasan bersuara, berhimpun dan berpersatuan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan peranan badan kehakiman.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Mentafsirkan dan melaksanakan undang-undang",
+       "bukti": [
+        {
+         "ms": 55,
+         "petikan": "bertanggungjawab mentafsirkan dan melaksanakan"
+        }
+       ]
+      },
+      {
+       "isi": "Mempertahankan Perlembagaan Persekutuan",
+       "bukti": [
+        {
+         "ms": 55,
+         "petikan": "mempertahankan Perlembagaan Persekutuan"
+        }
+       ]
+      },
+      {
+       "isi": "Mengadili pertikaian antara pemerintah dengan rakyat",
+       "bukti": [
+        {
+         "ms": 55,
+         "petikan": "mengadili pertikaian antara pemerintah"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Bagaimanakah kebebasan bersuara dapat diamalkan dengan bertanggungjawab?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Memastikan fakta benar sebelum berkongsi",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menggunakan bahasa yang sopan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Tidak menyentuh isu sensitif kaum dan agama",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mematuhi undang-undang",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghormati pendapat orang lain",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b03-b1",
+   "bahagian": "B",
+   "tajuk": "Kuasa Yang di-Pertuan Agong",
+   "sub": "3.3",
+   "soalan": [
+    {
+     "teks": "Huraikan kuasa eksekutif Yang di-Pertuan Agong.",
+     "markah": 6,
+     "skema": [
+      {
+       "isi": "Bertindak mengikut nasihat Jemaah Menteri",
+       "bukti": [
+        {
+         "ms": 48,
+         "petikan": "bertindak mengikut nasihat Jemaah Menteri"
+        }
+       ]
+      },
+      {
+       "isi": "Melantik Perdana Menteri",
+       "bukti": [
+        {
+         "ms": 48,
+         "petikan": "Melantik Perdana Menteri dan Jemaah Menteri"
+        }
+       ]
+      },
+      {
+       "isi": "Melantik menteri dengan nasihat Perdana Menteri",
+       "bukti": [
+        {
+         "ms": 48,
+         "petikan": "Baginda dengan nasihat Perdana Menteri melantik"
+        }
+       ]
+      },
+      {
+       "isi": "Melantik Peguam Negara, Panglima Angkatan Tentera dan Ketua Audit Negara",
+       "bukti": [
+        {
+         "ms": 48,
+         "petikan": "melantik Peguam Negara, Panglima Angkatan"
+        }
+       ]
+      },
+      {
+       "isi": "Menjadi pemerintah tertinggi Angkatan Tentera",
+       "bukti": [
+        {
+         "ms": 48,
+         "petikan": "pemerintah tertinggi seluruh Angkatan Tentera"
+        }
+       ]
+      },
+      {
+       "isi": "Melantik diplomat Malaysia ke luar negara",
+       "bukti": [
+        {
+         "ms": 48,
+         "petikan": "melantik diplomat Malaysia ke luar negara"
+        }
+       ]
+      },
+      {
+       "isi": "Menerima menghadap diplomat asing",
+       "bukti": [
+        {
+         "ms": 48,
+         "petikan": "menerima menghadap diplomat asing"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Jelaskan kuasa Yang di-Pertuan Agong dalam bidang yang lain.",
+     "markah": 6,
+     "skema": [
+      {
+       "isi": "Memperkenankan Rang Undang-Undang",
+       "bukti": [
+        {
+         "ms": 49,
+         "petikan": "Yang di-Pertuan Agong memperkenankan"
+        }
+       ]
+      },
+      {
+       "isi": "Memanggil Parlimen bersidang",
+       "bukti": [
+        {
+         "ms": 49,
+         "petikan": "memanggil Parlimen bersidang"
+        }
+       ]
+      },
+      {
+       "isi": "Memberhentikan dan membubarkan Parlimen",
+       "bukti": [
+        {
+         "ms": 49,
+         "petikan": "membubarkan Parlimen"
+        }
+       ]
+      },
+      {
+       "isi": "Melantik hakim Mahkamah Atasan",
+       "bukti": [
+        {
+         "ms": 49,
+         "petikan": "Yang di-Pertuan Agong melantik"
+        }
+       ]
+      },
+      {
+       "isi": "Menjadi Ketua Agama Islam di Wilayah Persekutuan dan negeri tertentu",
+       "bukti": [
+        {
+         "ms": 49,
+         "petikan": "Persekutuan, Melaka, Pulau Pinang, Sarawak"
+        }
+       ]
+      },
+      {
+       "isi": "Membuat pengisytiharan darurat",
+       "bukti": [
+        {
+         "ms": 49,
+         "petikan": "pengisytiharan darurat"
+        }
+       ]
+      },
+      {
+       "isi": "Melindungi kedudukan istimewa dan kepentingan sah kaum lain",
+       "bukti": [
+        {
+         "ms": 49,
+         "petikan": "kepentingan sah kaum lain di Malaysia"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Bagaimanakah murid dapat menzahirkan kesetiaan kepada raja dan negara?",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Menghayati prinsip Rukun Negara",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Berdiri tegak semasa lagu Negaraku",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyambut hari keputeraan raja",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mematuhi undang-undang",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Tidak menghina institusi raja di media sosial",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menjaga perpaduan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mempelajari sejarah institusi raja",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Belajar bersungguh-sungguh",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyertai badan beruniform",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b03-b2",
+   "bahagian": "B",
+   "tajuk": "Pengasingan kuasa",
+   "sub": "3.4",
+   "soalan": [
+    {
+     "teks": "Huraikan peranan badan perundangan dan badan eksekutif.",
+     "markah": 10,
+     "skema": [
+      {
+       "isi": "Badan perundangan menggubal undang-undang",
+       "bukti": [
+        {
+         "ms": 53,
+         "petikan": "Badan perundangan berfungsi menggubal undang-undang"
+        }
+       ]
+      },
+      {
+       "isi": "Parlimen ialah badan perundangan tertinggi",
+       "bukti": [
+        {
+         "ms": 53,
+         "petikan": "Parlimen ialah badan perundangan tertinggi di Malaysia"
+        }
+       ]
+      },
+      {
+       "isi": "Parlimen meminda undang-undang Persekutuan",
+       "bukti": [
+        {
+         "ms": 53,
+         "petikan": "pindaan undang-undang Persekutuan sedia ada"
+        }
+       ]
+      },
+      {
+       "isi": "Parlimen meluluskan perbelanjaan kerajaan",
+       "bukti": [
+        {
+         "ms": 53,
+         "petikan": "meluluskan perbelanjaan"
+        }
+       ]
+      },
+      {
+       "isi": "Dewan Negara membahaskan rang undang-undang dengan lebih teliti",
+       "bukti": [
+        {
+         "ms": 53,
+         "petikan": "Membahaskan rang undang-undang yang diluluskan"
+        }
+       ]
+      },
+      {
+       "isi": "Ahli Dewan Rakyat dipilih melalui pilihan raya",
+       "bukti": [
+        {
+         "ms": 53,
+         "petikan": "Dewan yang ahlinya dipilih oleh rakyat"
+        }
+       ]
+      },
+      {
+       "isi": "DUN menggubal undang-undang negeri",
+       "bukti": [
+        {
+         "ms": 53,
+         "petikan": "DUN berfungsi untuk menggubal undang-undang"
+        }
+       ]
+      },
+      {
+       "isi": "Jemaah Menteri menggubal dasar dan melaksanakan pembangunan",
+       "bukti": [
+        {
+         "ms": 54,
+         "petikan": "menggubal dasar negara dan melaksanakan pembangunan"
+        }
+       ]
+      },
+      {
+       "isi": "Perdana Menteri mengetuai Jemaah Menteri",
+       "bukti": [
+        {
+         "ms": 54,
+         "petikan": "Perdana Menteri mengetuai Jemaah Menteri"
+        }
+       ]
+      },
+      {
+       "isi": "Menteri mengetuai kementerian",
+       "bukti": [
+        {
+         "ms": 54,
+         "petikan": "Menteri mengetuai kementerian"
+        }
+       ]
+      },
+      {
+       "isi": "Jemaah Menteri memegang tanggungjawab bersama kepada Parlimen",
+       "bukti": [
+        {
+         "ms": 54,
+         "petikan": "prinsip tanggungjawab bersama secara kolektif"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Apakah kepentingan pengasingan kuasa dan pilihan raya kepada rakyat?",
+     "markah": 10,
+     "skema": [
+      {
+       "isi": "Mengelakkan penyalahgunaan kuasa",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mewujudkan semakan antara badan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menjamin keadilan di mahkamah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Rakyat dapat memilih pemimpin",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Kerajaan lebih bertanggungjawab",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Hak rakyat dilindungi",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Dasar yang lemah dapat dibaiki",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Pemimpin yang gagal boleh ditukar secara aman",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Negara menjadi stabil",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Kepercayaan rakyat meningkat",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Pelabur lebih yakin kepada negara",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
