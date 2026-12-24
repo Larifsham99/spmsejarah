@@ -5,7 +5,22 @@ import { semakStruktur, semakBukti } from '../tools/semak.mjs';
 
 const bab = () => JSON.parse(readFileSync(new URL('../data/t4-b01.json', import.meta.url)));
 
-test('Bab 1 lulus semakan struktur', () => assert.deepEqual(semakStruktur(bab()), []));
+const baca = f => JSON.parse(readFileSync(new URL('../' + f, import.meta.url)));
+const sedia = baca('data/bab.json').tingkatan.flatMap(t => t.bab.filter(b => b.fail));
+const semua = sedia.map(b => baca('data/' + b.fail));
+
+test('setiap bab yang sedia lulus semakan struktur', () => semua.forEach((d, i) => {
+  assert.deepEqual(semakStruktur(d), []);
+  assert.deepEqual([d.id, d.tajuk], [sedia[i].id, sedia[i].tajuk]);
+}));
+test('id soalan unik merentas semua bab', () => {
+  const id = semua.flatMap(d => [...d.soalan, ...d.kertas2].map(q => q.id));
+  assert.equal(new Set(id).size, id.length);
+});
+test('setiap bab yang sedia disimpan untuk kegunaan luar talian', () => {
+  const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
+  sedia.forEach(b => assert.ok(sw.includes(`'data/${b.fail}'`), b.fail));
+});
 test('mengesan id berulang, jawapan luar julat, pilihan sama dan markah skema kurang', () => {
   const d = bab();
   d.soalan[1].id = d.soalan[0].id;

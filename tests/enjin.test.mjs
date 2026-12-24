@@ -87,3 +87,9 @@ test('storan menolak jenis nilai yang salah', () => {
   const s = bukaStoran(() => ({ getItem: () => 'null', setItem() {}, removeItem() {} }));
   assert.deepEqual(s.baca('kemajuan', {}), {});
 });
+test('pencapaian boleh dikumpul mengikut kunci lain supaya 2.1 T4 dan 2.1 T5 tidak bercampur', () => {
+  const dua = [q('a', 'rendah', { sub: '2.1', bab: 't4-b02' }), q('b', 'rendah', { sub: '2.1', bab: 't5-b02' })];
+  const k = e.catatJawapan({}, 'a', true, 0);
+  const p = e.pencapaian(k, dua, x => x.bab);
+  assert.deepEqual([p['t4-b02'].peratus, p['t5-b02'].peratus], [100, null]);
+});

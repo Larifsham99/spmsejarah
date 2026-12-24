@@ -1,6 +1,7 @@
 // Semak kandungan bab.
 //   node tools/semak.mjs                      struktur sahaja
-//   node tools/semak.mjs --buku buku.pdf      juga buktikan setiap petikan ada pada halamannya (perlu pdftotext)
+//   node tools/semak.mjs --t4 buku4.pdf --t5 buku5-jilid1.pdf
+//                                             juga buktikan setiap petikan ada pada halamannya (perlu pdftotext)
 import { readFileSync, readdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -48,25 +49,29 @@ export function semakBukti(d, halaman) {
   return { jumlah: semua.length, salah };
 }
 
-function bukaBuku(fail) {
+// Beza antara nombor muka surat bercetak dengan indeks halaman PDF, bagi salinan yang disemak.
+const ANJAKAN = { 4: 7, 5: 9 };
+function bukaBuku(fail, tingkatan) {
   // Dua susunan teks, kerana kotak tepi boleh memecahkan ayat dalam salah satunya.
   const baca = mod => execFileSync('pdftotext', [mod, fail, '-'], { maxBuffer: 1 << 28 }).toString().split('\f');
-  const a = baca('-layout'), b = baca('-raw');
-  // Muka surat 2 dicetak pada halaman PDF ke-10 dalam edisi 2019.
-  return ms => `${a[ms + 7]}\n@@\n${b[ms + 7]}`;
+  const a = baca('-layout'), b = baca('-raw'), n = ANJAKAN[tingkatan];
+  return ms => `${a[ms + n]}\n@@\n${b[ms + n]}`;
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const i = process.argv.indexOf('--buku');
-  const halaman = i > 0 ? bukaBuku(process.argv[i + 1]) : null;
+  const buku = {};
+  for (const t of [4, 5]) {
+    const i = process.argv.indexOf(`--t${t}`);
+    if (i > 0) buku[t] = bukaBuku(process.argv[i + 1], t);
+  }
   const dir = new URL('../data/', import.meta.url);
   let gagal = 0;
-  for (const f of readdirSync(dir).filter(f => /^t4-b\d+\.json$/.test(f))) {
+  for (const f of readdirSync(dir).filter(f => /^t[45]-b\d+\.json$/.test(f))) {
     const d = JSON.parse(readFileSync(new URL(f, dir)));
     const r = semakStruktur(d);
-    let nota = 'bukti tidak disemak (guna --buku)';
-    if (halaman) {
-      const b = semakBukti(d, halaman);
+    let nota = 'bukti tidak disemak (beri --t4 atau --t5)';
+    if (buku[d.tingkatan]) {
+      const b = semakBukti(d, buku[d.tingkatan]);
       r.push(...b.salah);
       nota = `${b.jumlah - b.salah.length}/${b.jumlah} petikan bukti ditemui`;
     }

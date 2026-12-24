@@ -11,7 +11,7 @@ const pelayan = createServer(async (q, r) => {
   try { const d = await readFile(new URL(f, akar)); r.writeHead(200, { 'content-type': JENIS[f.split('.').pop()] }); r.end(d); } catch { r.writeHead(404); r.end(); }
 }).listen(0);
 const asas = `http://localhost:${pelayan.address().port}/`;
-const bank = JSON.parse(await readFile(new URL('data/t4-b01.json', akar))).soalan;
+const bank = (await Promise.all(['t4-b01', 't4-b02', 't5-b02'].map(async f => JSON.parse(await readFile(new URL(`data/${f}.json`, akar))).soalan))).flat();
 const pelayar = await chromium.launch();
 const buka = async (pilihan = {}) => {
   const k = await pelayar.newContext({ viewport: { width: 390, height: 844 }, ...pilihan });
@@ -84,6 +84,25 @@ try {
       for (let i = 0; i < 5; i++) await p.locator('[data-skema="0"]').nth(i).check();
       assert.equal(await p.textContent('#jumlah'), '3/10');
       await foto(p, 'kertas2');
+      assert.deepEqual(p.ralat, []);
+    }),
+    uji('tukar bab dikekalkan dan mengubah nota, latihan serta Kertas 2', async () => {
+      const p = await buka();
+      await p.selectOption('#bab', 't5-b02');
+      assert.match(await p.locator('.cap').getAttribute('aria-label'), /daripada 40/);
+      await p.goto(asas + '#nota'); await p.waitForSelector('.nota');
+      assert.equal(await p.textContent('h1'), 'Perlembagaan Persekutuan');
+      await p.reload(); await p.waitForSelector('.nota');
+      assert.equal(await p.inputValue('#bab'), 't5-b02');
+      await p.goto(asas + '#latih'); await p.click('text=Pindaan 1963 dan 1965');
+      assert.equal(await p.textContent('#kira'), '8 soalan');
+      await p.click('text=Mula latih tubi'); await jawab(p, true);
+      assert.match(await p.textContent('.huraian'), /Tingkatan 5 Bab 2/);
+      await p.click('text=Tamatkan'); await p.click('text=Pilih latihan lain');
+      await p.click('text=Campur semua bab'); await p.locator('.pilih label', { hasText: /^Semua$/ }).last().click();
+      assert.equal(await p.textContent('#kira'), '128 soalan');
+      await p.goto(asas + '#kertas2'); await p.waitForSelector('[data-id=t5b02-a1]');
+      await foto(p, 'pilih-bab');
       assert.deepEqual(p.ralat, []);
     }),
     uji('luar talian', async () => {

@@ -1,0 +1,1999 @@
+{
+ "id": "t4-b02",
+ "tingkatan": 4,
+ "bab": 2,
+ "tajuk": "Kebangkitan Nasionalisme",
+ "sumber": {
+  "nama": "Sejarah Tingkatan 4 (KSSM)",
+  "penulis": "Ridzuan bin Hasan, Sharifah Afidah binti Syed Hamid, Muslimin bin Fadzil, Subramaniam a/l Raman",
+  "penerbit": "Dewan Bahasa dan Pustaka untuk Kementerian Pendidikan Malaysia",
+  "tahun": 2019,
+  "isbn": "978-983-49-2517-8",
+  "url": "https://ecentral.my/buku-teks-sejarah-tingkatan-4/"
+ },
+ "garisMasa": [
+  {
+   "nama": "Revolusi Keagungan",
+   "abad": "1688",
+   "bukti": [
+    {
+     "ms": 24,
+     "petikan": "Revolusi Keagungan (1688)"
+    }
+   ]
+  },
+  {
+   "nama": "Revolusi Amerika",
+   "abad": "1776",
+   "bukti": [
+    {
+     "ms": 25,
+     "petikan": "Revolusi Amerika (1776)"
+    }
+   ]
+  },
+  {
+   "nama": "Revolusi Perancis",
+   "abad": "1789",
+   "bukti": [
+    {
+     "ms": 25,
+     "petikan": "Revolusi Perancis (1789)"
+    }
+   ]
+  },
+  {
+   "nama": "Dahagi India",
+   "abad": "1857",
+   "bukti": [
+    {
+     "ms": 26,
+     "petikan": "Dahagi India 1857"
+    }
+   ]
+  },
+  {
+   "nama": "Akhbar Al-Imam",
+   "abad": "1906",
+   "bukti": [
+    {
+     "ms": 36,
+     "petikan": "pada 23 Julai 1906"
+    }
+   ]
+  },
+  {
+   "nama": "Penubuhan SITC",
+   "abad": "1922",
+   "bukti": [
+    {
+     "ms": 37,
+     "petikan": "(SITC) yang ditubuhkan pada tahun 1922"
+    }
+   ]
+  },
+  {
+   "nama": "Penubuhan KMS",
+   "abad": "1926",
+   "bukti": [
+    {
+     "ms": 40,
+     "petikan": "ditubuhkan pada tahun 1926"
+    }
+   ]
+  },
+  {
+   "nama": "Sumpah Pemuda",
+   "abad": "1928",
+   "bukti": [
+    {
+     "ms": 30,
+     "petikan": "Pada tahun 1928, Kongres Pemuda Indonesia"
+    }
+   ]
+  },
+  {
+   "nama": "PASPAM",
+   "abad": "1934",
+   "bukti": [
+    {
+     "ms": 40,
+     "petikan": "PASPAM yang bermula di Pulau Pinang pada tahun 1934"
+    }
+   ]
+  },
+  {
+   "nama": "KMM didaftarkan",
+   "abad": "1938",
+   "bukti": [
+    {
+     "ms": 40,
+     "petikan": "KMM seterusnya didaftarkan pada tahun 1938"
+    }
+   ]
+  }
+ ],
+ "tokoh": [
+  {
+   "nama": "Jose Rizal",
+   "peranan": "Memimpin Gerakan Propaganda dan menubuhkan Liga Filipina.",
+   "bukti": [
+    {
+     "ms": 28,
+     "petikan": "Jose Rizal menubuhkan Liga Filipina"
+    }
+   ]
+  },
+  {
+   "nama": "Mahatma Gandhi",
+   "peranan": "Menggerakkan nasionalisme India melalui satyagraha.",
+   "bukti": [
+    {
+     "ms": 26,
+     "petikan": "Mahatma Gandhi yang menjadikan satyagraha sebagai pegangan"
+    }
+   ]
+  },
+  {
+   "nama": "Dr. Sun Yat Sen",
+   "peranan": "Mengemukakan Tiga Prinsip Rakyat.",
+   "bukti": [
+    {
+     "ms": 26,
+     "petikan": "Dr. Sun Yat Sen. Beliau mengemukakan Tiga"
+    }
+   ]
+  },
+  {
+   "nama": "Za‘ba",
+   "peranan": "Ketua Penterjemah Pejabat Karang Mengarang di SITC.",
+   "bukti": [
+    {
+     "ms": 37,
+     "petikan": "Pejabat Karang Mengarang dengan Ketua Penterjemahnya"
+    }
+   ]
+  },
+  {
+   "nama": "Mohammad Eunos Abdullah",
+   "peranan": "Menubuhkan KMS serta menerajui Utusan Melayu dan Lembaga Melayu.",
+   "bukti": [
+    {
+     "ms": 38,
+     "petikan": "Mohammad Eunos Abdullah menerajui akhbar"
+    }
+   ]
+  },
+  {
+   "nama": "Ibrahim Haji Yaakob",
+   "peranan": "Mencetuskan gagasan penubuhan KMM.",
+   "bukti": [
+    {
+     "ms": 40,
+     "petikan": "hasil daripada gagasan Ibrahim Haji Yaakob"
+    }
+   ]
+  },
+  {
+   "nama": "Ibu Zain",
+   "peranan": "Penggerak utama majalah Bulan Melayu.",
+   "bukti": [
+    {
+     "ms": 43,
+     "petikan": "Bulan Melayu, iaitu Ibu Zain"
+    }
+   ]
+  }
+ ],
+ "nota": [
+  {
+   "sub": "2.1",
+   "tajuk": "Maksud nasionalisme",
+   "poin": [
+    {
+     "teks": "Perasaan cinta yang mendalam terhadap bangsa dan negara.",
+     "bukti": [
+      {
+       "ms": 22,
+       "petikan": "perasaan cinta yang mendalam terhadap bangsa dan negara"
+      }
+     ]
+    },
+    {
+     "teks": "Juga bermaksud gerakan mencapai kebebasan politik, ekonomi dan sosial daripada penguasaan asing.",
+     "bukti": [
+      {
+       "ms": 22,
+       "petikan": "gerakan untuk mencapai kebebasan politik, ekonomi dan sosial"
+      }
+     ]
+    },
+    {
+     "teks": "Hans Kohn: gerakan yang meletakkan kesetiaan seseorang hanya kepada negara atau bangsanya.",
+     "bukti": [
+      {
+       "ms": 22,
+       "petikan": "seseorang hanya kepada negara atau bangsanya"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "2.2",
+   "tajuk": "Idea nasionalisme di Barat",
+   "poin": [
+    {
+     "teks": "Revolusi Keagungan (1688): parlimen menentang Raja James II. Hasilnya Bill of Rights dan raja berperlembagaan.",
+     "bukti": [
+      {
+       "ms": 24,
+       "petikan": "berikutan pemerintahan Raja James II"
+      }
+     ]
+    },
+    {
+     "teks": "Revolusi Amerika (1776): 13 tanah jajahan menentang cukai British dan mengisytiharkan kemerdekaan.",
+     "bukti": [
+      {
+       "ms": 25,
+       "petikan": "tiada cukai tanpa perwakilan"
+      }
+     ]
+    },
+    {
+     "teks": "Revolusi Perancis (1789): membawa idea kebebasan, persamaan dan persaudaraan serta menamatkan pemerintahan beraja.",
+     "bukti": [
+      {
+       "ms": 25,
+       "petikan": "kebebasan, persamaan dan persaudaraan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "2.3",
+   "tajuk": "Nasionalisme di Asia",
+   "poin": [
+    {
+     "teks": "India: bermula dengan Dahagi India 1857, kemudian INC (1885) dan Liga Muslim (1906).",
+     "bukti": [
+      {
+       "ms": 26,
+       "petikan": "dibentuk pada tahun 1885 dan Liga Muslim"
+      }
+     ]
+    },
+    {
+     "teks": "China: Dr. Sun Yat Sen dan Tiga Prinsip Rakyat membawa Revolusi 1911.",
+     "bukti": [
+      {
+       "ms": 26,
+       "petikan": "iaitu nasionalisme, demokrasi dan kebajikan sosial"
+      }
+     ]
+    },
+    {
+     "teks": "Uthmaniyah dan Mesir: Gerakan Pan-Islamisme menyatukan umat, Gerakan Islah menyeru kembali kepada ajaran sebenar.",
+     "bukti": [
+      {
+       "ms": 27,
+       "petikan": "idea Pan-Islamisme, iaitu seruan penyatuan"
+      }
+     ]
+    },
+    {
+     "teks": "Jepun: Pemulihan Meiji memodenkan negara dengan semangat bushido.",
+     "bukti": [
+      {
+       "ms": 27,
+       "petikan": "Prinsip dan semangat bushido dijadikan asas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "2.4",
+   "tajuk": "Nasionalisme di Asia Tenggara",
+   "poin": [
+    {
+     "teks": "Filipina: Jose Rizal menuntut hak secara aman, Bonifacio memimpin Katipunan secara revolusi.",
+     "bukti": [
+      {
+       "ms": 28,
+       "petikan": "Katipunan untuk memperoleh kemerdekaan Filipina"
+      }
+     ]
+    },
+    {
+     "teks": "Burma: Persatuan Belia Buddha, Pemberontakan Saya San dan golongan Thakin.",
+     "bukti": [
+      {
+       "ms": 29,
+       "petikan": "Persatuan Belia Buddha pada tahun 1906"
+      }
+     ]
+    },
+    {
+     "teks": "Vietnam: aliran nasionalisme (VNQDD) dan komunisme (PKV).",
+     "bukti": [
+      {
+       "ms": 29,
+       "petikan": "pimpinan Nguyen Thai Hoc"
+      }
+     ]
+    },
+    {
+     "teks": "Indonesia: Kartini, Sarekat Islam, PNI dan Sumpah Pemuda 1928.",
+     "bukti": [
+      {
+       "ms": 30,
+       "petikan": "satu tanah air, satu bangsa dan satu bahasa"
+      }
+     ]
+    },
+    {
+     "teks": "Thailand: tidak dijajah. Raja memodenkan negara, dan Revolusi Thai 1932 menamatkan raja berkuasa mutlak.",
+     "bukti": [
+      {
+       "ms": 31,
+       "petikan": "melancarkan Revolusi Thai pada tahun 1932"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "2.5",
+   "tajuk": "Kesedaran nasionalisme di negara kita",
+   "poin": [
+    {
+     "teks": "Sultan Abdullah Mukarram Shah menentang SHTI untuk mendapatkan Pulau Pinang kembali.",
+     "bukti": [
+      {
+       "ms": 32,
+       "petikan": "Kedah, iaitu Sultan Abdullah Mukarram Shah yang menentang"
+      }
+     ]
+    },
+    {
+     "teks": "Dol Said, Mat Salleh, Rentap, Tok Janggut dan lain-lain berjuang secara setempat.",
+     "bukti": [
+      {
+       "ms": 33,
+       "petikan": "Perjuangan mereka bersifat setempat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "2.6",
+   "tajuk": "Faktor kemunculan gerakan nasionalisme",
+   "poin": [
+    {
+     "teks": "Peranan agama: pelajar di Mesir terdedah kepada Gerakan Islah.",
+     "bukti": [
+      {
+       "ms": 34,
+       "petikan": "terdedah dengan falsafah perjuangan gerakan"
+      }
+     ]
+    },
+    {
+     "teks": "Penulisan kreatif dan media cetak: novel Pak Sako, akhbar Al-Imam dan Fajar Sarawak.",
+     "bukti": [
+      {
+       "ms": 34,
+       "petikan": "karya Ishak Haji Muhammad (Pak Sako)"
+      }
+     ]
+    },
+    {
+     "teks": "Sistem pendidikan: madrasah, MCKK dan SITC melahirkan golongan intelektual.",
+     "bukti": [
+      {
+       "ms": 35,
+       "petikan": "melahirkan golongan yang memimpin rakyat menuntut hak"
+      }
+     ]
+    },
+    {
+     "teks": "Pengaruh luar: Pan-Islamisme, kemenangan Jepun, Revolusi China, Gandhi, Jose Rizal dan Soekarno.",
+     "bukti": [
+      {
+       "ms": 35,
+       "petikan": "menewaskan Rusia membuka mata penduduk tempatan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "2.7",
+   "tajuk": "Perkembangan nasionalisme",
+   "poin": [
+    {
+     "teks": "Intelektual berpendidikan agama (Kaum Muda), Inggeris (MCKK) dan Melayu (SITC).",
+     "bukti": [
+      {
+       "ms": 36,
+       "petikan": "golongan berpendidikan agama, Inggeris dan Melayu"
+      }
+     ]
+    },
+    {
+     "teks": "KMS (1926) bekerjasama dengan British untuk kepentingan orang Melayu.",
+     "bukti": [
+      {
+       "ms": 40,
+       "petikan": "Mereka bekerjasama dengan British dan meminta"
+      }
+     ]
+    },
+    {
+     "teks": "KMM menentang British dan memperjuangkan Melayu Raya.",
+     "bukti": [
+      {
+       "ms": 40,
+       "petikan": "melalui gabungan Tanah Melayu dan Indonesia"
+      }
+     ]
+    },
+    {
+     "teks": "Persatuan masyarakat Cina dan India termasuk SCBA dan CIAM.",
+     "bukti": [
+      {
+       "ms": 41,
+       "petikan": "menggabungkan 12 persatuan India dan empat dewan perniagaan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "2.8",
+   "tajuk": "Kesan perkembangan nasionalisme",
+   "poin": [
+    {
+     "teks": "Politik: lebih ramai orang Melayu dalam MCS, tetapi tokoh KMM ditangkap pada tahun 1941.",
+     "bukti": [
+      {
+       "ms": 42,
+       "petikan": "tahun 1930 kepada 20 orang pada tahun 1937"
+      }
+     ]
+    },
+    {
+     "teks": "Ekonomi: semangat berniaga meningkat.",
+     "bukti": [
+      {
+       "ms": 42,
+       "petikan": "semangat berniaga dalam kalangan masyarakat Melayu"
+      }
+     ]
+    },
+    {
+     "teks": "Sosial: kesedaran belajar bertambah dan guru wanita menerbitkan Bulan Melayu.",
+     "bukti": [
+      {
+       "ms": 43,
+       "petikan": "guru wanita di Johor Bahru menerbitkan majalah Bulan Melayu"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soalan": [
+  {
+   "id": "t4b02-01",
+   "sub": "2.1",
+   "aras": "rendah",
+   "soalan": "Apakah maksud nasionalisme?",
+   "pilihan": [
+    "Perasaan cinta yang mendalam terhadap bangsa dan negara",
+    "Peluasan kuasa ke atas negara lain",
+    "Pemerintahan oleh raja berkuasa mutlak",
+    "Penyatuan mata wang beberapa negara"
+   ],
+   "jawapan": 0,
+   "huraian": "Nasionalisme juga merujuk gerakan membebaskan negara daripada penguasaan asing.",
+   "bukti": [
+    {
+     "ms": 22,
+     "petikan": "perasaan cinta yang mendalam terhadap bangsa dan negara"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-02",
+   "sub": "2.2",
+   "aras": "rendah",
+   "soalan": "Siapakah raja yang ditentang dalam Revolusi Keagungan di England?",
+   "pilihan": [
+    "Raja James II",
+    "Raja Louis XVI",
+    "Raja William of Orange",
+    "Raja Mongkut"
+   ],
+   "jawapan": 0,
+   "huraian": "Raja James II membelakangkan parlimen semasa menggubal undang-undang. Baginda melarikan diri ke Perancis.",
+   "bukti": [
+    {
+     "ms": 24,
+     "petikan": "berikutan pemerintahan Raja James II"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-03",
+   "sub": "2.2",
+   "aras": "rendah",
+   "soalan": "Apakah undang-undang yang mengutamakan kuasa parlimen England selepas Revolusi Keagungan?",
+   "pilihan": [
+    "Bill of Rights",
+    "Akta Setem",
+    "The Social Contract",
+    "Tiga Prinsip Rakyat"
+   ],
+   "jawapan": 0,
+   "huraian": "Bill of Rights memberikan keutamaan kepada parlimen untuk menggubal undang-undang dan mengutip cukai.",
+   "bukti": [
+    {
+     "ms": 24,
+     "petikan": "Bill of Rights digubal untuk memberikan keutamaan kepada parlimen"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-04",
+   "sub": "2.2",
+   "aras": "rendah",
+   "soalan": "Siapakah penulis Perisytiharan Kemerdekaan Amerika?",
+   "pilihan": [
+    "Thomas Jefferson",
+    "George Washington",
+    "John Locke",
+    "Voltaire"
+   ],
+   "jawapan": 0,
+   "huraian": "Perisytiharan yang ditulis oleh Thomas Jefferson diluluskan pada Julai 1776. George Washington pula mengetuai kongres.",
+   "bukti": [
+    {
+     "ms": 25,
+     "petikan": "ditulis oleh Thomas Jefferson pada bulan Julai 1776"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-05",
+   "sub": "2.2",
+   "aras": "rendah",
+   "soalan": "Siapakah pemikir Perancis yang menulis The Social Contract?",
+   "pilihan": [
+    "Jean Jacques Rousseau",
+    "John Locke",
+    "Thomas Jefferson",
+    "Hans Kohn"
+   ],
+   "jawapan": 0,
+   "huraian": "Rousseau mengemukakan keunggulan suara rakyat. John Locke pula menulis Two Treatises of Government.",
+   "bukti": [
+    {
+     "ms": 25,
+     "petikan": "Rousseau telah menulis The Social Contract"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-06",
+   "sub": "2.3",
+   "aras": "rendah",
+   "soalan": "Peristiwa manakah yang menjadi titik tolak perkembangan nasionalisme di India?",
+   "pilihan": [
+    "Dahagi India 1857",
+    "Penubuhan Liga Muslim 1906",
+    "Revolusi 1911",
+    "Revolusi Pelajar 1920"
+   ],
+   "jawapan": 0,
+   "huraian": "Dahagi India dilancarkan oleh sepoi, iaitu askar upahan British berbangsa India.",
+   "bukti": [
+    {
+     "ms": 26,
+     "petikan": "Dahagi India 1857 merupakan titik tolak"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-07",
+   "sub": "2.3",
+   "aras": "rendah",
+   "soalan": "Siapakah yang mengemukakan Tiga Prinsip Rakyat (San Min Chu-i)?",
+   "pilihan": [
+    "Dr. Sun Yat Sen",
+    "Mahatma Gandhi",
+    "Muhammad Ali Jinnah",
+    "Ho Chi Minh"
+   ],
+   "jawapan": 0,
+   "huraian": "Tiga Prinsip Rakyat menjadi asas gerakan Revolusi China 1911.",
+   "bukti": [
+    {
+     "ms": 26,
+     "petikan": "Dr. Sun Yat Sen. Beliau mengemukakan Tiga"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-08",
+   "sub": "2.3",
+   "aras": "rendah",
+   "soalan": "Apakah maksud satyagraha?",
+   "pilihan": [
+    "Berpegang teguh kepada kebenaran",
+    "Penentangan bersenjata terhadap penjajah",
+    "Penyatuan umat Islam sedunia",
+    "Pemulihan kuasa maharaja"
+   ],
+   "jawapan": 0,
+   "huraian": "Mahatma Gandhi menjadikan satyagraha sebagai asas perjuangan tanpa keganasan.",
+   "bukti": [
+    {
+     "ms": 26,
+     "petikan": "berpegang teguh kepada"
+    },
+    {
+     "ms": 26,
+     "petikan": "Mahatma Gandhi yang menjadikan satyagraha sebagai pegangan"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-09",
+   "sub": "2.3",
+   "aras": "rendah",
+   "soalan": "Siapakah antara tokoh yang mempelopori Gerakan Islah?",
+   "pilihan": [
+    "Sheikh Muhammad Abduh",
+    "Bal Gangadhar Tilak",
+    "Dr. Sun Yat Sen",
+    "Jawaharlal Nehru"
+   ],
+   "jawapan": 0,
+   "huraian": "Gerakan Islah dipelopori oleh Sayyid Jamal al-Din al-Afghani dan Sheikh Muhammad Abduh.",
+   "bukti": [
+    {
+     "ms": 27,
+     "petikan": "Sheikh Muhammad Abduh"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-10",
+   "sub": "2.3",
+   "aras": "rendah",
+   "soalan": "Apakah semangat yang menjadi asas nasionalisme semasa Pemulihan Meiji di Jepun?",
+   "pilihan": [
+    "Bushido",
+    "Satyagraha",
+    "Sumpah Pemuda",
+    "San Min Chu-i"
+   ],
+   "jawapan": 0,
+   "huraian": "Semangat bushido menekankan kesungguhan, keberanian dan pengorbanan untuk ketua dan negara.",
+   "bukti": [
+    {
+     "ms": 27,
+     "petikan": "Prinsip dan semangat bushido dijadikan asas"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-11",
+   "sub": "2.4",
+   "aras": "rendah",
+   "soalan": "Siapakah yang menubuhkan Liga Filipina?",
+   "pilihan": [
+    "Jose Rizal",
+    "Andres Bonifacio",
+    "Emilio Aguinaldo",
+    "Sergio Osmena"
+   ],
+   "jawapan": 0,
+   "huraian": "Jose Rizal menubuhkan Liga Filipina pada tahun 1892. Bonifacio pula menubuhkan Katipunan.",
+   "bukti": [
+    {
+     "ms": 28,
+     "petikan": "Jose Rizal menubuhkan Liga Filipina"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-12",
+   "sub": "2.4",
+   "aras": "rendah",
+   "soalan": "Apakah nama pemberontakan petani di Burma antara tahun 1930 hingga 1932?",
+   "pilihan": [
+    "Pemberontakan Saya San",
+    "Dahagi India",
+    "Revolusi Katipunan",
+    "Revolusi Thai"
+   ],
+   "jawapan": 0,
+   "huraian": "Saya San ialah bekas pongyi. Beliau disokong oleh petani yang terbeban dengan cukai.",
+   "bukti": [
+    {
+     "ms": 29,
+     "petikan": "Pemberontakan Saya San (1930–1932)"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-13",
+   "sub": "2.4",
+   "aras": "rendah",
+   "soalan": "Siapakah pemimpin Parti Nasionalis Vietnam (VNQDD)?",
+   "pilihan": [
+    "Nguyen Thai Hoc",
+    "Ho Chi Minh",
+    "Aung San",
+    "Phibulsongkram"
+   ],
+   "jawapan": 0,
+   "huraian": "VNQDD dipimpin oleh Nguyen Thai Hoc, manakala Parti Komunis Vietnam dipimpin oleh Ho Chi Minh.",
+   "bukti": [
+    {
+     "ms": 29,
+     "petikan": "pimpinan Nguyen Thai Hoc"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-14",
+   "sub": "2.4",
+   "aras": "rendah",
+   "soalan": "Negara manakah yang melahirkan ikrar Sumpah Pemuda pada tahun 1928?",
+   "pilihan": [
+    "Indonesia",
+    "Filipina",
+    "Burma",
+    "Vietnam"
+   ],
+   "jawapan": 0,
+   "huraian": "Ikrar ini lahir daripada Kongres Pemuda Indonesia.",
+   "bukti": [
+    {
+     "ms": 30,
+     "petikan": "Pada tahun 1928, Kongres Pemuda Indonesia melahirkan ikrar"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-15",
+   "sub": "2.4",
+   "aras": "rendah",
+   "soalan": "Siapakah raja yang memulakan pemodenan Thailand dengan melaksanakan birokrasi Barat?",
+   "pilihan": [
+    "Raja Mongkut",
+    "Raja Chulalongkorn",
+    "Raja Vajiravudh",
+    "Raja Louis XVI"
+   ],
+   "jawapan": 0,
+   "huraian": "Raja Mongkut memulakan pemodenan. Usaha ini diteruskan oleh putera baginda, Raja Chulalongkorn.",
+   "bukti": [
+    {
+     "ms": 31,
+     "petikan": "Raja Mongkut membina hubungan baik dengan kuasa Barat"
+    },
+    {
+     "ms": 31,
+     "petikan": "Baginda memulakan langkah pemodenan"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-16",
+   "sub": "2.5",
+   "aras": "rendah",
+   "soalan": "Siapakah Sultan Kedah yang berusaha mendapatkan Pulau Pinang kembali daripada Syarikat Hindia Timur Inggeris?",
+   "pilihan": [
+    "Sultan Abdullah Mukarram Shah",
+    "Sultan Muzaffar Shah",
+    "Sultan Mahmud Shah",
+    "Sultan Mansur Shah"
+   ],
+   "jawapan": 0,
+   "huraian": "Perjuangan baginda ialah perjuangan terawal menentang British di Kedah.",
+   "bukti": [
+    {
+     "ms": 32,
+     "petikan": "Kedah, iaitu Sultan Abdullah Mukarram Shah yang menentang"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-17",
+   "sub": "2.6",
+   "aras": "rendah",
+   "soalan": "Siapakah pengarang novel Putera Gunung Tahan dan Anak Mat Lela Gila?",
+   "pilihan": [
+    "Ishak Haji Muhammad",
+    "Harun Aminurrashid",
+    "Abdul Rahim Kajai",
+    "Abdullah Sidek"
+   ],
+   "jawapan": 0,
+   "huraian": "Ishak Haji Muhammad juga dikenali sebagai Pak Sako. Karya beliau menyindir penjajah.",
+   "bukti": [
+    {
+     "ms": 34,
+     "petikan": "karya Ishak Haji Muhammad (Pak Sako)"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-18",
+   "sub": "2.7",
+   "aras": "rendah",
+   "soalan": "Institusi manakah yang ditubuhkan pada tahun 1922 dan melahirkan intelektual berpendidikan Melayu?",
+   "pilihan": [
+    "Maktab Perguruan Sultan Idris (SITC)",
+    "Maktab Melayu Kuala Kangsar (MCKK)",
+    "Raffles Institution",
+    "Madrasah al-Attas"
+   ],
+   "jawapan": 0,
+   "huraian": "SITC menjadi pusat kesedaran bangsa. MCKK yang ditubuhkan pada tahun 1905 melahirkan intelektual berpendidikan Inggeris.",
+   "bukti": [
+    {
+     "ms": 37,
+     "petikan": "(SITC) yang ditubuhkan pada tahun 1922"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-19",
+   "sub": "2.7",
+   "aras": "rendah",
+   "soalan": "Bilakah akhbar Al-Imam mula diterbitkan?",
+   "pilihan": [
+    "1906",
+    "1922",
+    "1926",
+    "1937"
+   ],
+   "jawapan": 0,
+   "huraian": "Al-Imam diterbitkan pada 23 Julai 1906 dan membawa idea pembaharuan Islam.",
+   "bukti": [
+    {
+     "ms": 36,
+     "petikan": "pada 23 Julai 1906 mengandungi"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-20",
+   "sub": "2.7",
+   "aras": "rendah",
+   "soalan": "Siapakah pengasas Kesatuan Melayu Singapura (KMS)?",
+   "pilihan": [
+    "Mohammad Eunos Abdullah",
+    "Ibrahim Haji Yaakob",
+    "Muhammad Rakawi Yusuf",
+    "Tan Cheng Lock"
+   ],
+   "jawapan": 0,
+   "huraian": "KMS ditubuhkan pada tahun 1926. Ibrahim Haji Yaakob pula mengasaskan KMM.",
+   "bukti": [
+    {
+     "ms": 40,
+     "petikan": "ditubuhkan pada tahun 1926"
+    },
+    {
+     "ms": 40,
+     "petikan": "Abdullah menubuhkan"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-21",
+   "sub": "2.7",
+   "aras": "rendah",
+   "soalan": "Di manakah PASPAM bermula pada tahun 1934?",
+   "pilihan": [
+    "Pulau Pinang",
+    "Singapura",
+    "Kuching",
+    "Johor Bahru"
+   ],
+   "jawapan": 0,
+   "huraian": "Persaudaraan Sahabat Pena bermula di Pulau Pinang, kemudian berkembang ke seluruh Tanah Melayu, Sabah dan Sarawak.",
+   "bukti": [
+    {
+     "ms": 40,
+     "petikan": "PASPAM yang bermula di Pulau Pinang pada tahun 1934"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-22",
+   "sub": "2.8",
+   "aras": "rendah",
+   "soalan": "Apakah majalah yang diterbitkan oleh guru wanita di Johor Bahru pada tahun 1930?",
+   "pilihan": [
+    "Bulan Melayu",
+    "Majalah Guru",
+    "Warta Jenaka",
+    "Tunas Melayu"
+   ],
+   "jawapan": 0,
+   "huraian": "Penggerak utama Bulan Melayu ialah Ibu Zain. Majalah ini memuatkan berita kemajuan dan pendidikan wanita.",
+   "bukti": [
+    {
+     "ms": 43,
+     "petikan": "guru wanita di Johor Bahru menerbitkan majalah Bulan Melayu"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-23",
+   "sub": "2.1",
+   "aras": "sederhana",
+   "soalan": "Apakah pengaruh sekeliling yang membentuk idea nasionalisme sesebuah negara?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Idea nasionalisme berkait dengan pengalaman sejarah serta pengaruh keturunan, agama, bahasa dan adat resam.",
+   "bukti": [
+    {
+     "ms": 22,
+     "petikan": "pengaruh sekeliling seperti keturunan, agama"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Keturunan",
+    "Agama",
+    "Bahasa",
+    "Cuaca"
+   ]
+  },
+  {
+   "id": "t4b02-24",
+   "sub": "2.2",
+   "aras": "sederhana",
+   "soalan": "Mengapakah penduduk tanah jajahan Amerika melaungkan slogan “tiada cukai tanpa perwakilan”?",
+   "pilihan": [
+    "Tiada wakil Amerika dalam Parlimen British",
+    "British enggan berdagang dengan Amerika",
+    "Kongres Amerika menaikkan cukai",
+    "Perancis menjajah 13 tanah jajahan"
+   ],
+   "jawapan": 0,
+   "huraian": "British mengenakan pelbagai cukai, tetapi penduduk Amerika tidak mempunyai wakil di Parlimen British.",
+   "bukti": [
+    {
+     "ms": 25,
+     "petikan": "tiada cukai tanpa perwakilan"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-25",
+   "sub": "2.2",
+   "aras": "sederhana",
+   "soalan": "Mengapakah peristiwa di England pada tahun 1688 dinamakan Revolusi Keagungan?",
+   "pilihan": [
+    "Peralihan kuasa berlaku tanpa pertumpahan darah",
+    "England menakluki Perancis",
+    "Raja James II memenangi peperangan",
+    "Sistem beraja dihapuskan"
+   ],
+   "jawapan": 0,
+   "huraian": "Peralihan kuasa berlaku secara aman. England mengekalkan raja, tetapi sebagai raja berperlembagaan.",
+   "bukti": [
+    {
+     "ms": 24,
+     "petikan": "peralihan kuasa berlaku secara aman tanpa pertumpahan darah"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-26",
+   "sub": "2.2",
+   "aras": "sederhana",
+   "soalan": "Apakah akta British yang ditentang oleh penduduk tanah jajahan Amerika?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Akta Pelayaran, Akta Gula, Akta Setem dan Akta Teh digunakan untuk memungut cukai di tanah jajahan.",
+   "bukti": [
+    {
+     "ms": 25,
+     "petikan": "Akta Setem dan Akta Teh"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Akta Gula",
+    "Akta Setem",
+    "Akta Pendidikan",
+    "Akta Teh"
+   ]
+  },
+  {
+   "id": "t4b02-27",
+   "sub": "2.3",
+   "aras": "sederhana",
+   "soalan": "Apakah kandungan Tiga Prinsip Rakyat?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Tiga prinsip itu ialah nasionalisme, demokrasi dan kebajikan sosial.",
+   "bukti": [
+    {
+     "ms": 26,
+     "petikan": "iaitu nasionalisme, demokrasi dan kebajikan sosial"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Nasionalisme",
+    "Demokrasi",
+    "Kebajikan sosial",
+    "Imperialisme"
+   ]
+  },
+  {
+   "id": "t4b02-28",
+   "sub": "2.3",
+   "aras": "sederhana",
+   "soalan": "Apakah tujuan Gerakan Pan-Islamisme?",
+   "pilihan": [
+    "Menyatukan umat Islam untuk menghalang kuasa Barat",
+    "Memisahkan India dengan Pakistan",
+    "Menghapuskan empayar Uthmaniyah",
+    "Menggalakkan pemodenan tentera Jepun"
+   ],
+   "jawapan": 0,
+   "huraian": "Pan-Islamisme menyeru penyatuan persaudaraan umat Islam di seluruh dunia.",
+   "bukti": [
+    {
+     "ms": 27,
+     "petikan": "idea Pan-Islamisme, iaitu seruan penyatuan"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-29",
+   "sub": "2.4",
+   "aras": "sederhana",
+   "soalan": "Apakah asas yang terkandung dalam Sumpah Pemuda?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Tiga asas Sumpah Pemuda ialah satu tanah air, satu bangsa dan satu bahasa.",
+   "bukti": [
+    {
+     "ms": 30,
+     "petikan": "satu tanah air, satu bangsa dan satu bahasa"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Satu tanah air",
+    "Satu bangsa",
+    "Satu agama",
+    "Satu bahasa"
+   ]
+  },
+  {
+   "id": "t4b02-30",
+   "sub": "2.4",
+   "aras": "sederhana",
+   "soalan": "Mengapakah isu kasut membangkitkan nasionalisme di Burma?",
+   "pilihan": [
+    "Memakai kasut di kuil dianggap mencemari kesucian agama Buddha",
+    "British mengenakan cukai ke atas kasut",
+    "Kasut tempatan diharamkan oleh British",
+    "Pelajar universiti dilarang memakai kasut"
+   ],
+   "jawapan": 0,
+   "huraian": "Orang British memakai kasut semasa memasuki kuil Buddha. Persatuan Belia Buddha menggunakan isu ini untuk membangkitkan rakyat.",
+   "bukti": [
+    {
+     "ms": 28,
+     "petikan": "kasut semasa memasuki kuil Buddha"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-31",
+   "sub": "2.6",
+   "aras": "sederhana",
+   "soalan": "Apakah madrasah yang menyebarkan semangat baharu pada awal abad ke-20?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Madrasah al-Attas terletak di Johor Bahru, al-Masyhur di Pulau Pinang dan al-Idrisiyah di Kuala Kangsar. Raffles Institution bukan madrasah.",
+   "bukti": [
+    {
+     "ms": 35,
+     "petikan": "Madrasah al-Masyhur di Pulau Pinang (1916) dan Madrasah al-Idrisiyah"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Madrasah al-Attas",
+    "Madrasah al-Masyhur",
+    "Raffles Institution",
+    "Madrasah al-Idrisiyah"
+   ]
+  },
+  {
+   "id": "t4b02-32",
+   "sub": "2.6",
+   "aras": "sederhana",
+   "soalan": "Apakah yang dikritik oleh akhbar Fajar Sarawak?",
+   "pilihan": [
+    "Dasar pemerintahan Brooke",
+    "Dasar desentralisasi",
+    "Pemulihan Meiji",
+    "Penubuhan SITC"
+   ],
+   "jawapan": 0,
+   "huraian": "Pemerintahan Brooke dikritik kerana mengabaikan hak dan kepentingan bumiputera Sarawak.",
+   "bukti": [
+    {
+     "ms": 34,
+     "petikan": "mengkritik dasar pemerintahan Brooke yang mengabaikan hak"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-33",
+   "sub": "2.7",
+   "aras": "sederhana",
+   "soalan": "Apakah yang dimaksudkan dengan gagasan Melayu Raya yang diperjuangkan oleh KMM?",
+   "pilihan": [
+    "Gabungan Tanah Melayu dengan Indonesia",
+    "Gabungan Tanah Melayu dengan Thailand",
+    "Gabungan Negeri-negeri Selat dengan India",
+    "Gabungan Sabah dengan Filipina"
+   ],
+   "jawapan": 0,
+   "huraian": "KMM mahu menentang British melalui gabungan Tanah Melayu dan Indonesia.",
+   "bukti": [
+    {
+     "ms": 40,
+     "petikan": "melalui gabungan Tanah Melayu dan Indonesia"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-34",
+   "sub": "2.7",
+   "aras": "sederhana",
+   "soalan": "Pertubuhan manakah yang menggabungkan 12 persatuan India dan empat dewan perniagaan?",
+   "pilihan": [
+    "Central India Association of Malaya (CIAM)",
+    "Malayan Indian Association (MIA)",
+    "Khalsa Diwan Malaya",
+    "Persatuan India Taiping"
+   ],
+   "jawapan": 0,
+   "huraian": "CIAM ditubuhkan pada Oktober 1936 di bawah pimpinan Dr. A.M. Soosay.",
+   "bukti": [
+    {
+     "ms": 41,
+     "petikan": "menggabungkan 12 persatuan India dan empat dewan perniagaan"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-35",
+   "sub": "2.8",
+   "aras": "sederhana",
+   "soalan": "Bilangan orang Melayu dalam Malayan Civil Service bertambah daripada tujuh orang (1930) kepada 20 orang (1937). Apakah yang ditunjukkan oleh perubahan ini?",
+   "pilihan": [
+    "Peluang orang Melayu dalam pentadbiran bertambah",
+    "British menyerahkan kemerdekaan",
+    "Semua pegawai British ditamatkan perkhidmatan",
+    "Persatuan Melayu diharamkan"
+   ],
+   "jawapan": 0,
+   "huraian": "Desakan golongan berpendidikan Inggeris dan KMS membuahkan hasil, walaupun bilangannya masih kecil.",
+   "bukti": [
+    {
+     "ms": 42,
+     "petikan": "tahun 1930 kepada 20 orang pada tahun 1937"
+    }
+   ]
+  },
+  {
+   "id": "t4b02-36",
+   "sub": "2.1",
+   "aras": "tinggi",
+   "soalan": "Mengapakah idea nasionalisme berbeza antara sebuah negara dengan negara lain?",
+   "pilihan": [
+    "Pengalaman sejarah setiap negara berbeza",
+    "Semua negara dijajah oleh kuasa yang sama",
+    "Nasionalisme hanya wujud di Barat",
+    "Nasionalisme tidak berkait dengan budaya"
+   ],
+   "jawapan": 0,
+   "huraian": "Setiap bangsa melalui sejarah dan pengaruh sekeliling yang berlainan, jadi bentuk perjuangannya juga berbeza.",
+   "bukti": [
+    {
+     "ms": 22,
+     "petikan": "tersebut berkait rapat dengan pengalaman sejarah"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b02-37",
+   "sub": "2.2",
+   "aras": "tinggi",
+   "soalan": "Apakah persamaan antara Revolusi Keagungan dengan Revolusi Perancis?",
+   "pilihan": [
+    "Rakyat menentang penindasan pemerintah beraja",
+    "Tanah jajahan menuntut kemerdekaan",
+    "Sistem beraja dihapuskan di kedua-dua negara",
+    "Penentangan berlaku tanpa sebarang konflik"
+   ],
+   "jawapan": 0,
+   "huraian": "Kedua-duanya ialah nasionalisme antiraja. Bezanya, England mengekalkan raja berperlembagaan, manakala Perancis menjadi republik.",
+   "bukti": [
+    {
+     "ms": 24,
+     "petikan": "antiraja ialah Revolusi Keagungan di England dan Revolusi Perancis"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b02-38",
+   "sub": "2.3",
+   "aras": "tinggi",
+   "soalan": "Apakah iktibar daripada pemodenan Jepun semasa era Meiji?",
+   "pilihan": [
+    "Ilmu dari luar boleh dimanfaatkan untuk mengukuhkan negara",
+    "Negara perlu menolak semua ilmu dari luar",
+    "Kemajuan hanya dicapai melalui penjajahan",
+    "Budaya tempatan perlu dihapuskan"
+   ],
+   "jawapan": 0,
+   "huraian": "Jepun mencontohi pemodenan Barat, tetapi semangat bushido kekal sebagai asas nasionalismenya.",
+   "bukti": [
+    {
+     "ms": 27,
+     "petikan": "menekankan pemodenan mengikut model Barat"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b02-39",
+   "sub": "2.4",
+   "aras": "tinggi",
+   "soalan": "Mengapakah nasionalisme di Thailand berbeza daripada negara lain di Asia Tenggara?",
+   "pilihan": [
+    "Thailand berjuang mengekalkan kedaulatan, bukan menuntut kemerdekaan",
+    "Thailand dijajah lebih lama daripada negara lain",
+    "Rakyat Thailand menolak sebarang pembaharuan",
+    "Thailand bergabung dengan empayar British"
+   ],
+   "jawapan": 0,
+   "huraian": "Thailand tidak dijajah oleh kuasa Barat. Perjuangannya tertumpu pada kedaulatan dan penglibatan rakyat dalam pemerintahan.",
+   "bukti": [
+    {
+     "ms": 31,
+     "petikan": "mempertahankan kedaulatan negara serta menuntut penglibatan rakyat"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b02-40",
+   "sub": "2.5",
+   "aras": "tinggi",
+   "soalan": "Perjuangan Mat Salleh, Rentap dan Tok Janggut bersifat setempat. Mengapakah perjuangan ini masih selari dengan nasionalisme?",
+   "pilihan": [
+    "Mereka menuntut kebebasan daripada ancaman luar",
+    "Mereka menubuhkan parti politik moden",
+    "Mereka bekerjasama dengan penjajah",
+    "Mereka memerintah seluruh Tanah Melayu"
+   ],
+   "jawapan": 0,
+   "huraian": "Walaupun terhad kepada wilayah masing-masing, matlamatnya ialah kebebasan daripada kuasa luar.",
+   "bukti": [
+    {
+     "ms": 33,
+     "petikan": "perjuangan menuntut kebebasan daripada ancaman"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b02-41",
+   "sub": "2.6",
+   "aras": "tinggi",
+   "soalan": "Jepun berjaya menewaskan Rusia. Bagaimanakah kejayaan ini mempengaruhi penduduk Tanah Melayu?",
+   "pilihan": [
+    "Mereka yakin bahawa bangsa Asia mampu bangkit",
+    "Mereka berhenti menuntut perubahan",
+    "Mereka menyokong penjajahan Rusia",
+    "Mereka menolak pendidikan moden"
+   ],
+   "jawapan": 0,
+   "huraian": "Kejayaan sebuah kuasa Asia membuka mata penduduk tempatan untuk memperjuangkan nasib mereka.",
+   "bukti": [
+    {
+     "ms": 35,
+     "petikan": "menewaskan Rusia membuka mata penduduk tempatan"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b02-42",
+   "sub": "2.7",
+   "aras": "tinggi",
+   "soalan": "Mengapakah British menganggap KMM lebih radikal daripada KMS?",
+   "pilihan": [
+    "KMM menentang kerajaan kolonial secara terbuka",
+    "KMM dianggotai oleh pegawai British",
+    "KMM meminta jawatan dalam kerajaan British",
+    "KMM hanya bergiat dalam bidang sukan"
+   ],
+   "jawapan": 0,
+   "huraian": "KMS bekerjasama dengan British, manakala KMM membangkitkan perasaan anti-British melalui akhbar dan majalah.",
+   "bukti": [
+    {
+     "ms": 40,
+     "petikan": "British kerana berani menyuarakan penentangan terhadap kerajaan kolonial"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b02-43",
+   "sub": "2.7",
+   "aras": "tinggi",
+   "soalan": "Akhbar dan majalah menjadi alat penting golongan nasionalis. Apakah pengajarannya kepada pengguna media hari ini?",
+   "pilihan": [
+    "Media perlu digunakan untuk menyebarkan idea yang membina",
+    "Media tidak mampu mempengaruhi masyarakat",
+    "Semua berita boleh dikongsi tanpa semakan",
+    "Media hanya sesuai untuk hiburan"
+   ],
+   "jawapan": 0,
+   "huraian": "Akhbar pernah menyedarkan masyarakat tentang hak dan masa depan bangsa. Media hari ini mempunyai pengaruh yang sama besar.",
+   "bukti": [
+    {
+     "ms": 36,
+     "petikan": "yang membangkitkan kesedaran nasionalisme"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t4b02-44",
+   "sub": "2.8",
+   "aras": "tinggi",
+   "soalan": "British menangkap Ibrahim Haji Yaakob, Ishak Haji Muhammad dan Ahmad Boestamam pada tahun 1941. Apakah yang dapat dirumuskan?",
+   "pilihan": [
+    "British bimbang akan pengaruh gerakan nasionalisme",
+    "British menyokong perjuangan KMM",
+    "British sudah meninggalkan Tanah Melayu",
+    "British mahu melantik mereka sebagai pegawai"
+   ],
+   "jawapan": 0,
+   "huraian": "British berhati-hati dan mengadakan sekatan apabila gerakan nasionalisme dikesan.",
+   "bukti": [
+    {
+     "ms": 42,
+     "petikan": "Haji Yaakob, Ishak Haji Muhammad dan Ahmad Boestamam ditangkap dan dipenjarakan"
+    }
+   ],
+   "jenis": "tafsiran"
+  }
+ ],
+ "kertas2": [
+  {
+   "id": "t4b02-a1",
+   "bahagian": "A",
+   "tajuk": "Nasionalisme di Barat",
+   "sub": "2.2",
+   "soalan": [
+    {
+     "teks": "Nyatakan maksud nasionalisme.",
+     "markah": 2,
+     "skema": [
+      {
+       "isi": "Perasaan cinta yang mendalam terhadap bangsa dan negara",
+       "bukti": [
+        {
+         "ms": 22,
+         "petikan": "perasaan cinta yang mendalam terhadap bangsa dan negara"
+        }
+       ]
+      },
+      {
+       "isi": "Semangat kebangsaan menentang penjajahan",
+       "bukti": [
+        {
+         "ms": 22,
+         "petikan": "dengan perjuangan menentang penjajahan"
+        }
+       ]
+      },
+      {
+       "isi": "Gerakan mencapai kebebasan politik, ekonomi dan sosial",
+       "bukti": [
+        {
+         "ms": 22,
+         "petikan": "gerakan untuk mencapai kebebasan politik, ekonomi dan sosial"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan sebab berlakunya Revolusi Amerika.",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "British tidak melindungi hak penduduk Amerika",
+       "bukti": [
+        {
+         "ms": 25,
+         "petikan": "tidak melindungi hak penduduk Amerika"
+        }
+       ]
+      },
+      {
+       "isi": "Penduduk menentang akta untuk memungut cukai",
+       "bukti": [
+        {
+         "ms": 25,
+         "petikan": "untuk memungut cukai di jajahan tersebut"
+        }
+       ]
+      },
+      {
+       "isi": "Cukai dikenakan melalui Akta Setem dan Akta Teh",
+       "bukti": [
+        {
+         "ms": 25,
+         "petikan": "Akta Setem dan Akta Teh"
+        }
+       ]
+      },
+      {
+       "isi": "Tiada wakil Amerika dalam Parlimen British",
+       "bukti": [
+        {
+         "ms": 25,
+         "petikan": "tiada cukai tanpa perwakilan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Pada pendapat anda, mengapakah rakyat perlu mempunyai wakil dalam kerajaan?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Suara dan masalah rakyat dapat disampaikan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Dasar yang dibuat lebih adil",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Penyalahgunaan kuasa dapat dielakkan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Rakyat lebih menyokong kerajaan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Hak rakyat terpelihara",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4b02-a2",
+   "bahagian": "A",
+   "tajuk": "Persatuan Melayu",
+   "sub": "2.7",
+   "soalan": [
+    {
+     "teks": "Nyatakan tujuan penubuhan Kesatuan Melayu Singapura (KMS).",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Menggalakkan ahli aktif dalam pentadbiran",
+       "bukti": [
+        {
+         "ms": 40,
+         "petikan": "aktif dalam pentadbiran"
+        }
+       ]
+      },
+      {
+       "isi": "Memperjuangkan kepentingan orang Melayu dalam politik dan pendidikan",
+       "bukti": [
+        {
+         "ms": 40,
+         "petikan": "memperjuangkan kepentingan orang Melayu dalam politik"
+        }
+       ]
+      },
+      {
+       "isi": "Mementingkan pelajaran teknik dan pengajian tinggi",
+       "bukti": [
+        {
+         "ms": 40,
+         "petikan": "mementingkan pelajaran teknik dan pengajian tinggi"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan perjuangan Kesatuan Melayu Muda (KMM).",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Berjuang melalui akhbar Majlis",
+       "bukti": [
+        {
+         "ms": 40,
+         "petikan": "KMM berjuang melalui akhbar Majlis"
+        }
+       ]
+      },
+      {
+       "isi": "Memperjuangkan gagasan Melayu Raya",
+       "bukti": [
+        {
+         "ms": 40,
+         "petikan": "satu gagasan yang dinamakan Melayu Raya"
+        }
+       ]
+      },
+      {
+       "isi": "Menggabungkan Tanah Melayu dan Indonesia",
+       "bukti": [
+        {
+         "ms": 40,
+         "petikan": "melalui gabungan Tanah Melayu dan Indonesia"
+        }
+       ]
+      },
+      {
+       "isi": "Menyuarakan penentangan terhadap kerajaan kolonial",
+       "bukti": [
+        {
+         "ms": 40,
+         "petikan": "penentangan terhadap kerajaan kolonial"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Apakah kepentingan berpersatuan kepada murid hari ini?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Memupuk sifat kepimpinan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengeratkan perpaduan antara kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Melatih kerjasama dan disiplin",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menambah pengalaman dan kemahiran",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menggalakkan khidmat kepada masyarakat",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4b02-b1",
+   "bahagian": "B",
+   "tajuk": "Faktor kemunculan nasionalisme di negara kita",
+   "sub": "2.6",
+   "soalan": [
+    {
+     "teks": "Huraikan faktor kemunculan gerakan nasionalisme di negara kita.",
+     "markah": 10,
+     "skema": [
+      {
+       "isi": "Pelajar di Mesir terdedah kepada Gerakan Islah",
+       "bukti": [
+        {
+         "ms": 34,
+         "petikan": "terdedah dengan falsafah perjuangan gerakan"
+        }
+       ]
+      },
+      {
+       "isi": "Gerakan Islah menyeru umat Islam kembali kepada ajaran sebenar",
+       "bukti": [
+        {
+         "ms": 34,
+         "petikan": "menyeru umat Islam kembali kepada ajaran Islam yang sebenar"
+        }
+       ]
+      },
+      {
+       "isi": "Novel, cerpen dan puisi mengungkap keperitan bangsa yang dijajah",
+       "bukti": [
+        {
+         "ms": 34,
+         "petikan": "untuk mengungkap keperitan hidup bangsa"
+        }
+       ]
+      },
+      {
+       "isi": "Karya Pak Sako menyindir penjajah",
+       "bukti": [
+        {
+         "ms": 34,
+         "petikan": "Karya Pak Sako menyindir penjajah"
+        }
+       ]
+      },
+      {
+       "isi": "Jawi Peranakan menegur campur tangan British dalam soal agama Islam",
+       "bukti": [
+        {
+         "ms": 34,
+         "petikan": "British dalam soal agama Islam"
+        }
+       ]
+      },
+      {
+       "isi": "Al-Imam, Neracha dan Pengasuh memuatkan idea pembaharuan",
+       "bukti": [
+        {
+         "ms": 34,
+         "petikan": "Neracha dan Pengasuh pula memuatkan idea"
+        }
+       ]
+      },
+      {
+       "isi": "Madrasah meniupkan semangat baharu dalam kalangan pelajar",
+       "bukti": [
+        {
+         "ms": 35,
+         "petikan": "telah meniupkan semangat baharu"
+        }
+       ]
+      },
+      {
+       "isi": "SITC menjadi medan menghasilkan karya nasionalisme",
+       "bukti": [
+        {
+         "ms": 35,
+         "petikan": "SITC menjadi medan ilmu untuk berbincang dan menghasilkan karya nasionalisme"
+        }
+       ]
+      },
+      {
+       "isi": "Lahir golongan intelektual yang menubuhkan persatuan",
+       "bukti": [
+        {
+         "ms": 35,
+         "petikan": "menubuhkan persatuan bersifat sosioekonomi dan politik"
+        }
+       ]
+      },
+      {
+       "isi": "Pan-Islamisme menyedarkan umat Islam untuk bersatu",
+       "bukti": [
+        {
+         "ms": 35,
+         "petikan": "menyedarkan umat Islam untuk bersatu"
+        }
+       ]
+      },
+      {
+       "isi": "Kejayaan Jepun menewaskan Rusia membuka mata penduduk",
+       "bukti": [
+        {
+         "ms": 35,
+         "petikan": "menewaskan Rusia membuka mata penduduk tempatan"
+        }
+       ]
+      },
+      {
+       "isi": "Perjuangan Gandhi tanpa kekerasan menjadi inspirasi",
+       "bukti": [
+        {
+         "ms": 35,
+         "petikan": "tanpa kekerasan menjadi inspirasi pergerakan nasionalisme"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Bagaimanakah murid dapat memupuk semangat cinta akan negara?",
+     "markah": 10,
+     "skema": [
+      {
+       "isi": "Mempelajari sejarah perjuangan tokoh negara",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghormati lagu Negaraku dan Jalur Gemilang",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyertai sambutan Hari Kebangsaan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mematuhi undang-undang dan peraturan sekolah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Bergaul dengan rakan pelbagai kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menggunakan bahasa kebangsaan dengan bangga",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Belajar bersungguh-sungguh untuk menyumbang kepada negara",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyokong barangan buatan Malaysia",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menjaga kemudahan awam",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menolak berita palsu yang menggugat perpaduan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyertai khidmat masyarakat",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4b02-b2",
+   "bahagian": "B",
+   "tajuk": "Nasionalisme di Asia Tenggara",
+   "sub": "2.4",
+   "soalan": [
+    {
+     "teks": "Terangkan perkembangan nasionalisme di Filipina sehingga Revolusi 1896.",
+     "markah": 6,
+     "skema": [
+      {
+       "isi": "Gerakan Propaganda dipimpin oleh Jose Rizal",
+       "bukti": [
+        {
+         "ms": 28,
+         "petikan": "dipimpin oleh Jose Rizal"
+        }
+       ]
+      },
+      {
+       "isi": "Menuntut hak yang sama seperti bangsa Sepanyol",
+       "bukti": [
+        {
+         "ms": 28,
+         "petikan": "mempunyai hak yang sama seperti bangsa Sepanyol"
+        }
+       ]
+      },
+      {
+       "isi": "Liga Filipina ditubuhkan pada tahun 1892",
+       "bukti": [
+        {
+         "ms": 28,
+         "petikan": "Jose Rizal menubuhkan Liga Filipina"
+        }
+       ]
+      },
+      {
+       "isi": "Kegagalan Gerakan Propaganda mencetuskan idea yang lebih radikal",
+       "bukti": [
+        {
+         "ms": 28,
+         "petikan": "Kegagalan Gerakan Propaganda mencetuskan idea"
+        }
+       ]
+      },
+      {
+       "isi": "Bonifacio menubuhkan Katipunan",
+       "bukti": [
+        {
+         "ms": 28,
+         "petikan": "Bonifacio menubuhkan"
+        }
+       ]
+      },
+      {
+       "isi": "Akhbar Kalayan menyebarkan idea revolusi",
+       "bukti": [
+        {
+         "ms": 28,
+         "petikan": "menggunakan akhbar Kalayan"
+        }
+       ]
+      },
+      {
+       "isi": "Katipunan melancarkan Revolusi Filipina pada tahun 1896",
+       "bukti": [
+        {
+         "ms": 28,
+         "petikan": "melancarkan Revolusi Filipina pada tahun 1896"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Jelaskan usaha Raja Thailand mempertahankan kedaulatan negara.",
+     "markah": 6,
+     "skema": [
+      {
+       "isi": "Membina hubungan baik dengan kuasa Barat",
+       "bukti": [
+        {
+         "ms": 31,
+         "petikan": "Raja Mongkut membina hubungan baik dengan kuasa Barat"
+        }
+       ]
+      },
+      {
+       "isi": "Melaksanakan birokrasi Barat",
+       "bukti": [
+        {
+         "ms": 31,
+         "petikan": "langkah pemodenan dengan melaksanakan birokrasi Barat"
+        }
+       ]
+      },
+      {
+       "isi": "Membawa masuk penasihat Barat untuk melatih pegawai tempatan",
+       "bukti": [
+        {
+         "ms": 31,
+         "petikan": "untuk melatih pegawai tempatan"
+        }
+       ]
+      },
+      {
+       "isi": "Memodenkan kewangan, pelabuhan, kastam, ketenteraan dan polis",
+       "bukti": [
+        {
+         "ms": 31,
+         "petikan": "pentadbiran kewangan, pelabuhan, kastam, ketenteraan"
+        }
+       ]
+      },
+      {
+       "isi": "Membawa masuk guru dari Barat",
+       "bukti": [
+        {
+         "ms": 31,
+         "petikan": "Guru dari Barat, terutamanya British turut dibawa masuk"
+        }
+       ]
+      },
+      {
+       "isi": "Raja Chulalongkorn meneruskan pemodenan dan dasar terbuka",
+       "bukti": [
+        {
+         "ms": 31,
+         "petikan": "diteruskan oleh putera baginda, iaitu Raja Chulalongkorn"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Pada pendapat anda, bagaimanakah negara kita dapat mengekalkan kemerdekaan?",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Memelihara perpaduan antara kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengukuhkan pasukan keselamatan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengukuhkan ekonomi negara",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengadakan hubungan baik dengan negara lain",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghayati Rukun Negara",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mematuhi Perlembagaan Persekutuan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menguasai ilmu dan teknologi",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Memilih pemimpin yang berwibawa",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghargai jasa pejuang kemerdekaan",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

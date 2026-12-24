@@ -45,6 +45,10 @@ button:disabled{opacity:.45;cursor:default}
 .dua{display:grid;gap:36px}
 .babs li{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:8px;padding:10px 0;border-top:1px solid var(--garis)}
 .babs .tiada{color:var(--lembut)}.babs .angka{font-weight:800}
+.babs li{align-items:center}.babs button{min-height:44px;padding:8px 14px}
+.pilih-bab{display:block;margin:0 0 24px;max-width:520px}.pilih-bab span{display:block;font-weight:700;margin-bottom:6px}
+select{width:100%;min-height:48px;font:16px/1.3 "Atkinson Hyperlegible",Verdana,sans-serif;padding:10px 12px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);text-overflow:ellipsis}
+.hero select{background:#fff;color:var(--atas);border-color:var(--atas)}.hero .pilih-bab{margin:16px 0}
 .kecil{font-size:.9rem;color:var(--lembut)}
 
 fieldset{border:0;padding:0;margin:0 0 24px}legend{font-weight:700;margin-bottom:8px;padding:0}

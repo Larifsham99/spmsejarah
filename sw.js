@@ -1,6 +1,6 @@
 // Rangkaian dahulu supaya pembetulan soalan sampai segera; cache digunakan apabila luar talian.
-const CACHE = 'spmsejarah-1';
-const FAIL = ['./', 'index.html', 'gaya.css', 'ikon.svg', 'manifest.json', 'src/app.js', 'src/enjin.js', 'src/storan.js', 'data/bab.json', 'data/format.json', 'data/t4-b01.json'];
+const CACHE = 'spmsejarah-2';
+const FAIL = ['./', 'index.html', 'gaya.css', 'ikon.svg', 'manifest.json', 'src/app.js', 'src/enjin.js', 'src/storan.js', 'data/bab.json', 'data/format.json', 'data/t4-b01.json', 'data/t4-b02.json', 'data/t5-b02.json'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FAIL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('spmsejarah-') && x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

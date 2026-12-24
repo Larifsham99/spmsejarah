@@ -57,10 +57,10 @@ export function perluUlang(kemajuan, bank, kini = Date.now()) {
     .sort((a, b) => kemajuan[a.id].ulang.bila - kemajuan[b.id].ulang.bila);
 }
 
-export function pencapaian(kemajuan, bank) {
+export function pencapaian(kemajuan, bank, kunci = q => q.sub) {
   const h = {};
   for (const q of bank) {
-    const s = h[q.sub] ??= { jumlah: 0, dijawab: 0, betul: 0, peratus: null };
+    const s = h[kunci(q)] ??= { jumlah: 0, dijawab: 0, betul: 0, peratus: null };
     s.jumlah++;
     const k = kemajuan[q.id];
     if (!k) continue;

@@ -1,0 +1,1774 @@
+{
+ "id": "t5-b02",
+ "tingkatan": 5,
+ "bab": 2,
+ "tajuk": "Perlembagaan Persekutuan",
+ "sumber": {
+  "nama": "Sejarah Tingkatan 5 (KSSM)",
+  "penulis": "Dr. Mohd bin Samsudin, Dr. Azharudin bin Mohamed Dali, Ridzuan bin Hasan, Ishak bin Saidoo",
+  "penerbit": "Dewan Bahasa dan Pustaka untuk Kementerian Pendidikan Malaysia",
+  "tahun": 2020,
+  "isbn": "978-983-49-2870-4",
+  "url": "https://ecentral.my/buku-teks-sejarah-tingkatan-5/"
+ },
+ "garisMasa": [
+  {
+   "nama": "Charter of Justice I",
+   "abad": "1807",
+   "bukti": [
+    {
+     "ms": 24,
+     "petikan": "Charter of Justice I – 1807"
+    }
+   ]
+  },
+  {
+   "nama": "Charter of Justice II",
+   "abad": "1826",
+   "bukti": [
+    {
+     "ms": 24,
+     "petikan": "Charter of Justice II – 1826"
+    }
+   ]
+  },
+  {
+   "nama": "Charter of Justice III",
+   "abad": "1855",
+   "bukti": [
+    {
+     "ms": 24,
+     "petikan": "Charter of Justice III – 1855"
+    }
+   ]
+  },
+  {
+   "nama": "Mesyuarat pertama Majlis Negeri Perak",
+   "abad": "1877",
+   "bukti": [
+    {
+     "ms": 25,
+     "petikan": "Majlis Negeri Perak pada tahun 1877"
+    }
+   ]
+  },
+  {
+   "nama": "Persekutuan Tanah Melayu",
+   "abad": "1948",
+   "bukti": [
+    {
+     "ms": 26,
+     "petikan": "Perjanjian Persekutuan Tanah Melayu 1948"
+    }
+   ]
+  },
+  {
+   "nama": "Pilihan raya umum",
+   "abad": "1955",
+   "bukti": [
+    {
+     "ms": 29,
+     "petikan": "pilihan raya umum pada tahun 1955"
+    }
+   ]
+  },
+  {
+   "nama": "Perlembagaan Persekutuan Tanah Melayu",
+   "abad": "1957",
+   "bukti": [
+    {
+     "ms": 27,
+     "petikan": "Tanah Melayu 1957 disesuaikan"
+    }
+   ]
+  },
+  {
+   "nama": "Pindaan selepas pembentukan Malaysia",
+   "abad": "1963",
+   "bukti": [
+    {
+     "ms": 30,
+     "petikan": "Pindaan Perlembagaan 1963"
+    }
+   ]
+  },
+  {
+   "nama": "Pindaan pemisahan Singapura",
+   "abad": "1965",
+   "bukti": [
+    {
+     "ms": 31,
+     "petikan": "Pindaan Perlembagaan 1965"
+    }
+   ]
+  },
+  {
+   "nama": "Jawatan Ketua Hakim Sarawak dan Sabah",
+   "abad": "1994",
+   "bukti": [
+    {
+     "ms": 30,
+     "petikan": "Hakim Sarawak dan Sabah"
+    }
+   ]
+  }
+ ],
+ "tokoh": [
+  {
+   "nama": "Raja Muda Yusuf",
+   "peranan": "Mempengerusikan mesyuarat pertama Majlis Negeri Perak.",
+   "bukti": [
+    {
+     "ms": 25,
+     "petikan": "Raja Muda Yusuf menjadi titik tolak"
+    }
+   ]
+  },
+  {
+   "nama": "Tunku Abdul Rahman Putra al-Haj",
+   "peranan": "Membawa usul pindaan Singapura di Parlimen.",
+   "bukti": [
+    {
+     "ms": 31,
+     "petikan": "Tunku Abdul Rahman Putra al-Haj selaku Perdana Menteri Malaysia"
+    }
+   ]
+  }
+ ],
+ "nota": [
+  {
+   "sub": "2.1",
+   "tajuk": "Latar belakang Perlembagaan Persekutuan",
+   "poin": [
+    {
+     "teks": "Perlembagaan ialah undang-undang tertinggi dan teras pemerintahan negara.",
+     "bukti": [
+      {
+       "ms": 22,
+       "petikan": "Perlembagaan merupakan undang-undang tertinggi sebagai teras pemerintahan"
+      }
+     ]
+    },
+    {
+     "teks": "Asas pertama: undang-undang negeri Melayu, seperti Hukum Kanun Pahang dan Undang-Undang 99 Perak.",
+     "bukti": [
+      {
+       "ms": 22,
+       "petikan": "Hukum Kanun Pahang, Undang-Undang Kedah, Undang-Undang Johor"
+      }
+     ]
+    },
+    {
+     "teks": "Asas kedua: undang-undang Inggeris, seperti Charter of Justice di Negeri-negeri Selat.",
+     "bukti": [
+      {
+       "ms": 23,
+       "petikan": "British memperkenalkan undang-undang di Negeri-negeri Selat"
+      }
+     ]
+    },
+    {
+     "teks": "Di Sarawak, Council Negri diberi kuasa membuat undang-undang.",
+     "bukti": [
+      {
+       "ms": 24,
+       "petikan": "kepada badan membuat undang-undang, iaitu Council Negri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "2.2",
+   "tajuk": "Sejarah penggubalan perlembagaan",
+   "poin": [
+    {
+     "teks": "1877: Majlis Negeri Perak bermesyuarat buat kali pertama untuk menggubal undang-undang.",
+     "bukti": [
+      {
+       "ms": 25,
+       "petikan": "Mesyuarat pertama Majlis Negeri Perak pada tahun 1877"
+      }
+     ]
+    },
+    {
+     "teks": "1946: undang-undang NNS, NNMB dan NNMTB digubal oleh majlis yang berlainan.",
+     "bukti": [
+      {
+       "ms": 26,
+       "petikan": "digubal oleh Majlis Persekutuan"
+      }
+     ]
+    },
+    {
+     "teks": "1948: Perjanjian Persekutuan Tanah Melayu menyatukan negeri Melayu, Melaka dan Pulau Pinang.",
+     "bukti": [
+      {
+       "ms": 26,
+       "petikan": "Perjanjian Persekutuan Tanah Melayu 1948 merupakan titik penting"
+      }
+     ]
+    },
+    {
+     "teks": "1957: Suruhanjaya Reid. Perlembagaan mengikut model Westminster dan berkuat kuasa pada 31 Ogos 1957.",
+     "bukti": [
+      {
+       "ms": 27,
+       "petikan": "Persekutuan Tanah Melayu atau Suruhanjaya Reid"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "2.3",
+   "tajuk": "Ciri utama Perlembagaan Persekutuan",
+   "poin": [
+    {
+     "teks": "Ciri tradisional: pemerintahan beraja, agama Islam, bahasa Melayu, kedudukan orang Melayu dan bumiputera.",
+     "bukti": [
+      {
+       "ms": 29,
+       "petikan": "Kedudukan Orang Melayu dan Bumiputera"
+      }
+     ]
+    },
+    {
+     "teks": "Ciri moden: Kerajaan Persekutuan, Demokrasi Berparlimen, kewarganegaraan.",
+     "bukti": [
+      {
+       "ms": 29,
+       "petikan": "2. Sistem Demokrasi Berparlimen"
+      }
+     ]
+    },
+    {
+     "teks": "Yang di-Pertuan Agong ialah pemerintah tertinggi dan mempunyai kuasa mengampun.",
+     "bukti": [
+      {
+       "ms": 28,
+       "petikan": "termasuklah kuasa mengampun dan menangguhkan hukuman"
+      }
+     ]
+    },
+    {
+     "teks": "Suruhanjaya Pilihan Raya memastikan pilihan raya adil.",
+     "bukti": [
+      {
+       "ms": 29,
+       "petikan": "maka ditubuhkan Suruhanjaya Pilihan Raya"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "2.4",
+   "tajuk": "Pindaan 1963 dan 1965",
+   "poin": [
+    {
+     "teks": "1963: struktur Mahkamah Atasan, Mahkamah Tinggi Borneo dan jawatan Yang di-Pertua Negeri.",
+     "bukti": [
+      {
+       "ms": 30,
+       "petikan": "iaitu struktur Mahkamah Atasan, pembentukan Mahkamah Tinggi Borneo dan jawatan Yang di-Pertua Negeri"
+      }
+     ]
+    },
+    {
+     "teks": "Mahkamah Tinggi Borneo menguruskan soal kehakiman di Sarawak dan Sabah.",
+     "bukti": [
+      {
+       "ms": 30,
+       "petikan": "menguruskan soal kehakiman"
+      }
+     ]
+    },
+    {
+     "teks": "1965: Parlimen meluluskan usul yang membolehkan Singapura keluar daripada Malaysia.",
+     "bukti": [
+      {
+       "ms": 31,
+       "petikan": "Parlimen meluluskan usul ini yang membolehkan"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soalan": [
+  {
+   "id": "t5b02-01",
+   "sub": "2.1",
+   "aras": "rendah",
+   "soalan": "Apakah yang dimaksudkan dengan perlembagaan?",
+   "pilihan": [
+    "Undang-undang tertinggi negara",
+    "Perjanjian dagang antara negara",
+    "Adat istiadat istana",
+    "Laporan tahunan kerajaan"
+   ],
+   "jawapan": 0,
+   "huraian": "Perlembagaan menjadi teras pemerintahan sesebuah negara.",
+   "bukti": [
+    {
+     "ms": 22,
+     "petikan": "Perlembagaan merupakan undang-undang tertinggi sebagai teras pemerintahan"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-02",
+   "sub": "2.1",
+   "aras": "rendah",
+   "soalan": "Di manakah British memperkenalkan Charter of Justice?",
+   "pilihan": [
+    "Negeri-negeri Selat",
+    "Negeri-negeri Melayu Tidak Bersekutu",
+    "Sabah",
+    "Sarawak"
+   ],
+   "jawapan": 0,
+   "huraian": "Charter of Justice diperkenalkan di Negeri-negeri Selat, iaitu Melaka, Pulau Pinang dan Singapura.",
+   "bukti": [
+    {
+     "ms": 23,
+     "petikan": "British memperkenalkan undang-undang di Negeri-negeri Selat"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-03",
+   "sub": "2.1",
+   "aras": "rendah",
+   "soalan": "Charter of Justice I (1807) mewujudkan mahkamah di mana?",
+   "pilihan": [
+    "Pulau Pinang",
+    "Melaka",
+    "Singapura",
+    "Perak"
+   ],
+   "jawapan": 0,
+   "huraian": "Charter of Justice I mewujudkan mahkamah di Pulau Pinang.",
+   "bukti": [
+    {
+     "ms": 24,
+     "petikan": "Mewujudkan mahkamah di Pulau Pinang"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-04",
+   "sub": "2.1",
+   "aras": "rendah",
+   "soalan": "Apakah peranan Charter of Justice II (1826)?",
+   "pilihan": [
+    "Menyatukan mahkamah di Singapura, Melaka dan Pulau Pinang",
+    "Mewujudkan Mahkamah Tinggi Borneo",
+    "Menubuhkan Majlis Negeri Perak",
+    "Memisahkan Singapura daripada Malaysia"
+   ],
+   "jawapan": 0,
+   "huraian": "Mahkamah di ketiga-tiga Negeri Selat disatukan oleh Charter of Justice II.",
+   "bukti": [
+    {
+     "ms": 24,
+     "petikan": "Menyatukan mahkamah di Singapura"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-05",
+   "sub": "2.1",
+   "aras": "rendah",
+   "soalan": "Apakah badan yang diberi kuasa membuat undang-undang oleh Perlembagaan Sarawak 1956?",
+   "pilihan": [
+    "Council Negri",
+    "Majlis Undangan Persekutuan",
+    "Majlis Raja-Raja",
+    "Dewan Negara"
+   ],
+   "jawapan": 0,
+   "huraian": "Council Negri atau Majlis Negeri mengandungi 45 orang ahli.",
+   "bukti": [
+    {
+     "ms": 24,
+     "petikan": "kepada badan membuat undang-undang, iaitu Council Negri"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-06",
+   "sub": "2.1",
+   "aras": "rendah",
+   "soalan": "The Sarawak Application of Laws Ordinance 1949 menggunakan undang-undang dari negara manakah?",
+   "pilihan": [
+    "England",
+    "Belanda",
+    "Amerika Syarikat",
+    "India"
+   ],
+   "jawapan": 0,
+   "huraian": "Ordinan ini menggunakan The Common Law of England.",
+   "bukti": [
+    {
+     "ms": 23,
+     "petikan": "menggunakan The Common Law of England"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-07",
+   "sub": "2.2",
+   "aras": "rendah",
+   "soalan": "Siapakah yang mempengerusikan mesyuarat pertama Majlis Negeri Perak?",
+   "pilihan": [
+    "Raja Muda Yusuf",
+    "Sir Hugh Low",
+    "Sir Gerald Templer",
+    "Tunku Abdul Rahman"
+   ],
+   "jawapan": 0,
+   "huraian": "Mesyuarat itu menjadi titik tolak pembentukan undang-undang negara.",
+   "bukti": [
+    {
+     "ms": 25,
+     "petikan": "Raja Muda Yusuf menjadi titik tolak"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-08",
+   "sub": "2.2",
+   "aras": "rendah",
+   "soalan": "Bilakah mesyuarat pertama Majlis Negeri Perak diadakan?",
+   "pilihan": [
+    "1877",
+    "1807",
+    "1896",
+    "1948"
+   ],
+   "jawapan": 0,
+   "huraian": "Mesyuarat pertama diadakan pada tahun 1877.",
+   "bukti": [
+    {
+     "ms": 25,
+     "petikan": "Mesyuarat pertama Majlis Negeri Perak pada tahun 1877"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-09",
+   "sub": "2.2",
+   "aras": "rendah",
+   "soalan": "Apakah badan perundangan di Malaysia?",
+   "pilihan": [
+    "Parlimen",
+    "Suruhanjaya Pilihan Raya",
+    "Mahkamah Persekutuan",
+    "Jemaah Hakim"
+   ],
+   "jawapan": 0,
+   "huraian": "Parlimen berkuasa penuh membentuk undang-undang negara.",
+   "bukti": [
+    {
+     "ms": 25,
+     "petikan": "badan perundangan dinamakan Parlimen"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-10",
+   "sub": "2.2",
+   "aras": "rendah",
+   "soalan": "Pada tahun 1946, siapakah yang menggubal undang-undang di Negeri-negeri Melayu Bersekutu?",
+   "pilihan": [
+    "Majlis Persekutuan",
+    "Council Negri",
+    "Suruhanjaya Reid",
+    "Dewan Rakyat"
+   ],
+   "jawapan": 0,
+   "huraian": "Undang-undang NNMB digubal oleh Majlis Persekutuan. Undang-undang NNMTB pula digubal oleh Majlis Negeri.",
+   "bukti": [
+    {
+     "ms": 26,
+     "petikan": "digubal oleh Majlis Persekutuan"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-11",
+   "sub": "2.2",
+   "aras": "rendah",
+   "soalan": "Apakah nama lain bagi Suruhanjaya Perlembagaan Persekutuan Tanah Melayu?",
+   "pilihan": [
+    "Suruhanjaya Reid",
+    "Suruhanjaya Cobbold",
+    "Suruhanjaya Pilihan Raya",
+    "Jawatankuasa Kerja"
+   ],
+   "jawapan": 0,
+   "huraian": "Suruhanjaya ini menyediakan laporan yang menjadi asas Perlembagaan Persekutuan Tanah Melayu 1957.",
+   "bukti": [
+    {
+     "ms": 27,
+     "petikan": "Persekutuan Tanah Melayu atau Suruhanjaya Reid"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-12",
+   "sub": "2.2",
+   "aras": "rendah",
+   "soalan": "Model manakah yang disesuaikan untuk Perlembagaan Persekutuan Tanah Melayu 1957?",
+   "pilihan": [
+    "Westminster",
+    "Republik",
+    "Komunis",
+    "Konfederasi"
+   ],
+   "jawapan": 0,
+   "huraian": "Model Westminster diambil dari Britain.",
+   "bukti": [
+    {
+     "ms": 27,
+     "petikan": "disesuaikan dengan model Westminster"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-13",
+   "sub": "2.2",
+   "aras": "rendah",
+   "soalan": "Bilakah Perlembagaan Persekutuan Tanah Melayu mula berkuat kuasa?",
+   "pilihan": [
+    "31 Ogos 1957",
+    "16 September 1963",
+    "9 Ogos 1965",
+    "1 Februari 1948"
+   ],
+   "jawapan": 0,
+   "huraian": "Perlembagaan ini berkuat kuasa sejurus selepas kemerdekaan.",
+   "bukti": [
+    {
+     "ms": 27,
+     "petikan": "31 Ogos 1957. Perlembagaan ini juga menjadi asas"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-14",
+   "sub": "2.3",
+   "aras": "rendah",
+   "soalan": "Siapakah pemerintah tertinggi negara menurut Perlembagaan Persekutuan?",
+   "pilihan": [
+    "Yang di-Pertuan Agong",
+    "Perdana Menteri",
+    "Ketua Hakim Negara",
+    "Yang di-Pertua Negeri"
+   ],
+   "jawapan": 0,
+   "huraian": "Perlembagaan memperuntukkan Yang di-Pertuan Agong sebagai pemerintah tertinggi negara.",
+   "bukti": [
+    {
+     "ms": 28,
+     "petikan": "sebagai pemerintah tertinggi negara"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-15",
+   "sub": "2.3",
+   "aras": "rendah",
+   "soalan": "Perjanjian manakah yang mula memperkenalkan kewarganegaraan Persekutuan?",
+   "pilihan": [
+    "Perjanjian Persekutuan Tanah Melayu 1948",
+    "Perjanjian Pangkor 1874",
+    "Charter of Justice 1826",
+    "Perjanjian Malaysia 1963"
+   ],
+   "jawapan": 0,
+   "huraian": "Sebelum tahun 1948, tidak ada satu kewarganegaraan yang sama bagi seluruh negara.",
+   "bukti": [
+    {
+     "ms": 28,
+     "petikan": "1948 melalui Perjanjian Persekutuan Tanah Melayu"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-16",
+   "sub": "2.3",
+   "aras": "rendah",
+   "soalan": "Badan manakah yang bertanggungjawab menjalankan pilihan raya?",
+   "pilihan": [
+    "Suruhanjaya Pilihan Raya",
+    "Parlimen",
+    "Majlis Raja-Raja",
+    "Mahkamah Persekutuan"
+   ],
+   "jawapan": 0,
+   "huraian": "Suruhanjaya Pilihan Raya ditubuhkan supaya pilihan raya dijalankan dengan adil.",
+   "bukti": [
+    {
+     "ms": 29,
+     "petikan": "maka ditubuhkan Suruhanjaya Pilihan Raya"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-17",
+   "sub": "2.3",
+   "aras": "rendah",
+   "soalan": "Pilihan raya umum pada tahun manakah yang menjadi asas demokrasi di negara kita?",
+   "pilihan": [
+    "1955",
+    "1948",
+    "1963",
+    "1969"
+   ],
+   "jawapan": 0,
+   "huraian": "Pilihan raya umum 1955 diadakan sebelum negara merdeka.",
+   "bukti": [
+    {
+     "ms": 29,
+     "petikan": "pilihan raya umum pada tahun 1955"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-18",
+   "sub": "2.4",
+   "aras": "rendah",
+   "soalan": "Di manakah pusat jawatan Ketua Hakim Borneo?",
+   "pilihan": [
+    "Kuching",
+    "Kota Kinabalu",
+    "Labuan",
+    "Miri"
+   ],
+   "jawapan": 0,
+   "huraian": "Jawatan ini diwujudkan pada tahun 1963. Pada tahun 1994, namanya diubah kepada Ketua Hakim Sarawak dan Sabah.",
+   "bukti": [
+    {
+     "ms": 30,
+     "petikan": "berpusat di Kuching, Sarawak"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-19",
+   "sub": "2.4",
+   "aras": "rendah",
+   "soalan": "Semasa Malaysia dibentuk, apakah gelaran ketua negeri Sarawak dan Sabah?",
+   "pilihan": [
+    "Yang di-Pertua Negeri",
+    "Yang di-Pertuan Agong",
+    "Yang Dipertuan Besar",
+    "Pesuruhjaya Tinggi"
+   ],
+   "jawapan": 0,
+   "huraian": "Yang di-Pertua Negeri dilantik oleh Yang di-Pertuan Agong.",
+   "bukti": [
+    {
+     "ms": 31,
+     "petikan": "Sarawak dan Sabah diketuai oleh Yang di-Pertua Negeri"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-20",
+   "sub": "2.4",
+   "aras": "rendah",
+   "soalan": "Siapakah yang membawa usul pindaan Singapura di Parlimen pada tahun 1965?",
+   "pilihan": [
+    "Tunku Abdul Rahman Putra al-Haj",
+    "Tun Abdul Razak Hussein",
+    "Sir Gerald Templer",
+    "Raja Muda Yusuf"
+   ],
+   "jawapan": 0,
+   "huraian": "Usul pindaan itu dibawa oleh Tunku Abdul Rahman selaku Perdana Menteri.",
+   "bukti": [
+    {
+     "ms": 31,
+     "petikan": "Tunku Abdul Rahman Putra al-Haj selaku Perdana Menteri Malaysia"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-21",
+   "sub": "2.1",
+   "aras": "sederhana",
+   "soalan": "Apakah undang-undang bertulis di negeri Melayu sebelum pengaruh British?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Charter of Justice ialah undang-undang yang dibawa oleh British ke Negeri-negeri Selat.",
+   "bukti": [
+    {
+     "ms": 22,
+     "petikan": "Hukum Kanun Pahang, Undang-Undang Kedah, Undang-Undang Johor"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Hukum Kanun Pahang",
+    "Undang-Undang Kedah",
+    "Charter of Justice",
+    "Undang-Undang 99 Perak"
+   ]
+  },
+  {
+   "id": "t5b02-22",
+   "sub": "2.1",
+   "aras": "sederhana",
+   "soalan": "Apakah matlamat Charter of Justice diperkenalkan?",
+   "pilihan": [
+    "Melindungi penduduk daripada penindasan",
+    "Mengurangkan kuasa Parlimen England",
+    "Memperkenalkan pilihan raya",
+    "Menyatukan negeri-negeri Melayu"
+   ],
+   "jawapan": 0,
+   "huraian": "Charter of Justice bertujuan melindungi penduduk asal daripada penindasan dan ketidakadilan.",
+   "bukti": [
+    {
+     "ms": 24,
+     "petikan": "untuk melindungi penduduk asal daripada penindasan dan ketidakadilan"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-23",
+   "sub": "2.2",
+   "aras": "sederhana",
+   "soalan": "Apakah kandungan Persekutuan Tanah Melayu 1948?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Kandungannya termasuk pentadbiran, kuasa raja Melayu, perundangan dan kewarganegaraan. Mahkamah Tinggi Borneo diwujudkan melalui pindaan 1963.",
+   "bukti": [
+    {
+     "ms": 26,
+     "petikan": "pentadbiran, kuasa raja Melayu, perundangan dan kewarganegaraan"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Pentadbiran",
+    "Kuasa raja Melayu",
+    "Kewarganegaraan",
+    "Penubuhan Mahkamah Tinggi Borneo"
+   ]
+  },
+  {
+   "id": "t5b02-24",
+   "sub": "2.2",
+   "aras": "sederhana",
+   "soalan": "Apakah terma rujukan utama dalam penggubalan perlembagaan 1957?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Terma lain termasuk menjamin kedudukan istimewa orang Melayu serta kepentingan sah kaum lain, dan Parlimen yang mempunyai dua dewan.",
+   "bukti": [
+    {
+     "ms": 27,
+     "petikan": "Menjamin kedudukan Raja-raja Melayu"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Kerajaan Persekutuan yang kukuh",
+    "Menjamin kedudukan Raja-raja Melayu",
+    "Menghapuskan kerajaan negeri",
+    "Kewarganegaraan yang sama"
+   ]
+  },
+  {
+   "id": "t5b02-25",
+   "sub": "2.3",
+   "aras": "sederhana",
+   "soalan": "Apakah ciri tradisional dalam Perlembagaan Persekutuan?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Ciri tradisional yang keempat ialah kedudukan orang Melayu dan bumiputera. Kewarganegaraan ialah ciri moden.",
+   "bukti": [
+    {
+     "ms": 28,
+     "petikan": "Kesultanan atau Pemerintahan Beraja"
+    },
+    {
+     "ms": 29,
+     "petikan": "Kedudukan Orang Melayu dan Bumiputera"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Pemerintahan beraja",
+    "Agama Islam",
+    "Bahasa Melayu",
+    "Kewarganegaraan"
+   ]
+  },
+  {
+   "id": "t5b02-26",
+   "sub": "2.3",
+   "aras": "sederhana",
+   "soalan": "Apakah ciri moden dalam Perlembagaan Persekutuan?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Tiga ciri moden ialah Kerajaan Persekutuan, sistem Demokrasi Berparlimen dan kewarganegaraan.",
+   "bukti": [
+    {
+     "ms": 28,
+     "petikan": "1. Kerajaan Persekutuan"
+    },
+    {
+     "ms": 29,
+     "petikan": "2. Sistem Demokrasi Berparlimen"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Kerajaan Persekutuan",
+    "Demokrasi Berparlimen",
+    "Bahasa Melayu",
+    "Kewarganegaraan"
+   ]
+  },
+  {
+   "id": "t5b02-27",
+   "sub": "2.3",
+   "aras": "sederhana",
+   "soalan": "Di bawah kuasa siapakah hal agama Islam bagi negeri yang tidak beraja?",
+   "pilihan": [
+    "Yang di-Pertuan Agong",
+    "Perdana Menteri",
+    "Majlis Undangan",
+    "Suruhanjaya Pilihan Raya"
+   ],
+   "jawapan": 0,
+   "huraian": "Di negeri beraja, agama Islam terletak di bawah kuasa raja masing-masing. Di negeri tidak beraja dan Wilayah Persekutuan, kuasanya terletak pada Yang di-Pertuan Agong.",
+   "bukti": [
+    {
+     "ms": 29,
+     "petikan": "ini terletak di bawah kuasa Yang di-Pertuan Agong"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-28",
+   "sub": "2.3",
+   "aras": "sederhana",
+   "soalan": "Apakah tujuan utama pilihan raya?",
+   "pilihan": [
+    "Memberikan kebebasan kepada rakyat memilih wakil",
+    "Melantik hakim Mahkamah Persekutuan",
+    "Memilih Yang di-Pertuan Agong",
+    "Meminda sempadan negara"
+   ],
+   "jawapan": 0,
+   "huraian": "Rakyat memilih wakil, dan wakil itu menubuhkan kerajaan.",
+   "bukti": [
+    {
+     "ms": 29,
+     "petikan": "memberikan kebebasan kepada rakyat memilih wakil"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-29",
+   "sub": "2.3",
+   "aras": "sederhana",
+   "soalan": "Apakah tanggungjawab Yang di-Pertuan Agong berkaitan dengan kaum di Malaysia?",
+   "pilihan": [
+    "Memelihara kedudukan istimewa bumiputera dan kepentingan sah kaum lain",
+    "Menentukan bahasa ibunda setiap kaum",
+    "Menjalankan pilihan raya bagi setiap kaum",
+    "Mengutip cukai daripada setiap kaum"
+   ],
+   "jawapan": 0,
+   "huraian": "Baginda memelihara kedudukan istimewa orang Melayu dan bumiputera Sarawak dan Sabah serta kepentingan sah kaum lain.",
+   "bukti": [
+    {
+     "ms": 29,
+     "petikan": "kedudukan istimewa orang Melayu dan bumiputera Sarawak dan Sabah"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-30",
+   "sub": "2.4",
+   "aras": "sederhana",
+   "soalan": "Mengapakah Perlembagaan Persekutuan dipinda pada tahun 1963?",
+   "pilihan": [
+    "Menyesuaikan peruntukan bagi negeri baharu",
+    "Mengeluarkan Singapura daripada Malaysia",
+    "Menghapuskan pemerintahan beraja",
+    "Memperkenalkan Charter of Justice"
+   ],
+   "jawapan": 0,
+   "huraian": "Pindaan ini dibuat selepas penggabungan Persekutuan Tanah Melayu, Sarawak, Sabah dan Singapura.",
+   "bukti": [
+    {
+     "ms": 30,
+     "petikan": "bertujuan menyesuaikan peruntukan negeri"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-31",
+   "sub": "2.4",
+   "aras": "sederhana",
+   "soalan": "Apakah peranan Mahkamah Persekutuan?",
+   "pilihan": [
+    "Mendengar pertikaian antara Kerajaan Persekutuan dengan Kerajaan Negeri",
+    "Menggubal undang-undang negara",
+    "Melantik Yang di-Pertua Negeri",
+    "Menjalankan pilihan raya negeri"
+   ],
+   "jawapan": 0,
+   "huraian": "Mahkamah Persekutuan juga mendengar persoalan perlembagaan.",
+   "bukti": [
+    {
+     "ms": 30,
+     "petikan": "perlembagaan dan pertikaian antara Kerajaan Persekutuan dengan Kerajaan Negeri"
+    }
+   ]
+  },
+  {
+   "id": "t5b02-32",
+   "sub": "2.4",
+   "aras": "sederhana",
+   "soalan": "Apakah perkara berkaitan dengan Singapura yang dimansuhkan daripada Perlembagaan Malaysia pada tahun 1965?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Perkara lain yang dimansuhkan termasuk hubungan luar negara.",
+   "bukti": [
+    {
+     "ms": 31,
+     "petikan": "imigresen, kewangan, hubungan luar negara dan pertahanan"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Imigresen",
+    "Kewangan",
+    "Pertahanan",
+    "Bahasa kebangsaan"
+   ]
+  },
+  {
+   "id": "t5b02-33",
+   "sub": "2.1",
+   "aras": "tinggi",
+   "soalan": "Undang-undang Kesultanan Melayu Melaka mempengaruhi undang-undang negeri Melayu yang lain. Apakah yang dapat dirumuskan?",
+   "pilihan": [
+    "Tradisi perundangan Melayu diwarisi dan dikembangkan",
+    "Negeri Melayu tidak pernah mempunyai undang-undang",
+    "British menggubal semua undang-undang Melayu",
+    "Undang-undang Melaka hanya digunakan di Melaka"
+   ],
+   "jawapan": 0,
+   "huraian": "Pengaruh Hukum Kanun Melaka menunjukkan kesinambungan tradisi perundangan sebelum British datang.",
+   "bukti": [
+    {
+     "ms": 22,
+     "petikan": "mempengaruhi kandungan undang-undang bertulis di negeri Melayu"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b02-34",
+   "sub": "2.2",
+   "aras": "tinggi",
+   "soalan": "Terma rujukan 1957 menjamin kedudukan istimewa orang Melayu dan kepentingan sah kaum lain. Apakah nilai yang tergambar?",
+   "pilihan": [
+    "Tolak ansur antara kaum",
+    "Persaingan antara negeri",
+    "Kebergantungan kepada British",
+    "Penolakan terhadap raja"
+   ],
+   "jawapan": 0,
+   "huraian": "Kedua-dua kepentingan dijamin bersama. Ini menunjukkan semangat tolak ansur dalam pembinaan negara.",
+   "bukti": [
+    {
+     "ms": 27,
+     "petikan": "orang Melayu dan kepentingan sah kaum lain"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b02-35",
+   "sub": "2.2",
+   "aras": "tinggi",
+   "soalan": "Mengapakah perlembagaan sesebuah negara boleh dipinda?",
+   "pilihan": [
+    "Supaya sesuai dengan keperluan semasa",
+    "Supaya undang-undang tidak perlu dipatuhi",
+    "Supaya mahkamah dapat dihapuskan",
+    "Supaya kerajaan tidak perlu berubah"
+   ],
+   "jawapan": 0,
+   "huraian": "Negara berubah, contohnya apabila Malaysia dibentuk. Pindaan membolehkan perlembagaan kekal relevan.",
+   "bukti": [
+    {
+     "ms": 20,
+     "petikan": "perlembagaan dipinda bagi menyesuaikannya dengan keperluan semasa negara"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b02-36",
+   "sub": "2.3",
+   "aras": "tinggi",
+   "soalan": "Apakah kelebihan perlembagaan yang menggabungkan ciri tradisional dengan ciri moden?",
+   "pilihan": [
+    "Mengekalkan warisan sambil menyokong kemajuan",
+    "Menghapuskan semua adat tempatan",
+    "Menjadikan negara bergantung kepada Britain",
+    "Mengurangkan hak rakyat memilih wakil"
+   ],
+   "jawapan": 0,
+   "huraian": "Ciri tradisional memberikan kestabilan, manakala ciri moden menyokong kemajuan negara.",
+   "bukti": [
+    {
+     "ms": 28,
+     "petikan": "kestabilan serta kemajuan negara"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b02-37",
+   "sub": "2.3",
+   "aras": "tinggi",
+   "soalan": "Apakah akibat jika pilihan raya tidak dijalankan dengan adil?",
+   "pilihan": [
+    "Rakyat hilang kepercayaan terhadap kerajaan",
+    "Demokrasi menjadi lebih kukuh",
+    "Hak rakyat bertambah",
+    "Parlimen tidak memerlukan ahli"
+   ],
+   "jawapan": 0,
+   "huraian": "Suruhanjaya Pilihan Raya ditubuhkan untuk memastikan keadilan, kerana kerajaan memperoleh mandat daripada undi rakyat.",
+   "bukti": [
+    {
+     "ms": 29,
+     "petikan": "dapat dijalankan dengan adil"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b02-38",
+   "sub": "2.3",
+   "aras": "tinggi",
+   "soalan": "Bagaimanakah taraf kewarganegaraan yang sama menyumbang kepada negara?",
+   "pilihan": [
+    "Memupuk rasa kepunyaan dan perpaduan",
+    "Mengasingkan rakyat mengikut negeri",
+    "Mengekalkan kerakyatan British",
+    "Mengehadkan hak rakyat"
+   ],
+   "jawapan": 0,
+   "huraian": "Rakyat yang mempunyai taraf sama lebih mudah bersatu sebagai satu bangsa.",
+   "bukti": [
+    {
+     "ms": 28,
+     "petikan": "kewarganegaraan yang sama kepada rakyatnya"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b02-39",
+   "sub": "2.4",
+   "aras": "tinggi",
+   "soalan": "Pindaan 1963 memasukkan negeri baharu tanpa mengubah kedudukan negeri yang sedia ada. Apakah kepentingan pendekatan ini?",
+   "pilihan": [
+    "Keadilan kepada semua negeri terpelihara",
+    "Negeri lama kehilangan kuasanya",
+    "Negeri baharu ditadbir oleh British",
+    "Kerajaan Persekutuan dibubarkan"
+   ],
+   "jawapan": 0,
+   "huraian": "Negeri baharu diberi tempat, dan negeri sedia ada tidak dirugikan.",
+   "bukti": [
+    {
+     "ms": 30,
+     "petikan": "tanpa mengubah kedudukan negeri yang sedia ada"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b02-40",
+   "sub": "2.4",
+   "aras": "tinggi",
+   "soalan": "Pemisahan Singapura dilakukan melalui pindaan perlembagaan yang diluluskan oleh Parlimen. Apakah yang ditunjukkan?",
+   "pilihan": [
+    "Perubahan besar dibuat melalui proses undang-undang",
+    "Parlimen tidak mempunyai kuasa",
+    "Perlembagaan tidak boleh diubah",
+    "Mahkamah menentukan sempadan negara"
+   ],
+   "jawapan": 0,
+   "huraian": "Keluarnya Singapura diputuskan melalui usul yang dibentangkan dan diluluskan di Parlimen.",
+   "bukti": [
+    {
+     "ms": 31,
+     "petikan": "Parlimen meluluskan usul ini yang membolehkan"
+    }
+   ],
+   "jenis": "tafsiran"
+  }
+ ],
+ "kertas2": [
+  {
+   "id": "t5b02-a1",
+   "bahagian": "A",
+   "tajuk": "Asas pembentukan perlembagaan",
+   "sub": "2.1",
+   "soalan": [
+    {
+     "teks": "Nyatakan undang-undang bertulis di negeri Melayu sebelum kedatangan British.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Hukum Kanun Melaka",
+       "bukti": [
+        {
+         "ms": 22,
+         "petikan": "seperti Hukum Kanun Melaka dan Undang-Undang Laut Melaka"
+        }
+       ]
+      },
+      {
+       "isi": "Undang-Undang Laut Melaka",
+       "bukti": [
+        {
+         "ms": 22,
+         "petikan": "seperti Hukum Kanun Melaka dan Undang-Undang Laut Melaka"
+        }
+       ]
+      },
+      {
+       "isi": "Hukum Kanun Pahang",
+       "bukti": [
+        {
+         "ms": 22,
+         "petikan": "Hukum Kanun Pahang, Undang-Undang Kedah"
+        }
+       ]
+      },
+      {
+       "isi": "Undang-Undang Kedah",
+       "bukti": [
+        {
+         "ms": 22,
+         "petikan": "Hukum Kanun Pahang, Undang-Undang Kedah"
+        }
+       ]
+      },
+      {
+       "isi": "Undang-Undang Johor",
+       "bukti": [
+        {
+         "ms": 22,
+         "petikan": "Undang-Undang Johor"
+        }
+       ]
+      },
+      {
+       "isi": "Undang-Undang 99 Perak",
+       "bukti": [
+        {
+         "ms": 22,
+         "petikan": "dan Undang-Undang 99 Perak"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan perkembangan Charter of Justice di Negeri-negeri Selat.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Charter of Justice I (1807) mewujudkan mahkamah di Pulau Pinang",
+       "bukti": [
+        {
+         "ms": 24,
+         "petikan": "Mewujudkan mahkamah di Pulau Pinang"
+        }
+       ]
+      },
+      {
+       "isi": "Charter of Justice II (1826) menyatukan mahkamah di tiga negeri Selat",
+       "bukti": [
+        {
+         "ms": 24,
+         "petikan": "Menyatukan mahkamah di Singapura"
+        }
+       ]
+      },
+      {
+       "isi": "Charter of Justice III (1855) mewujudkan mahkamah Singapura dan Melaka serta Pulau Pinang",
+       "bukti": [
+        {
+         "ms": 24,
+         "petikan": "Charter of Justice III – 1855"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Pada pendapat anda, mengapakah negara memerlukan undang-undang bertulis?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Menjadi panduan yang jelas kepada pemerintah dan rakyat",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menjamin keadilan kepada semua",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengelakkan penyalahgunaan kuasa",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Memelihara keamanan negara",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Memudahkan rujukan dan penguatkuasaan",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b02-a2",
+   "bahagian": "A",
+   "tajuk": "Pindaan perlembagaan",
+   "sub": "2.4",
+   "soalan": [
+    {
+     "teks": "Nyatakan tiga perkara utama dalam pindaan Perlembagaan 1963.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Struktur Mahkamah Atasan",
+       "bukti": [
+        {
+         "ms": 30,
+         "petikan": "iaitu struktur Mahkamah Atasan, pembentukan Mahkamah Tinggi Borneo dan jawatan Yang di-Pertua Negeri"
+        }
+       ]
+      },
+      {
+       "isi": "Pembentukan Mahkamah Tinggi Borneo",
+       "bukti": [
+        {
+         "ms": 30,
+         "petikan": "iaitu struktur Mahkamah Atasan, pembentukan Mahkamah Tinggi Borneo dan jawatan Yang di-Pertua Negeri"
+        }
+       ]
+      },
+      {
+       "isi": "Jawatan Yang di-Pertua Negeri",
+       "bukti": [
+        {
+         "ms": 30,
+         "petikan": "iaitu struktur Mahkamah Atasan, pembentukan Mahkamah Tinggi Borneo dan jawatan Yang di-Pertua Negeri"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan pindaan Perlembagaan 1965.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Usul dibawa oleh Tunku Abdul Rahman pada 7 Ogos 1965",
+       "bukti": [
+        {
+         "ms": 31,
+         "petikan": "7 Ogos 1965"
+        }
+       ]
+      },
+      {
+       "isi": "Parlimen meluluskan usul itu",
+       "bukti": [
+        {
+         "ms": 31,
+         "petikan": "Parlimen meluluskan usul ini"
+        }
+       ]
+      },
+      {
+       "isi": "Singapura keluar daripada Malaysia",
+       "bukti": [
+        {
+         "ms": 31,
+         "petikan": "Singapura keluar daripada Malaysia"
+        }
+       ]
+      },
+      {
+       "isi": "Perkara berkaitan dengan Singapura dimansuhkan, seperti imigresen dan pertahanan",
+       "bukti": [
+        {
+         "ms": 31,
+         "petikan": "dengan Singapura dimansuhkan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Bagaimanakah rakyat dapat mempertahankan Perlembagaan Persekutuan?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Mempelajari dan memahami isi perlembagaan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mematuhi undang-undang negara",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghormati institusi raja",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Tidak menimbulkan isu sensitif antara kaum",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengundi dengan bertanggungjawab",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b02-b1",
+   "bahagian": "B",
+   "tajuk": "Ciri utama Perlembagaan Persekutuan",
+   "sub": "2.3",
+   "soalan": [
+    {
+     "teks": "Huraikan ciri tradisional dalam Perlembagaan Persekutuan.",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Pemerintahan beraja diteruskan selepas merdeka",
+       "bukti": [
+        {
+         "ms": 28,
+         "petikan": "pemerintahan beraja diteruskan dan disesuaikan"
+        }
+       ]
+      },
+      {
+       "isi": "Yang di-Pertuan Agong ialah pemerintah tertinggi negara",
+       "bukti": [
+        {
+         "ms": 28,
+         "petikan": "sebagai pemerintah tertinggi negara"
+        }
+       ]
+      },
+      {
+       "isi": "Yang di-Pertuan Agong mempunyai kuasa mengampun",
+       "bukti": [
+        {
+         "ms": 28,
+         "petikan": "termasuklah kuasa mengampun dan menangguhkan hukuman"
+        }
+       ]
+      },
+      {
+       "isi": "Raja merupakan ketua negeri",
+       "bukti": [
+        {
+         "ms": 28,
+         "petikan": "raja merupakan ketua negeri"
+        }
+       ]
+      },
+      {
+       "isi": "Agama Islam di negeri Melayu terletak di bawah kuasa raja",
+       "bukti": [
+        {
+         "ms": 29,
+         "petikan": "agama Islam bagi negeri Melayu terletak di bawah kuasa raja"
+        }
+       ]
+      },
+      {
+       "isi": "Di negeri tidak beraja, agama Islam di bawah kuasa Yang di-Pertuan Agong",
+       "bukti": [
+        {
+         "ms": 29,
+         "petikan": "ini terletak di bawah kuasa Yang di-Pertuan Agong"
+        }
+       ]
+      },
+      {
+       "isi": "Bahasa Melayu menjadi bahasa kebangsaan dan bahasa rasmi",
+       "bukti": [
+        {
+         "ms": 29,
+         "petikan": "menjadi bahasa kebangsaan dan bahasa rasmi"
+        }
+       ]
+      },
+      {
+       "isi": "Kedudukan istimewa orang Melayu dan bumiputera dipelihara",
+       "bukti": [
+        {
+         "ms": 29,
+         "petikan": "kedudukan istimewa orang Melayu dan bumiputera Sarawak dan Sabah"
+        }
+       ]
+      },
+      {
+       "isi": "Kepentingan sah kaum lain turut dipelihara",
+       "bukti": [
+        {
+         "ms": 29,
+         "petikan": "serta kepentingan sah kaum lain"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Jelaskan ciri moden dalam Perlembagaan Persekutuan.",
+     "markah": 6,
+     "skema": [
+      {
+       "isi": "Kerajaan Persekutuan dan Kerajaan Negeri diberi kuasa dalam bidang tertentu",
+       "bukti": [
+        {
+         "ms": 28,
+         "petikan": "Negeri diberi kuasa dalam bidang tertentu"
+        }
+       ]
+      },
+      {
+       "isi": "Sarawak dan Sabah diberi beberapa autonomi",
+       "bukti": [
+        {
+         "ms": 28,
+         "petikan": "Sarawak dan Sabah diberi beberapa autonomi"
+        }
+       ]
+      },
+      {
+       "isi": "Sistem demokrasi diperuntukkan",
+       "bukti": [
+        {
+         "ms": 29,
+         "petikan": "Perlembagaan Persekutuan memperuntukkan sistem demokrasi"
+        }
+       ]
+      },
+      {
+       "isi": "Rakyat bebas memilih wakil melalui pilihan raya",
+       "bukti": [
+        {
+         "ms": 29,
+         "petikan": "memberikan kebebasan kepada rakyat memilih wakil"
+        }
+       ]
+      },
+      {
+       "isi": "Suruhanjaya Pilihan Raya menjalankan pilihan raya",
+       "bukti": [
+        {
+         "ms": 29,
+         "petikan": "maka ditubuhkan Suruhanjaya Pilihan Raya"
+        }
+       ]
+      },
+      {
+       "isi": "Kewarganegaraan Persekutuan diperkenalkan pada tahun 1948",
+       "bukti": [
+        {
+         "ms": 28,
+         "petikan": "1948 melalui Perjanjian Persekutuan Tanah Melayu"
+        }
+       ]
+      },
+      {
+       "isi": "Rakyat memperoleh taraf kewarganegaraan yang sama",
+       "bukti": [
+        {
+         "ms": 28,
+         "petikan": "kewarganegaraan yang sama kepada rakyatnya"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Pada pendapat anda, bagaimanakah Perlembagaan Persekutuan mengekalkan keharmonian negara?",
+     "markah": 6,
+     "skema": [
+      {
+       "isi": "Hak setiap kaum dilindungi",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Kebebasan beragama dihormati",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Kuasa kerajaan ditentukan dengan jelas",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Rakyat dapat memilih pemimpin",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Raja menjadi lambang perpaduan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Pertikaian dapat diselesaikan melalui mahkamah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Bahasa kebangsaan menyatukan rakyat",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b02-b2",
+   "bahagian": "B",
+   "tajuk": "Penggubalan perlembagaan 1877 hingga 1957",
+   "sub": "2.2",
+   "soalan": [
+    {
+     "teks": "Huraikan sejarah penggubalan perlembagaan dari tahun 1877 hingga 1948.",
+     "markah": 7,
+     "skema": [
+      {
+       "isi": "Mesyuarat pertama Majlis Negeri Perak diadakan pada tahun 1877",
+       "bukti": [
+        {
+         "ms": 25,
+         "petikan": "Mesyuarat pertama Majlis Negeri Perak pada tahun 1877"
+        }
+       ]
+      },
+      {
+       "isi": "Mesyuarat dipengerusikan oleh Raja Muda Yusuf",
+       "bukti": [
+        {
+         "ms": 25,
+         "petikan": "Raja Muda Yusuf menjadi titik tolak"
+        }
+       ]
+      },
+      {
+       "isi": "Majlis itu menggubal undang-undang bagi negeri Perak",
+       "bukti": [
+        {
+         "ms": 25,
+         "petikan": "menggubal undang-undang bagi negeri Perak"
+        }
+       ]
+      },
+      {
+       "isi": "Majlis Negeri di negeri Melayu lain memainkan peranan yang sama",
+       "bukti": [
+        {
+         "ms": 25,
+         "petikan": "dimainkan oleh semua Majlis Negeri"
+        }
+       ]
+      },
+      {
+       "isi": "Undang-undang NNS digubal oleh Majlis Undangan Negeri",
+       "bukti": [
+        {
+         "ms": 26,
+         "petikan": "digubal oleh Majlis Undangan Negeri"
+        }
+       ]
+      },
+      {
+       "isi": "Undang-undang NNMB digubal oleh Majlis Persekutuan",
+       "bukti": [
+        {
+         "ms": 26,
+         "petikan": "digubal oleh Majlis Persekutuan"
+        }
+       ]
+      },
+      {
+       "isi": "Perjanjian 1948 membentuk Persekutuan daripada negeri Melayu, Melaka dan Pulau Pinang",
+       "bukti": [
+        {
+         "ms": 26,
+         "petikan": "terdiri daripada negeri-negeri Melayu, Melaka dan"
+        }
+       ]
+      },
+      {
+       "isi": "Kandungan 1948 termasuk kuasa raja Melayu dan kewarganegaraan",
+       "bukti": [
+        {
+         "ms": 26,
+         "petikan": "pentadbiran, kuasa raja Melayu, perundangan dan kewarganegaraan"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Nyatakan terma rujukan utama dalam penggubalan perlembagaan 1957.",
+     "markah": 5,
+     "skema": [
+      {
+       "isi": "Kerajaan Persekutuan yang kukuh",
+       "bukti": [
+        {
+         "ms": 27,
+         "petikan": "Kerajaan Persekutuan yang kukuh"
+        }
+       ]
+      },
+      {
+       "isi": "Menjamin kedudukan Raja-raja Melayu",
+       "bukti": [
+        {
+         "ms": 27,
+         "petikan": "Menjamin kedudukan Raja-raja Melayu"
+        }
+       ]
+      },
+      {
+       "isi": "Menjamin kedudukan istimewa orang Melayu dan kepentingan sah kaum lain",
+       "bukti": [
+        {
+         "ms": 27,
+         "petikan": "orang Melayu dan kepentingan sah kaum lain"
+        }
+       ]
+      },
+      {
+       "isi": "Parlimen mengandungi Dewan Rakyat dan Dewan Negara",
+       "bukti": [
+        {
+         "ms": 27,
+         "petikan": "iaitu Dewan Rakyat dan Dewan Negara"
+        }
+       ]
+      },
+      {
+       "isi": "Kewarganegaraan yang sama",
+       "bukti": [
+        {
+         "ms": 27,
+         "petikan": "Kewarganegaraan yang sama"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Apakah iktibar daripada kerjasama pemimpin semasa menggubal perlembagaan?",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Rundingan ialah cara terbaik menyelesaikan perbezaan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Tolak ansur membawa kepada perpaduan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Kepentingan negara perlu didahulukan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Setiap kaum perlu dihormati",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Perancangan yang teliti menghasilkan keputusan yang baik",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Pemimpin perlu berwawasan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Rakyat perlu menghargai jasa pemimpin",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Kerjasama mempercepat pencapaian matlamat",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Undang-undang perlu adil kepada semua",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

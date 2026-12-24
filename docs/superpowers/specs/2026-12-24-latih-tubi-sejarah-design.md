@@ -19,6 +19,8 @@ Diluluskan oleh pemilik projek pada 2026-12-24 ("Teruskan cadangan ini").
 2. Aplikasi dengan pelayan dan akaun: perlu untuk kelas, tetapi terlalu besar sekarang.
 3. Jana soalan dengan AI semasa digunakan: ditolak, kerana jawapan tidak dapat disemak dahulu.
 
-**Maksud "Ada sumber".** Soalan menyimpan nombor halaman dan petikan bukti yang pendek. `tools/semak.mjs --buku` membuktikan petikan itu wujud pada halaman tersebut. Ini membuktikan sumber, bukan mutu soalan; hanya guru boleh menilai mutu.
+**Maksud "Ada sumber".** Soalan menyimpan nombor halaman dan petikan bukti yang pendek. `tools/semak.mjs` membuktikan petikan itu wujud pada halaman tersebut. Ini membuktikan sumber, bukan mutu soalan; hanya guru boleh menilai mutu.
 
 **Pilihan pembina.** JavaScript tanpa pustaka atau langkah bina; kemajuan disimpan dalam pelayar; jeda ulang kaji 0, 1, 3, 7 hari.
+
+**Kemas kini 2026-12-24.** Bab 2 Tingkatan 4 dan Bab 2 Tingkatan 5 ditambah atas permintaan pemilik. Pengguna memilih bab; percubaan dan ulang kaji mencampurkan semua bab yang sedia.
