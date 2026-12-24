@@ -1,0 +1,1821 @@
+{
+ "id": "t5-b10",
+ "tingkatan": 5,
+ "bab": 10,
+ "tajuk": "Kecemerlangan Malaysia di Persada Dunia",
+ "sumber": {
+  "nama": "Sejarah Tingkatan 5 (KSSM)",
+  "penulis": "Dr. Mohd bin Samsudin, Dr. Azharudin bin Mohamed Dali, Ridzuan bin Hasan, Ishak bin Saidoo",
+  "penerbit": "Dewan Bahasa dan Pustaka untuk Kementerian Pendidikan Malaysia",
+  "tahun": 2020,
+  "isbn": "978-983-49-2870-4",
+  "url": "https://ecentral.my/buku-teks-sejarah-tingkatan-5/"
+ },
+ "garisMasa": [
+  {
+   "nama": "Malaysia membangkitkan isu Antartika melalui NAM",
+   "abad": "1983",
+   "bukti": [
+    {
+     "ms": 240,
+     "petikan": "diutarakan sejak tahun 1983"
+    }
+   ]
+  },
+  {
+   "nama": "Deklarasi Langkawi",
+   "abad": "Oktober 1989",
+   "bukti": [
+    {
+     "ms": 238,
+     "petikan": "pada bulan Oktober 1989"
+    }
+   ]
+  },
+  {
+   "nama": "AFTA dan Sidang Kemuncak Bumi",
+   "abad": "1992",
+   "bukti": [
+    {
+     "ms": 239,
+     "petikan": "Brazil pada tahun 1992"
+    }
+   ]
+  },
+  {
+   "nama": "Perjanjian SEANWFZ",
+   "abad": "1995",
+   "bukti": [
+    {
+     "ms": 244,
+     "petikan": "Asia Tenggara pada tahun 1995"
+    }
+   ]
+  },
+  {
+   "nama": "Kemelesetan ekonomi Asia",
+   "abad": "1997–1998",
+   "bukti": [
+    {
+     "ms": 232,
+     "petikan": "Pada tahun 1997–1998"
+    }
+   ]
+  },
+  {
+   "nama": "Pulau Sipadan dan Ligitan menjadi milik Malaysia",
+   "abad": "2002",
+   "bukti": [
+    {
+     "ms": 227,
+     "petikan": "Pada tahun 2002, Mahkamah Antarabangsa"
+    }
+   ]
+  },
+  {
+   "nama": "Tsunami melanda Aceh dan Sri Lanka",
+   "abad": "2004",
+   "bukti": [
+    {
+     "ms": 237,
+     "petikan": "Aceh dan Sri Lanka pada tahun 2004"
+    }
+   ]
+  },
+  {
+   "nama": "Keputusan tentang Pulau Batu Putih",
+   "abad": "2008",
+   "bukti": [
+    {
+     "ms": 227,
+     "petikan": "Pada tahun 2008, Mahkamah Antarabangsa"
+    }
+   ]
+  },
+  {
+   "nama": "Komuniti ASEAN ditubuhkan",
+   "abad": "2015",
+   "bukti": [
+    {
+     "ms": 242,
+     "petikan": "Komuniti ASEAN ditubuhkan pada tahun 2015"
+    }
+   ]
+  }
+ ],
+ "tokoh": [
+  {
+   "nama": "Tun Dr. Mahathir Mohamad",
+   "peranan": "Ketua Jawatankuasa Antidadah Antarabangsa pada tahun 1988.",
+   "bukti": [
+    {
+     "ms": 226,
+     "petikan": "Tun Dr. Mahathir Mohamad, Perdana Menteri Malaysia keempat terpilih"
+    }
+   ]
+  },
+  {
+   "nama": "Tan Sri Dr. Jemilah Mahmood",
+   "peranan": "Pengasas MERCY Malaysia.",
+   "bukti": [
+    {
+     "ms": 237,
+     "petikan": "Ditubuhkan pada tahun 1999 oleh Tan Sri Dr. Jemilah"
+    }
+   ]
+  },
+  {
+   "nama": "Dr. Fauziah Mohd Hasan",
+   "peranan": "Peserta misi “Women’s Boat to Gaza” pada tahun 2016.",
+   "bukti": [
+    {
+     "ms": 235,
+     "petikan": "Dr. Fauziah Mohd Hasan turut serta"
+    }
+   ]
+  },
+  {
+   "nama": "Dr. Haji Omar Abdul Rahman",
+   "peranan": "Melawat Antartika pada tahun 1985.",
+   "bukti": [
+    {
+     "ms": 241,
+     "petikan": "Rahman yang melawat Antartika pada tahun 1985"
+    }
+   ]
+  },
+  {
+   "nama": "Dr. Azizan Abu Samah",
+   "peranan": "Peneraju Pusat Penyelidikan Antartika Kebangsaan.",
+   "bukti": [
+    {
+     "ms": 241,
+     "petikan": "diterajui oleh Dr. Azizan Abu Samah"
+    }
+   ]
+  }
+ ],
+ "nota": [
+  {
+   "sub": "10.1",
+   "tajuk": "Isu global kontemporari",
+   "poin": [
+    {
+     "teks": "Dadah: kerjasama melalui IDEC, INTERPOL dan PBB.",
+     "bukti": [
+      {
+       "ms": 226,
+       "petikan": "INTERPOL (Polis Antarabangsa)"
+      }
+     ]
+    },
+    {
+     "teks": "Sempadan: diselesaikan melalui Mahkamah Antarabangsa.",
+     "bukti": [
+      {
+       "ms": 227,
+       "petikan": "berjaya diselesaikan melalui keputusan yang dibuat oleh Mahkamah"
+      }
+     ]
+    },
+    {
+     "teks": "Minyak sawit dan pemerdagangan orang ditangani melalui pensijilan dan undang-undang.",
+     "bukti": [
+      {
+       "ms": 229,
+       "petikan": "Malaysia menguatkuasakan undang-undang"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "10.2",
+   "tajuk": "Hubungan ekonomi antarabangsa",
+   "poin": [
+    {
+     "teks": "AFTA mengurangkan tarif antara negara ASEAN.",
+     "bukti": [
+      {
+       "ms": 230,
+       "petikan": "mengurangkan tarif dan cukai barangan"
+      }
+     ]
+    },
+    {
+     "teks": "Kerjasama segi tiga: IMT-GT, SIJORI-GT dan BIMP-EAGA.",
+     "bukti": [
+      {
+       "ms": 231,
+       "petikan": "pembangunan segi tiga"
+      }
+     ]
+    },
+    {
+     "teks": "Krisis 1997–1998 ditangani dengan menambat ringgit.",
+     "bukti": [
+      {
+       "ms": 232,
+       "petikan": "dengan kadar RM3.80 bagi USD1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "10.3",
+   "tajuk": "Isu kemanusiaan dan keamanan",
+   "poin": [
+    {
+     "teks": "NGO membantu rakyat Palestin dan Syria.",
+     "bukti": [
+      {
+       "ms": 234,
+       "petikan": "Antara NGO yang membantu Palestin"
+      }
+     ]
+    },
+    {
+     "teks": "Sukarelawan menghadapi risiko ditawan dan dipenjara.",
+     "bukti": [
+      {
+       "ms": 235,
+       "petikan": "menghadapi cabaran seperti ditawan"
+      }
+     ]
+    },
+    {
+     "teks": "Bantuan tsunami disalurkan ke Aceh dan Sri Lanka.",
+     "bukti": [
+      {
+       "ms": 237,
+       "petikan": "Malaysia melancarkan bantuan segera"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "10.4",
+   "tajuk": "Kelestarian global",
+   "poin": [
+    {
+     "teks": "Deklarasi Langkawi 1989.",
+     "bukti": [
+      {
+       "ms": 238,
+       "petikan": "diadakan pada bulan Oktober 1989"
+      }
+     ]
+    },
+    {
+     "teks": "Sidang Kemuncak Bumi 1992 dan Agenda 21.",
+     "bukti": [
+      {
+       "ms": 239,
+       "petikan": "mengeluarkan deklarasi Agenda 21"
+      }
+     ]
+    },
+    {
+     "teks": "Antartika sebagai warisan manusia sejagat.",
+     "bukti": [
+      {
+       "ms": 240,
+       "petikan": "Antartika sebagai warisan manusia sejagat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sub": "10.5",
+   "tajuk": "Wawasan masa hadapan",
+   "poin": [
+    {
+     "teks": "Komuniti ASEAN 2015: ekonomi, sosiobudaya dan keselamatan.",
+     "bukti": [
+      {
+       "ms": 242,
+       "petikan": "Komuniti ASEAN ditubuhkan pada tahun 2015"
+      }
+     ]
+    },
+    {
+     "teks": "Keselamatan makanan dan pencegahan jerebu.",
+     "bukti": [
+      {
+       "ms": 243,
+       "petikan": "menangani isu jerebu"
+      }
+     ]
+    },
+    {
+     "teks": "Zon bebas nuklear dan hak asasi manusia.",
+     "bukti": [
+      {
+       "ms": 245,
+       "petikan": "(SUHAKAM) ditubuhkan pada tahun 1999"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soalan": [
+  {
+   "id": "t5b10-01",
+   "sub": "10.1",
+   "aras": "rendah",
+   "soalan": "Siapakah yang terpilih sebagai Ketua Jawatankuasa Antidadah Antarabangsa pada tahun 1988?",
+   "pilihan": [
+    "Tun Dr. Mahathir Mohamad",
+    "Tun Hussein Onn",
+    "Tun Abdullah Ahmad Badawi",
+    "Tan Sri Razali Ismail"
+   ],
+   "jawapan": 0,
+   "huraian": "Malaysia lantang memerangi dadah dalam forum PBB.",
+   "bukti": [
+    {
+     "ms": 226,
+     "petikan": "Tun Dr. Mahathir Mohamad, Perdana Menteri Malaysia keempat terpilih"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-02",
+   "sub": "10.1",
+   "aras": "rendah",
+   "soalan": "Apakah singkatan bagi pertubuhan Polis Antarabangsa?",
+   "pilihan": [
+    "INTERPOL",
+    "UNESCO",
+    "APEC",
+    "MAPO"
+   ],
+   "jawapan": 0,
+   "huraian": "Malaysia bekerjasama dengan INTERPOL untuk memerangi dadah.",
+   "bukti": [
+    {
+     "ms": 226,
+     "petikan": "INTERPOL (Polis Antarabangsa)"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-03",
+   "sub": "10.1",
+   "aras": "rendah",
+   "soalan": "Pihak manakah yang memutuskan hak milik Pulau Sipadan dan Ligitan?",
+   "pilihan": [
+    "Mahkamah Antarabangsa",
+    "Majlis Keselamatan PBB",
+    "Sekretariat ASEAN",
+    "Mahkamah Persekutuan"
+   ],
+   "jawapan": 0,
+   "huraian": "Keputusan pada tahun 2002 memihak kepada Malaysia.",
+   "bukti": [
+    {
+     "ms": 227,
+     "petikan": "Mahkamah Antarabangsa memutuskan Pulau Sipadan dan"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-04",
+   "sub": "10.1",
+   "aras": "rendah",
+   "soalan": "Negara manakah yang memperoleh hak milik Pulau Batu Putih pada tahun 2008?",
+   "pilihan": [
+    "Singapura",
+    "Indonesia",
+    "Brunei",
+    "Filipina"
+   ],
+   "jawapan": 0,
+   "huraian": "Keputusan ini dibuat oleh Mahkamah Antarabangsa.",
+   "bukti": [
+    {
+     "ms": 227,
+     "petikan": "memutuskan hak milik Pulau Batu Putih"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-05",
+   "sub": "10.1",
+   "aras": "rendah",
+   "soalan": "Di manakah Kepulauan Spratly terletak?",
+   "pilihan": [
+    "Laut China Selatan",
+    "Laut China Timur",
+    "Selat Melaka",
+    "Laut Jawa"
+   ],
+   "jawapan": 0,
+   "huraian": "Kepulauan ini penting dari sudut geostrategik dan perdagangan.",
+   "bukti": [
+    {
+     "ms": 227,
+     "petikan": "Terletak di Laut China Selatan"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-06",
+   "sub": "10.1",
+   "aras": "rendah",
+   "soalan": "Persatuan pengeluar minyak apakah yang melancarkan kempen antiminyak sawit?",
+   "pilihan": [
+    "Kacang soya",
+    "Zaitun",
+    "Bunga matahari",
+    "Kelapa dara"
+   ],
+   "jawapan": 0,
+   "huraian": "Persatuan itu ialah American Soybean Association (ASA).",
+   "bukti": [
+    {
+     "ms": 228,
+     "petikan": "dilaksanakan oleh pengeluar minyak kacang soya, iaitu ASA"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-07",
+   "sub": "10.1",
+   "aras": "rendah",
+   "soalan": "Apakah majlis yang ditubuhkan pada tahun 2008 untuk menangani pemerdagangan orang?",
+   "pilihan": [
+    "MAPO",
+    "MAPEN",
+    "MAPIM",
+    "MARDI"
+   ],
+   "jawapan": 0,
+   "huraian": "MAPO ialah Majlis Antipemerdagangan Orang dan Antipenyeludupan Migran.",
+   "bukti": [
+    {
+     "ms": 229,
+     "petikan": "Migrants–MAPO (Majlis Antipemerdagangan Orang"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-08",
+   "sub": "10.2",
+   "aras": "rendah",
+   "soalan": "Apakah kawasan perdagangan bebas ASEAN yang diwujudkan pada tahun 1992?",
+   "pilihan": [
+    "AFTA",
+    "APEC",
+    "GATT",
+    "FPDA"
+   ],
+   "jawapan": 0,
+   "huraian": "AFTA mengurangkan tarif dan cukai barangan antara negara ASEAN.",
+   "bukti": [
+    {
+     "ms": 230,
+     "petikan": "kelahiran AFTA pada"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-09",
+   "sub": "10.2",
+   "aras": "rendah",
+   "soalan": "Apakah kerjasama segi tiga yang melibatkan Singapura, Johor dan Riau?",
+   "pilihan": [
+    "SIJORI-GT",
+    "IMT-GT",
+    "BIMP-EAGA",
+    "AFTA"
+   ],
+   "jawapan": 0,
+   "huraian": "Kerjasama ini membangunkan wilayah secara bersama-sama.",
+   "bukti": [
+    {
+     "ms": 231,
+     "petikan": "Singapura – Johor – Riau"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-10",
+   "sub": "10.2",
+   "aras": "rendah",
+   "soalan": "Berapakah kadar tambatan ringgit bagi satu dolar Amerika semasa krisis 1997–1998?",
+   "pilihan": [
+    "RM3.80",
+    "RM2.50",
+    "RM3.20",
+    "RM4.50"
+   ],
+   "jawapan": 0,
+   "huraian": "Langkah ini memulihkan ekonomi negara.",
+   "bukti": [
+    {
+     "ms": 232,
+     "petikan": "dengan kadar RM3.80 bagi USD1"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-11",
+   "sub": "10.2",
+   "aras": "rendah",
+   "soalan": "Apakah pusat yang ditubuhkan untuk menyokong perkembangan kewangan Islam?",
+   "pilihan": [
+    "INCEIF",
+    "SUHAKAM",
+    "RECSAM",
+    "PETRONAS"
+   ],
+   "jawapan": 0,
+   "huraian": "INCEIF ialah Pusat Antarabangsa Pendidikan Kewangan Islam.",
+   "bukti": [
+    {
+     "ms": 232,
+     "petikan": "Education in Islamic Finance"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-12",
+   "sub": "10.3",
+   "aras": "rendah",
+   "soalan": "Apakah kapal yang membawa sukarelawan Malaysia dan ditawan pada Mei 2010?",
+   "pilihan": [
+    "Mavi Marmara",
+    "Zaytouna-Oliva",
+    "Al-Awda",
+    "M.V. Asia"
+   ],
+   "jawapan": 0,
+   "huraian": "Sebanyak 12 orang sukarelawan Malaysia berada di dalam kapal itu.",
+   "bukti": [
+    {
+     "ms": 235,
+     "petikan": "yang berada di dalam kapal Mavi"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-13",
+   "sub": "10.3",
+   "aras": "rendah",
+   "soalan": "Siapakah yang menubuhkan MERCY Malaysia pada tahun 1999?",
+   "pilihan": [
+    "Tan Sri Dr. Jemilah Mahmood",
+    "Dr. Fauziah Mohd Hasan",
+    "Dr. Mohd Afandi Salleh",
+    "Dr. Azizan Abu Samah"
+   ],
+   "jawapan": 0,
+   "huraian": "Badan ini aktif dalam bidang kesukarelawanan dan kemanusiaan.",
+   "bukti": [
+    {
+     "ms": 237,
+     "petikan": "Ditubuhkan pada tahun 1999 oleh Tan Sri Dr. Jemilah"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-14",
+   "sub": "10.3",
+   "aras": "rendah",
+   "soalan": "Apakah bencana alam yang melanda Aceh dan Sri Lanka pada tahun 2004?",
+   "pilihan": [
+    "Tsunami",
+    "Taufan",
+    "Kemarau",
+    "Letusan gunung berapi"
+   ],
+   "jawapan": 0,
+   "huraian": "Malaysia melancarkan bantuan segera kepada mangsa.",
+   "bukti": [
+    {
+     "ms": 237,
+     "petikan": "seperti tsunami yang memusnahkan Aceh dan Sri Lanka pada tahun 2004"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-15",
+   "sub": "10.4",
+   "aras": "rendah",
+   "soalan": "Bilakah Deklarasi Langkawi diadakan?",
+   "pilihan": [
+    "1989",
+    "1992",
+    "1997",
+    "2006"
+   ],
+   "jawapan": 0,
+   "huraian": "Deklarasi ini diadakan bersempena dengan Mesyuarat Ketua-Ketua Negara Komanwel.",
+   "bukti": [
+    {
+     "ms": 238,
+     "petikan": "diadakan pada bulan Oktober 1989"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-16",
+   "sub": "10.4",
+   "aras": "rendah",
+   "soalan": "Di manakah Sidang Kemuncak Bumi pada tahun 1992 berlangsung?",
+   "pilihan": [
+    "Rio de Janeiro",
+    "New Delhi",
+    "Kyoto",
+    "Bali"
+   ],
+   "jawapan": 0,
+   "huraian": "Sidang ini dianjurkan oleh PBB.",
+   "bukti": [
+    {
+     "ms": 239,
+     "petikan": "di Rio de Janeiro, Brazil pada tahun 1992"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-17",
+   "sub": "10.4",
+   "aras": "rendah",
+   "soalan": "Apakah deklarasi yang dikeluarkan oleh Sidang Kemuncak Bumi 1992?",
+   "pilihan": [
+    "Agenda 21",
+    "Protokol Kyoto",
+    "Deklarasi Bangkok",
+    "Deklarasi Langkawi"
+   ],
+   "jawapan": 0,
+   "huraian": "Agenda ini menyentuh masalah kemiskinan, kebuluran dan ekosistem.",
+   "bukti": [
+    {
+     "ms": 239,
+     "petikan": "mengeluarkan deklarasi Agenda 21"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-18",
+   "sub": "10.4",
+   "aras": "rendah",
+   "soalan": "Siapakah penyelidik Malaysia yang melawat Antartika pada tahun 1985?",
+   "pilihan": [
+    "Dr. Haji Omar Abdul Rahman",
+    "Dr. Azizan Abu Samah",
+    "Dr. Fauziah Mohd Hasan",
+    "Dr. Mohd Afandi Salleh"
+   ],
+   "jawapan": 0,
+   "huraian": "Beliau antara anak tempatan yang mencatatkan sejarah dalam penyelidikan Antartika.",
+   "bukti": [
+    {
+     "ms": 241,
+     "petikan": "Rahman yang melawat Antartika pada tahun 1985"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-19",
+   "sub": "10.5",
+   "aras": "rendah",
+   "soalan": "Pada tahun berapakah Komuniti ASEAN ditubuhkan?",
+   "pilihan": [
+    "2015",
+    "1967",
+    "1995",
+    "2003"
+   ],
+   "jawapan": 0,
+   "huraian": "Penubuhannya dibuat melalui Deklarasi Kuala Lumpur.",
+   "bukti": [
+    {
+     "ms": 242,
+     "petikan": "Komuniti ASEAN ditubuhkan pada tahun 2015"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-20",
+   "sub": "10.5",
+   "aras": "rendah",
+   "soalan": "Apakah badan hak asasi manusia yang ditubuhkan pada tahun 1999?",
+   "pilihan": [
+    "SUHAKAM",
+    "UNHCR",
+    "MAPO",
+    "INTERPOL"
+   ],
+   "jawapan": 0,
+   "huraian": "SUHAKAM ialah Suruhanjaya Hak Asasi Manusia Malaysia.",
+   "bukti": [
+    {
+     "ms": 245,
+     "petikan": "(SUHAKAM) ditubuhkan pada tahun 1999"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-21",
+   "sub": "10.1",
+   "aras": "sederhana",
+   "soalan": "Bagaimanakah Malaysia menyelesaikan tuntutan pulau dengan Singapura dan Indonesia?",
+   "pilihan": [
+    "Menerima keputusan Mahkamah Antarabangsa",
+    "Menghantar pasukan tentera ke pulau tersebut",
+    "Membeli pulau itu daripada negara jiran",
+    "Memutuskan hubungan diplomatik dengan jiran"
+   ],
+   "jawapan": 0,
+   "huraian": "Pendekatan ini mengelakkan konflik antara negara jiran.",
+   "bukti": [
+    {
+     "ms": 227,
+     "petikan": "berjaya diselesaikan melalui keputusan yang dibuat oleh Mahkamah"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-22",
+   "sub": "10.1",
+   "aras": "sederhana",
+   "soalan": "Mengapakah Malaysia menjadi lokasi transit pemerdagangan orang?",
+   "pilihan": [
+    "Kedudukannya yang strategik",
+    "Undang-undangnya tidak wujud",
+    "Penduduknya terlalu sedikit",
+    "Ekonominya semakin merosot"
+   ],
+   "jawapan": 0,
+   "huraian": "Malaysia terletak di kedudukan strategik di Asia Tenggara.",
+   "bukti": [
+    {
+     "ms": 229,
+     "petikan": "Kedudukan Malaysia yang strategik"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-23",
+   "sub": "10.1",
+   "aras": "sederhana",
+   "soalan": "Apakah langkah Malaysia menangani kempen antiminyak sawit?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Langkah ini memastikan minyak sawit dihasilkan secara mampan.",
+   "bukti": [
+    {
+     "ms": 228,
+     "petikan": "Roundtable on Sustainable Palm Oil (RSPO)"
+    },
+    {
+     "ms": 228,
+     "petikan": "Oil (MSPO)"
+    },
+    {
+     "ms": 228,
+     "petikan": "(Amalan Pertanian Baik)"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Menyertai pertubuhan RSPO",
+    "Mendapatkan pensijilan MSPO",
+    "Mengamalkan pertanian yang baik",
+    "Menghentikan penanaman kelapa sawit"
+   ]
+  },
+  {
+   "id": "t5b10-24",
+   "sub": "10.2",
+   "aras": "sederhana",
+   "soalan": "Mengapakah Malaysia membantah sekatan perdagangan oleh negara maju?",
+   "pilihan": [
+    "Perdagangan negara terjejas",
+    "Barangan tempatan tidak bermutu",
+    "Pasaran dalam negara terlalu besar",
+    "ASEAN melarang semua eksport"
+   ],
+   "jawapan": 0,
+   "huraian": "Sekatan dikenakan dalam bentuk tarif dan cukai.",
+   "bukti": [
+    {
+     "ms": 230,
+     "petikan": "menjejaskan perdagangan negara"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-25",
+   "sub": "10.2",
+   "aras": "sederhana",
+   "soalan": "Apakah manfaat kerjasama pembangunan segi tiga kepada Malaysia?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 2,
+   "huraian": "Negara jiran saling membantu memajukan kawasan yang terlibat.",
+   "bukti": [
+    {
+     "ms": 231,
+     "petikan": "mengurangkan monopoli"
+    },
+    {
+     "ms": 231,
+     "petikan": "dan membendung campur"
+    },
+    {
+     "ms": 231,
+     "petikan": "kebergantungan pada pasaran"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Mengurangkan monopoli negara maju",
+    "Menghapuskan sempadan negara jiran",
+    "Membendung campur tangan ekonomi luar",
+    "Mengurangkan kebergantungan pada pasaran kewangan luar"
+   ]
+  },
+  {
+   "id": "t5b10-26",
+   "sub": "10.2",
+   "aras": "sederhana",
+   "soalan": "Bagaimanakah Malaysia menangani kemelesetan ekonomi 1997–1998?",
+   "pilihan": [
+    "Menolak pelan IMF dan menambat ringgit",
+    "Menerima pinjaman IMF dan menjual aset",
+    "Menghentikan semua perdagangan antarabangsa",
+    "Menggantikan ringgit dengan mata wang ASEAN"
+   ],
+   "jawapan": 0,
+   "huraian": "Malaysia menggunakan pendekatan sendiri untuk memulihkan ekonomi.",
+   "bukti": [
+    {
+     "ms": 232,
+     "petikan": "namun negara kita enggan menerimanya"
+    },
+    {
+     "ms": 232,
+     "petikan": "kadar pertukaran ringgit (RM) kepada dolar"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-27",
+   "sub": "10.3",
+   "aras": "sederhana",
+   "soalan": "Apakah bentuk sokongan rakyat Malaysia terhadap rakyat Palestin?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "Bantuan makanan dan perubatan dihantar melalui program Freedom Flotilla.",
+   "bukti": [
+    {
+     "ms": 235,
+     "petikan": "demonstrasi sebagai tanda sokongan"
+    },
+    {
+     "ms": 235,
+     "petikan": "menghantar bantuan makanan dan perubatan"
+    },
+    {
+     "ms": 235,
+     "petikan": "menubuhkan Tabung Palestin"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Mengadakan demonstrasi",
+    "Menghantar bantuan makanan",
+    "Menubuhkan koloni di Gaza",
+    "Menubuhkan Tabung Palestin"
+   ]
+  },
+  {
+   "id": "t5b10-28",
+   "sub": "10.3",
+   "aras": "sederhana",
+   "soalan": "Apakah bantuan MERCY Malaysia kepada mangsa tsunami?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 0,
+   "huraian": "Bantuan disalurkan di Aceh dan Sri Lanka.",
+   "bukti": [
+    {
+     "ms": 237,
+     "petikan": "memberikan bantuan perubatan serta"
+    },
+    {
+     "ms": 237,
+     "petikan": "membina semula pusat kesihatan komuniti di Aceh"
+    },
+    {
+     "ms": 237,
+     "petikan": "sekolah dan jambatan bagi kemudahan penduduk"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Bantuan perubatan",
+    "Pembinaan semula pusat kesihatan",
+    "Pembinaan sekolah dan jambatan",
+    "Pemberian kewarganegaraan Malaysia"
+   ]
+  },
+  {
+   "id": "t5b10-29",
+   "sub": "10.4",
+   "aras": "sederhana",
+   "soalan": "Apakah isu alam sekitar yang mendorong Deklarasi Langkawi?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 2,
+   "huraian": "Malaysia dan negara Komanwel berusaha memelihara alam sekitar.",
+   "bukti": [
+    {
+     "ms": 238,
+     "petikan": "terutama kesan rumah hijau, kerosakan dan penipisan ozon"
+    },
+    {
+     "ms": 238,
+     "petikan": "pencemaran yang disebabkan aktiviti manusia"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Kesan rumah hijau",
+    "Kekurangan tenaga buruh",
+    "Penipisan ozon",
+    "Pencemaran akibat aktiviti manusia"
+   ]
+  },
+  {
+   "id": "t5b10-30",
+   "sub": "10.4",
+   "aras": "sederhana",
+   "soalan": "Mengapakah Malaysia mahu PBB mentadbir Antartika?",
+   "pilihan": [
+    "Hasilnya dapat dikongsi oleh semua negara",
+    "Malaysia mahu mendudukinya secara tetap",
+    "Benua itu berdekatan dengan Asia Tenggara",
+    "Negara maju enggan menjalankan penyelidikan"
+   ],
+   "jawapan": 0,
+   "huraian": "Malaysia menganggap penerokaan Antartika oleh segelintir negara sebagai tidak adil.",
+   "bukti": [
+    {
+     "ms": 240,
+     "petikan": "tersebut dapat dikongsi bersama-sama oleh semua"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-31",
+   "sub": "10.5",
+   "aras": "sederhana",
+   "soalan": "Apakah punca utama jerebu di Asia Tenggara?",
+   "pilihan": [
+    "Pembakaran terbuka yang tidak terkawal",
+    "Letusan gunung berapi di dasar laut",
+    "Kenaikan paras air laut yang mendadak",
+    "Penggunaan tenaga solar yang berlebihan"
+   ],
+   "jawapan": 0,
+   "huraian": "Jerebu menjejaskan jarak penglihatan dan kesihatan.",
+   "bukti": [
+    {
+     "ms": 243,
+     "petikan": "disebabkan pembakaran terbuka yang tidak terkawal"
+    }
+   ]
+  },
+  {
+   "id": "t5b10-32",
+   "sub": "10.5",
+   "aras": "sederhana",
+   "soalan": "Apakah komitmen negara yang menandatangani SEANWFZ?",
+   "pilihan": [
+    "I, II dan III",
+    "I, II dan IV",
+    "I, III dan IV",
+    "II, III dan IV"
+   ],
+   "jawapan": 1,
+   "huraian": "SEANWFZ ialah Perjanjian Zon Bebas Senjata Nuklear Asia Tenggara 1995.",
+   "bukti": [
+    {
+     "ms": 244,
+     "petikan": "tidak mengembangkan, mengeluarkan"
+    },
+    {
+     "ms": 244,
+     "petikan": "memperoleh, memiliki atau mengawal senjata nuklear"
+    }
+   ],
+   "tetap": true,
+   "pernyataan": [
+    "Tidak mengeluarkan senjata nuklear",
+    "Tidak memiliki senjata nuklear",
+    "Tidak berdagang dengan kuasa besar",
+    "Tidak mengawal senjata nuklear"
+   ]
+  },
+  {
+   "id": "t5b10-33",
+   "sub": "10.1",
+   "aras": "tinggi",
+   "soalan": "Apakah kelebihan penyelesaian pertikaian sempadan melalui saluran undang-undang?",
+   "pilihan": [
+    "Hubungan baik dengan jiran dapat dikekalkan",
+    "Setiap tuntutan negara pasti dimenangi",
+    "Negara tidak perlu mengemukakan bukti",
+    "Keputusan boleh diabaikan oleh yang kalah"
+   ],
+   "jawapan": 0,
+   "huraian": "Malaysia tidak menjadikan kekerasan sebagai cara menyelesaikan masalah.",
+   "bukti": [
+    {
+     "ms": 229,
+     "petikan": "tidak pernah menjadikan kekerasan sebagai"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b10-34",
+   "sub": "10.1",
+   "aras": "tinggi",
+   "soalan": "Bagaimanakah murid dapat membantu usaha memerangi dadah?",
+   "pilihan": [
+    "Menolak pengaruh rakan dan melaporkan kegiatan",
+    "Mencuba dadah untuk mengetahui kesannya",
+    "Menyembunyikan maklumat tentang pengedar",
+    "Menganggapnya sebagai masalah negara lain"
+   ],
+   "jawapan": 0,
+   "huraian": "Dadah ialah isu global yang memerlukan kerjasama semua pihak.",
+   "bukti": [
+    {
+     "ms": 226,
+     "petikan": "Penyalahgunaan dadah merupakan isu global"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b10-35",
+   "sub": "10.2",
+   "aras": "tinggi",
+   "soalan": "Apakah iktibar daripada cara Malaysia menangani krisis ekonomi 1997–1998?",
+   "pilihan": [
+    "Negara perlu berani mencari penyelesaian sendiri",
+    "Nasihat pihak luar mesti sentiasa diterima",
+    "Krisis ekonomi akan pulih tanpa tindakan",
+    "Pelaburan asing perlu dihapuskan sepenuhnya"
+   ],
+   "jawapan": 0,
+   "huraian": "Pendekatan yang sesuai dengan keadaan tempatan berjaya memulihkan ekonomi.",
+   "bukti": [
+    {
+     "ms": 232,
+     "petikan": "Malaysia menggunakan pendekatan sendiri"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b10-36",
+   "sub": "10.3",
+   "aras": "tinggi",
+   "soalan": "Apakah nilai yang ditonjolkan oleh sukarelawan misi kemanusiaan?",
+   "pilihan": [
+    "Perikemanusiaan dan keberanian",
+    "Kemegahan dan persaingan",
+    "Kepentingan diri dan keuntungan",
+    "Kepatuhan kerana paksaan"
+   ],
+   "jawapan": 0,
+   "huraian": "Mereka membantu mangsa walaupun berdepan risiko ditawan.",
+   "bukti": [
+    {
+     "ms": 237,
+     "petikan": "Sikap perikemanusiaan yang tinggi"
+    },
+    {
+     "ms": 235,
+     "petikan": "kemanusiaan turut menghadapi cabaran seperti ditawan"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b10-37",
+   "sub": "10.4",
+   "aras": "tinggi",
+   "soalan": "Mengapakah pemeliharaan alam sekitar memerlukan kerjasama antarabangsa?",
+   "pilihan": [
+    "Pencemaran boleh merentas sempadan negara",
+    "Setiap negara mempunyai iklim yang sama",
+    "Hanya negara maju mengalami pencemaran",
+    "Alam sekitar tidak menjejaskan ekonomi"
+   ],
+   "jawapan": 0,
+   "huraian": "Persidangan antarabangsa membolehkan negara mengurangkan gas rumah hijau secara bersama-sama.",
+   "bukti": [
+    {
+     "ms": 239,
+     "petikan": "gas rumah hijau secara kolektif"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b10-38",
+   "sub": "10.4",
+   "aras": "tinggi",
+   "soalan": "Apakah amalan harian yang menyokong usaha mengurangkan gas rumah hijau?",
+   "pilihan": [
+    "Menjimatkan penggunaan elektrik",
+    "Membakar sampah di halaman rumah",
+    "Menggunakan penyaman udara sepanjang hari",
+    "Memandu bersendirian untuk jarak dekat"
+   ],
+   "jawapan": 0,
+   "huraian": "Penggunaan tenaga yang cermat mengurangkan pembebasan karbon dioksida.",
+   "bukti": [
+    {
+     "ms": 239,
+     "petikan": "Peningkatan kadar gas karbon dioksida di atmosfera"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b10-39",
+   "sub": "10.5",
+   "aras": "tinggi",
+   "soalan": "Bagaimanakah Komuniti ASEAN memberikan manfaat kepada rakyat Malaysia?",
+   "pilihan": [
+    "Membuka peluang ekonomi dan mengekalkan keamanan",
+    "Menyatukan semua negara di bawah satu kerajaan",
+    "Menghapuskan identiti budaya setiap negara",
+    "Mewajibkan semua rakyat bekerja di luar negara"
+   ],
+   "jawapan": 0,
+   "huraian": "Komuniti ini memberikan fokus pada ekonomi, sosiobudaya dan keselamatan.",
+   "bukti": [
+    {
+     "ms": 242,
+     "petikan": "segala konflik dapat diselesaikan secara damai"
+    }
+   ],
+   "jenis": "tafsiran"
+  },
+  {
+   "id": "t5b10-40",
+   "sub": "10.5",
+   "aras": "tinggi",
+   "soalan": "Mengapakah negara perlu bersedia menghadapi isu keselamatan makanan?",
+   "pilihan": [
+    "Bekalan boleh terganggu akibat bencana atau krisis",
+    "Makanan import sentiasa murah dan mencukupi",
+    "Penduduk tidak lagi memerlukan hasil pertanian",
+    "Simpanan makanan hanya merugikan kerajaan"
+   ],
+   "jawapan": 0,
+   "huraian": "Simpanan Beras Kecemasan ASEAN boleh digunakan sewaktu kecemasan.",
+   "bukti": [
+    {
+     "ms": 243,
+     "petikan": "Rizab ini boleh digunakan sewaktu kecemasan"
+    }
+   ],
+   "jenis": "tafsiran"
+  }
+ ],
+ "kertas2": [
+  {
+   "id": "t5b10-a1",
+   "bahagian": "A",
+   "tajuk": "Isu kemanusiaan",
+   "sub": "10.3",
+   "soalan": [
+    {
+     "teks": "Nyatakan NGO Malaysia yang membantu rakyat Palestin.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Aman Palestin",
+       "bukti": [
+        {
+         "ms": 234,
+         "petikan": "Aman Palestin"
+        }
+       ]
+      },
+      {
+       "isi": "Cinta Gaza Malaysia (CGM)",
+       "bukti": [
+        {
+         "ms": 234,
+         "petikan": "Cinta Gaza Malaysia (CGM)"
+        }
+       ]
+      },
+      {
+       "isi": "Muslim Care Malaysia",
+       "bukti": [
+        {
+         "ms": 234,
+         "petikan": "Muslim Care Malaysia"
+        }
+       ]
+      },
+      {
+       "isi": "MAPIM",
+       "bukti": [
+        {
+         "ms": 234,
+         "petikan": "Islam Malaysia (MAPIM)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan bantuan NGO Malaysia kepada mangsa tsunami di Aceh.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Memberikan pendidikan percuma",
+       "bukti": [
+        {
+         "ms": 237,
+         "petikan": "Memberikan bantuan pendidikan percuma kepada"
+        }
+       ]
+      },
+      {
+       "isi": "Membangunkan rumah anak yatim",
+       "bukti": [
+        {
+         "ms": 237,
+         "petikan": "Membangunkan rumah anak yatim Babun Najah"
+        }
+       ]
+      },
+      {
+       "isi": "Mendirikan sekolah dan rumah perlindungan",
+       "bukti": [
+        {
+         "ms": 237,
+         "petikan": "Mendirikan sekolah dan rumah perlindungan"
+        }
+       ]
+      },
+      {
+       "isi": "Memberikan bantuan perubatan",
+       "bukti": [
+        {
+         "ms": 237,
+         "petikan": "memberikan bantuan perubatan serta"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Bagaimanakah murid dapat membantu mangsa bencana?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Menderma melalui tabung yang sah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengumpulkan pakaian dan makanan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyertai kempen kesedaran di sekolah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mendoakan dan memberikan sokongan moral",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Tidak menyebarkan maklumat palsu",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b10-a2",
+   "bahagian": "A",
+   "tajuk": "Hubungan ekonomi antarabangsa",
+   "sub": "10.2",
+   "soalan": [
+    {
+     "teks": "Nyatakan kerjasama pembangunan ekonomi segi tiga yang disertai oleh Malaysia.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "IMT-GT",
+       "bukti": [
+        {
+         "ms": 231,
+         "petikan": "IMT-GT"
+        }
+       ]
+      },
+      {
+       "isi": "SIJORI-GT",
+       "bukti": [
+        {
+         "ms": 231,
+         "petikan": "SIJORI-GT"
+        }
+       ]
+      },
+      {
+       "isi": "BIMP-EAGA",
+       "bukti": [
+        {
+         "ms": 231,
+         "petikan": "BIMP-EAGA"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Terangkan perkembangan sistem kewangan Islam di Malaysia.",
+     "markah": 3,
+     "skema": [
+      {
+       "isi": "Malaysia terlibat sejak tahun 2001",
+       "bukti": [
+        {
+         "ms": 232,
+         "petikan": "kewangan ini sejak tahun 2001"
+        }
+       ]
+      },
+      {
+       "isi": "Sistem yang progresif dan komprehensif dibangunkan",
+       "bukti": [
+        {
+         "ms": 232,
+         "petikan": "progresif dan komprehensif"
+        }
+       ]
+      },
+      {
+       "isi": "Menjadi negara utama pelaburan dana Islam",
+       "bukti": [
+        {
+         "ms": 232,
+         "petikan": "menjadi negara utama pelaburan dana Islam"
+        }
+       ]
+      },
+      {
+       "isi": "INCEIF ditubuhkan",
+       "bukti": [
+        {
+         "ms": 232,
+         "petikan": "Education in Islamic Finance"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Apakah persediaan individu menghadapi kemelesetan ekonomi?",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Menabung secara konsisten",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Berbelanja mengikut keperluan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menambah kemahiran",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mempelbagaikan sumber pendapatan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengelakkan hutang yang berlebihan",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b10-b1",
+   "bahagian": "B",
+   "tajuk": "Isu global kontemporari",
+   "sub": "10.1",
+   "soalan": [
+    {
+     "teks": "Jelaskan pelibatan Malaysia dalam isu pertindihan sempadan.",
+     "markah": 5,
+     "skema": [
+      {
+       "isi": "Pulau Batu Putih melibatkan Singapura",
+       "bukti": [
+        {
+         "ms": 227,
+         "petikan": "Tuntutan terhadap Pulau Batu Putih melibatkan Malaysia dengan Singapura"
+        }
+       ]
+      },
+      {
+       "isi": "Pulau Sipadan dan Ligitan melibatkan Indonesia",
+       "bukti": [
+        {
+         "ms": 227,
+         "petikan": "Sipadan dan Ligitan antara Malaysia dengan Indonesia"
+        }
+       ]
+      },
+      {
+       "isi": "Sipadan dan Ligitan menjadi milik Malaysia pada tahun 2002",
+       "bukti": [
+        {
+         "ms": 227,
+         "petikan": "Ligitan menjadi hak milik Malaysia"
+        }
+       ]
+      },
+      {
+       "isi": "Pulau Batu Putih menjadi milik Singapura pada tahun 2008",
+       "bukti": [
+        {
+         "ms": 227,
+         "petikan": "memutuskan hak milik Pulau Batu Putih"
+        }
+       ]
+      },
+      {
+       "isi": "Isu Spratly melibatkan China, Vietnam, Brunei dan Filipina",
+       "bukti": [
+        {
+         "ms": 227,
+         "petikan": "melibatkan China, Vietnam, Brunei dan Filipina"
+        }
+       ]
+      },
+      {
+       "isi": "Isu Spratly dibangkitkan dalam Forum ASEAN-China 1995",
+       "bukti": [
+        {
+         "ms": 227,
+         "petikan": "Spratly dalam Forum ASEAN-China pada tahun 1995"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Huraikan tindakan Malaysia menangani isu dadah, minyak sawit dan pemerdagangan orang.",
+     "markah": 7,
+     "skema": [
+      {
+       "isi": "Dadah: menjatuhkan hukuman berat",
+       "bukti": [
+        {
+         "ms": 226,
+         "petikan": "hukuman berat kepada pesalah dadah"
+        }
+       ]
+      },
+      {
+       "isi": "Dadah: bersuara dalam IDEC",
+       "bukti": [
+        {
+         "ms": 226,
+         "petikan": "International Drug Enforcement Conference"
+        }
+       ]
+      },
+      {
+       "isi": "Dadah: bekerjasama dengan INTERPOL",
+       "bukti": [
+        {
+         "ms": 226,
+         "petikan": "INTERPOL (Polis Antarabangsa)"
+        }
+       ]
+      },
+      {
+       "isi": "Minyak sawit: bertindak melalui RSPO",
+       "bukti": [
+        {
+         "ms": 228,
+         "petikan": "Roundtable on Sustainable Palm Oil (RSPO)"
+        }
+       ]
+      },
+      {
+       "isi": "Minyak sawit: skim pensijilan MSPO",
+       "bukti": [
+        {
+         "ms": 228,
+         "petikan": "mendapatkan skim pensijilan"
+        }
+       ]
+      },
+      {
+       "isi": "Pemerdagangan orang: menubuhkan MAPO",
+       "bukti": [
+        {
+         "ms": 229,
+         "petikan": "Migrants–MAPO (Majlis Antipemerdagangan Orang"
+        }
+       ]
+      },
+      {
+       "isi": "Pemerdagangan orang: menguatkuasakan ATIPSOM 2007",
+       "bukti": [
+        {
+         "ms": 229,
+         "petikan": "ATIPSOM 2007"
+        }
+       ]
+      },
+      {
+       "isi": "Pemerdagangan orang: membantu mangsa",
+       "bukti": [
+        {
+         "ms": 229,
+         "petikan": "memberikan bantuan kepada mangsa"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Bagaimanakah rakyat dapat membantu negara menghadapi isu global?",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Mendapatkan maklumat daripada sumber sahih",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menolak dadah",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyokong produk sawit tempatan",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Melaporkan kegiatan pemerdagangan orang",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengamalkan gaya hidup sihat",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menghormati penyelesaian secara damai",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mematuhi undang-undang",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menguasai ilmu dan bahasa",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyertai program kesedaran",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5b10-b2",
+   "bahagian": "B",
+   "tajuk": "Kelestarian global dan wawasan negara",
+   "sub": "10.4",
+   "soalan": [
+    {
+     "teks": "Terangkan usaha Malaysia memelihara alam sekitar dalam negara.",
+     "markah": 4,
+     "skema": [
+      {
+       "isi": "Memberikan Anugerah Langkawi sejak tahun 1991",
+       "bukti": [
+        {
+         "ms": 238,
+         "petikan": "dimulakan pada tahun 1991"
+        }
+       ]
+      },
+      {
+       "isi": "Melaksanakan Dasar Alam Sekitar Negara 2002",
+       "bukti": [
+        {
+         "ms": 238,
+         "petikan": "Sekitar Negara 2002"
+        }
+       ]
+      },
+      {
+       "isi": "Langkawi diisytiharkan sebagai geopark pada tahun 2006",
+       "bukti": [
+        {
+         "ms": 238,
+         "petikan": "sebagai geopark"
+        }
+       ]
+      },
+      {
+       "isi": "Melancarkan Dasar Teknologi Hijau Negara pada tahun 2009",
+       "bukti": [
+        {
+         "ms": 238,
+         "petikan": "Teknologi Hijau Negara pada tahun"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Huraikan usaha Malaysia pada peringkat antarabangsa untuk kelestarian global dan masa hadapan.",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Mengisytiharkan Deklarasi Langkawi",
+       "bukti": [
+        {
+         "ms": 238,
+         "petikan": "Pengisytiharan Deklarasi Langkawi merupakan bukti"
+        }
+       ]
+      },
+      {
+       "isi": "Menyertai Sidang Kemuncak Bumi",
+       "bukti": [
+        {
+         "ms": 239,
+         "petikan": "Menyertai Sidang Kemuncak Bumi"
+        }
+       ]
+      },
+      {
+       "isi": "Terlibat dalam Protokol Kyoto 1997",
+       "bukti": [
+        {
+         "ms": 239,
+         "petikan": "Protokol Kyoto 1997"
+        }
+       ]
+      },
+      {
+       "isi": "Membangkitkan isu Antartika dalam NAM",
+       "bukti": [
+        {
+         "ms": 240,
+         "petikan": "Pandangan Malaysia ini diutarakan sejak tahun 1983"
+        }
+       ]
+      },
+      {
+       "isi": "Mencadangkan PBB mentadbir Antartika",
+       "bukti": [
+        {
+         "ms": 240,
+         "petikan": "Malaysia mencadangkan PBB mentadbir Antartika"
+        }
+       ]
+      },
+      {
+       "isi": "Menjalankan penyelidikan di Antartika",
+       "bukti": [
+        {
+         "ms": 241,
+         "petikan": "Malaysia mengambil inisiatif membentuk pasukan"
+        }
+       ]
+      },
+      {
+       "isi": "Bekerjasama mengatasi jerebu melalui perjanjian ASEAN",
+       "bukti": [
+        {
+         "ms": 243,
+         "petikan": "Pencemaran Jerebu"
+        }
+       ]
+      },
+      {
+       "isi": "Menandatangani perjanjian zon bebas senjata nuklear",
+       "bukti": [
+        {
+         "ms": 244,
+         "petikan": "Malaysia menandatangani Southeast Asian Nuclear"
+        }
+       ]
+      },
+      {
+       "isi": "Bekerjasama menubuhkan Rizab Sekuriti Makanan ASEAN",
+       "bukti": [
+        {
+         "ms": 243,
+         "petikan": "untuk menubuhkan Rizab Sekuriti"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "teks": "Cadangkan amalan yang dapat mengekalkan kelestarian alam.",
+     "markah": 8,
+     "skema": [
+      {
+       "isi": "Mengitar semula sisa",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Mengurangkan plastik sekali guna",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menjimatkan air dan elektrik",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menggunakan pengangkutan awam",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menanam pokok",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Tidak melakukan pembakaran terbuka",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menyertai gotong-royong",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Menggunakan tenaga solar",
+       "jenis": "pendapat"
+      },
+      {
+       "isi": "Melaporkan pencemaran",
+       "jenis": "pendapat"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

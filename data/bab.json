@@ -11,7 +11,7 @@
       { "id": "t4-b07", "tajuk": "Usaha ke Arah Kemerdekaan", "fail": "t4-b07.json" },
       { "id": "t4-b08", "tajuk": "Pilihan Raya", "fail": "t4-b08.json" },
       { "id": "t4-b09", "tajuk": "Perlembagaan Persekutuan Tanah Melayu 1957", "fail": "t4-b09.json" },
-      { "id": "t4-b10", "tajuk": "Pemasyhuran Kemerdekaan" }
+      { "id": "t4-b10", "tajuk": "Pemasyhuran Kemerdekaan", "fail": "t4-b10.json" }
     ] },
     { "nombor": 5, "bab": [
       { "id": "t5-b01", "tajuk": "Kedaulatan Negara", "fail": "t5-b01.json" },
@@ -23,7 +23,7 @@
       { "id": "t5-b07", "tajuk": "Membina Kesejahteraan Negara", "fail": "t5-b07.json" },
       { "id": "t5-b08", "tajuk": "Membina Kemakmuran Negara", "fail": "t5-b08.json" },
       { "id": "t5-b09", "tajuk": "Dasar Luar Malaysia", "fail": "t5-b09.json" },
-      { "id": "t5-b10", "tajuk": "Kecemerlangan Malaysia di Persada Dunia" }
+      { "id": "t5-b10", "tajuk": "Kecemerlangan Malaysia di Persada Dunia", "fail": "t5-b10.json" }
     ] }
   ]
 }
