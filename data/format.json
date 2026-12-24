@@ -1,0 +1,11 @@
+{
+  "kod": "1249",
+  "berkuatKuasa": "2021",
+  "kertas1": { "soalan": 40, "markah": 40, "minit": 60, "aras": "5:3:2" },
+  "kertas2": { "minit": 150, "markah": 100, "bahagianA": { "soalan": 4, "jawab": 4, "markahSetiap": 10 }, "bahagianB": { "soalan": 5, "jawab": 3, "markahSetiap": 20 } },
+  "sumber": [
+    { "nama": "Ipendidikan: Format Kertas Sejarah SPM", "url": "https://www.ipendidikan.my/format-kertas-sejarah-spm-terkini.html" },
+    { "nama": "Anak Pandai: SPM Sejarah 1249 exam format", "url": "https://anakpandai.my/format/format-spm-sejarah-1249" }
+  ],
+  "disemak": "2026-12-24"
+}

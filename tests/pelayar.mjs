@@ -1,0 +1,112 @@
+// Ujian aliran penuh dalam pelayar sebenar. Guna: node tests/pelayar.mjs [folder tangkap layar]
+import { createServer } from 'node:http';
+import { readFile } from 'node:fs/promises';
+import { createRequire } from 'node:module';
+import assert from 'node:assert/strict';
+const { chromium } = createRequire(import.meta.url)('playwright');
+const akar = new URL('../', import.meta.url), gambar = process.argv[2];
+const JENIS = { html: 'text/html', js: 'text/javascript', css: 'text/css', json: 'application/json', svg: 'image/svg+xml' };
+const pelayan = createServer(async (q, r) => {
+  const f = q.url === '/' ? 'index.html' : q.url.slice(1).split('?')[0];
+  try { const d = await readFile(new URL(f, akar)); r.writeHead(200, { 'content-type': JENIS[f.split('.').pop()] }); r.end(d); } catch { r.writeHead(404); r.end(); }
+}).listen(0);
+const asas = `http://localhost:${pelayan.address().port}/`;
+const bank = JSON.parse(await readFile(new URL('data/t4-b01.json', akar))).soalan;
+const pelayar = await chromium.launch();
+const buka = async (pilihan = {}) => {
+  const k = await pelayar.newContext({ viewport: { width: 390, height: 844 }, ...pilihan });
+  if (!process.env.FON) await k.route(/fonts\.(googleapis|gstatic)/, r => r.abort());
+  const p = await k.newPage();
+  p.ralat = [];
+  p.on('pageerror', e => p.ralat.push(e.message));
+  await p.goto(asas); await p.waitForSelector('h1');
+  return p;
+};
+const foto = (p, n) => gambar && p.screenshot({ path: `${gambar}/${n}.png` });
+const lebar = async (p, n) => assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${n} melimpah`);
+const uji = async (nama, fn) => { await fn(); console.log('lulus:', nama); };
+const jawab = async (p, betul) => {
+  const s = await p.textContent('#soalan'), q = bank.find(x => x.soalan === s), t = q.pilihan[q.jawapan];
+  const b = p.locator('.opsyen button'), n = await b.count();
+  for (let i = 0; i < n; i++) if (((await b.nth(i).locator('span').first().textContent()) === t) === betul) { await b.nth(i).click(); return; }
+};
+try {
+  await Promise.all([
+    uji('latih tubi, ulang kaji dan sambung selepas muat semula', async () => {
+      const p = await buka();
+      await foto(p, 'utama');
+      await p.click('text=Jawab 10 soalan');
+      await jawab(p, false);
+      await p.waitForSelector('.huraian'); await foto(p, 'latih');
+      assert.ok(await p.locator('.opsyen .betul').count());
+      await p.reload(); await p.waitForSelector('.huraian');
+      for (let i = 1; i < 10; i++) { await p.click('#terus'); await jawab(p, true); }
+      await p.click('#terus');
+      assert.match(await p.textContent('h1'), /9 daripada 10/);
+      await p.click('text=Ulang 1 soalan salah');
+      await jawab(p, true); await p.click('#terus');
+      assert.match(await p.textContent('.hero'), /Tiada soalan perlu diulang/);
+      await p.click('nav >> text=Utama'); await foto(p, 'utama2');
+      assert.match(await p.locator('.cap').getAttribute('aria-label'), /^10 daripada 44/);
+      await p.click('text=Padam kemajuan saya'); await p.click('text=Padam semuanya');
+      assert.match(await p.locator('.cap').getAttribute('aria-label'), /^0 daripada 44/);
+      assert.deepEqual(p.ralat, []);
+    }),
+    uji('percubaan: hantar, kosong dikira salah', async () => {
+      const p = await buka();
+      await p.goto(asas + '#percubaan'); await p.click('text=Mula percubaan');
+      assert.equal(await p.locator('.grid40 button').count(), 40);
+      for (let i = 0; i < 3; i++) { await jawab(p, true); await p.click('text=Seterusnya'); }
+      await foto(p, 'percubaan');
+      await p.click('text=Hantar kertas');
+      assert.match(await p.textContent('.amaran'), /37 soalan belum dijawab/);
+      await p.click('text=Ya, hantar kertas');
+      assert.equal(await p.textContent('.besar'), '3/40');
+      assert.equal(await p.locator('details').count(), 37);
+      await foto(p, 'keputusan');
+      assert.deepEqual(p.ralat, []);
+    }),
+    uji('percubaan tamat masa walaupun tab ditutup', async () => {
+      const p = await buka();
+      await p.goto(asas + '#percubaan'); await p.click('text=Mula percubaan'); await jawab(p, true);
+      await p.evaluate(() => { const s = JSON.parse(localStorage['spmsejarah:sesi']); s.tamat = Date.now() - 1; localStorage['spmsejarah:sesi'] = JSON.stringify(s); });
+      await p.reload(); await p.waitForSelector('.besar');
+      assert.equal(await p.textContent('.besar'), '1/40');
+      assert.match(await p.textContent('.hero'), /Masa telah tamat/);
+    }),
+    uji('esei: draf kekal, skema mengira markah dengan had', async () => {
+      const p = await buka();
+      await p.goto(asas + '#kertas2'); await p.click('[data-id=t4b01-a1]');
+      await p.fill('#esei-0', '<b>Kerajaan</b> & rakyat');
+      await p.reload(); await p.click('[data-id=t4b01-a1]');
+      assert.equal(await p.inputValue('#esei-0'), '<b>Kerajaan</b> & rakyat');
+      await p.click('text=Tunjuk skema');
+      for (let i = 0; i < 5; i++) await p.locator('[data-skema="0"]').nth(i).check();
+      assert.equal(await p.textContent('#jumlah'), '3/10');
+      await foto(p, 'kertas2');
+      assert.deepEqual(p.ralat, []);
+    }),
+    uji('luar talian', async () => {
+      const p = await buka();
+      await p.evaluate(() => navigator.serviceWorker.ready); 
+      await p.waitForFunction(() => navigator.serviceWorker.controller);
+      await p.context().setOffline(true);
+      await p.goto(asas + 'index.html'); await p.waitForSelector('.cap');
+    }),
+    uji('storan rosak dan disekat', async () => {
+      const p = await buka();
+      await p.evaluate(() => { localStorage['spmsejarah:sesi'] = '{"soalan":[1]}'; localStorage['spmsejarah:kemajuan'] = 'x'; });
+      await p.reload(); await p.waitForSelector('.cap');
+      assert.deepEqual(p.ralat, []);
+      const k = await pelayar.newContext(); const s = await k.newPage();
+      await s.addInitScript(() => Object.defineProperty(window, 'localStorage', { get() { throw new Error('disekat'); } }));
+      await s.goto(asas); await s.click('text=Jawab 10 soalan'); await jawab(s, true); await s.waitForSelector('.huraian');
+    }),
+    uji('tiada limpahan pada 360px dan mod gelap', async () => {
+      const p = await buka({ viewport: { width: 360, height: 740 }, colorScheme: 'dark' });
+      for (const l of ['utama', 'nota', 'latih', 'kertas2', 'percubaan', 'senarai']) { await p.goto(asas + '#' + l); await p.waitForTimeout(80); await lebar(p, l); await foto(p, 'gelap-' + l); }
+      const d = await buka({ viewport: { width: 1280, height: 860 } }); await lebar(d, 'desktop'); await foto(d, 'desktop');
+      await d.goto(asas + '#nota'); await d.waitForTimeout(80); await foto(d, 'desktop-nota');
+    }),
+  ]);
+} finally { await pelayar.close(); pelayan.close(); }

@@ -1,0 +1,10 @@
+{
+  "name": "Latih Tubi Sejarah SPM",
+  "short_name": "Sejarah SPM",
+  "lang": "ms",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6be00",
+  "theme_color": "#f6be00",
+  "icons": [{ "src": "ikon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

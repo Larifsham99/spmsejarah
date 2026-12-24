@@ -1,0 +1,29 @@
+{
+  "sumber": "https://ipim.jmm.gov.my/sites/default/files/dockokurikulum/T4_%20DSKP%20VS%20BUKU%20TEKS_ZAR.pdf",
+  "tingkatan": [
+    { "nombor": 4, "bab": [
+      { "id": "t4-b01", "tajuk": "Warisan Negara Bangsa", "fail": "t4-b01.json" },
+      { "id": "t4-b02", "tajuk": "Kebangkitan Nasionalisme" },
+      { "id": "t4-b03", "tajuk": "Konflik Dunia dan Pendudukan Jepun di Negara Kita" },
+      { "id": "t4-b04", "tajuk": "Era Peralihan Kuasa British di Negara Kita" },
+      { "id": "t4-b05", "tajuk": "Persekutuan Tanah Melayu 1948" },
+      { "id": "t4-b06", "tajuk": "Ancaman Komunis dan Perisytiharan Darurat" },
+      { "id": "t4-b07", "tajuk": "Usaha ke Arah Kemerdekaan" },
+      { "id": "t4-b08", "tajuk": "Pilihan Raya" },
+      { "id": "t4-b09", "tajuk": "Perlembagaan Persekutuan Tanah Melayu 1957" },
+      { "id": "t4-b10", "tajuk": "Pemasyhuran Kemerdekaan" }
+    ] },
+    { "nombor": 5, "bab": [
+      { "id": "t5-b01", "tajuk": "Kedaulatan Negara" },
+      { "id": "t5-b02", "tajuk": "Perlembagaan Persekutuan" },
+      { "id": "t5-b03", "tajuk": "Raja Berperlembagaan dan Demokrasi Berparlimen" },
+      { "id": "t5-b04", "tajuk": "Sistem Persekutuan" },
+      { "id": "t5-b05", "tajuk": "Pembentukan Malaysia" },
+      { "id": "t5-b06", "tajuk": "Cabaran Selepas Pembentukan Malaysia" },
+      { "id": "t5-b07", "tajuk": "Membina Kesejahteraan Negara" },
+      { "id": "t5-b08", "tajuk": "Membina Kemakmuran Negara" },
+      { "id": "t5-b09", "tajuk": "Dasar Luar Malaysia" },
+      { "id": "t5-b10", "tajuk": "Kecemerlangan Malaysia di Persada Dunia" }
+    ] }
+  ]
+}
