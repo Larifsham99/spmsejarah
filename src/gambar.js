@@ -116,15 +116,20 @@ const jejak = d => `<path d="${d}" fill="none" stroke="${KRIM}" stroke-width="3"
 const ombak = t => t.map(([x, y]) => `<path d="M${x} ${y}q5 -6 10 0q5 -6 10 0" fill="none" stroke="#5aa5a4" stroke-width="1.6"/>`).join('');
 const angin = (x, y) => ulang(24, i => `<path d="M${x} ${y}L${(x + 900 * Math.cos(i * Math.PI / 12)).toFixed(0)} ${(y + 900 * Math.sin(i * Math.PI / 12)).toFixed(0)}" stroke="#2f7b82" stroke-width=".8"/>`);
 const kompas = (x, y, r) => `<g transform="translate(${x} ${y})"><circle r="${r}" fill="none" stroke="${PASIR}" stroke-width="1.4"/><circle r="${r * .8}" fill="none" stroke="${PASIR}" stroke-width=".8"/>${ulang(8, i => { const q = r * (i % 2 ? .62 : .98), k = r * .16; return `<g transform="rotate(${i * 45})"><path d="M0 ${-q}L${k} ${-k}L0 0Z" fill="${i ? PASIR : MERAH}"/><path d="M0 ${-q}L${-k} ${-k}L0 0Z" fill="${DALAM}" stroke="${PASIR}" stroke-width=".7"/></g>`; })}</g>`;
-// Kedudukan empat pulau halaman utama dalam ruang 390×440, dari bawah ke atas.
-export const PELABUHAN = [[92, 306], [298, 280], [92, 100], [298, 74]];
-// kini: 0–3, tempat kapal berlabuh.
-export const petaLaut = kini => `${angin(195, 40)}${ombak([[20, 200], [350, 180], [170, 400], [355, 420], [14, 246], [12, 30]])}${jejak('M146 318C180 336 214 322 246 296M250 252C196 232 214 150 148 118M146 88C176 66 212 60 246 70')}${kompas(195, 36, 22)}<g transform="translate(${kini % 2 ? 206 : 184} ${PELABUHAN[kini][1] + 6}) scale(.78)">${kapal}</g>`;
+// Gambar kad halaman utama: kapal di laut waktu matahari rendah.
+export const lautKad = `<defs><linearGradient id="langit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b6570"/><stop offset="1" stop-color="#f0b562"/></linearGradient><linearGradient id="air" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d8088"/><stop offset="1" stop-color="${DALAM}"/></linearGradient></defs>${kotak(0, 0, 358, 150, 'url(#langit)')}${bulat(252, 82, 30, '#ffe3a1')}${bentuk('M0 92Q34 62 66 74Q92 52 124 78Q146 84 160 92ZM300 92Q322 76 358 80V92Z', '#2a6f70')}${bentuk('M0 92Q20 74 46 84Q78 78 104 92Z', '#15525a')}${kotak(0, 91, 358, 59, 'url(#air)')}${garis('M226 98h52M234 105h36M242 112h22', '#ffe3a1', 2.5)}<g transform="translate(182 97) scale(1.12)">${kapal}</g>${ombak([[30, 122], [290, 124], [96, 134]])}`;
+export const kompasKad = kompas(0, 0, 64).replaceAll(DALAM, '#8c2410').replaceAll(MERAH, '#ffffff');
 // Laluan satu sesi: kapal maju mengikut bilangan jawapan betul. maju: baru sahaja bergerak satu langkah.
 export function pelayaran(betul, jumlah, idA, idB, maju) {
   const titik = t => [100 + 190 * t, 78 + 80 * t * (1 - t)], [x, y] = titik(betul / jumlah), [x0, y0] = titik(Math.max(0, betul - 1) / jumlah);
   const pelampung = jumlah > 20 ? jejak('M100 78Q195 118 290 78') : ulang(jumlah + 1, i => { const [a, b] = titik(i / jumlah); return `<circle cx="${a.toFixed(1)}" cy="${b.toFixed(1)}" r="3" fill="${i <= betul ? KRIM : 'none'}" stroke="${KRIM}" stroke-width="1.4"/>`; });
   return `${angin(195, -30)}${ombak([[120, 34], [236, 30], [180, 126], [20, 132], [340, 134]])}<g transform="translate(40 72) scale(.6)">${pulau(idA)}</g><g transform="translate(350 72) scale(.6)">${pulau(idB, 1, betul === jumlah)}</g>${pelampung}<g transform="translate(${x.toFixed(1)} ${(y - 8).toFixed(1)}) scale(.72)"><g${maju ? ` class="belayar" style="--x:${((x0 - x) / .72).toFixed(1)}px;--y:${((y0 - y) / .72).toFixed(1)}px"` : ''}>${kapal}</g></g>`;
 }
-// Tanda bulat: siap (betul), salah, atau kosong.
-export const tanda = k => `<circle cx="20" cy="20" r="17" fill="${k === 'siap' ? '#b8321a' : 'none'}" stroke="${k === 'salah' ? '#8c2410' : DAKWAT}" stroke-width="2.6"/>${k === 'siap' ? `<path d="M11 20L18 27L29 13" fill="none" stroke="#fff" stroke-width="4"/>` : k === 'salah' ? '<path d="M13 13L27 27M27 13L13 27" stroke="#8c2410" stroke-width="3.6"/>' : `<circle cx="20" cy="20" r="4" fill="${DAKWAT}"/>`}`;
+// Ikon garisan 24×24; warnanya ikut teks.
+const IKON = {
+  utama: 'M4 11L12 4l8 7v9h-5v-6H9v6H4z', nota: 'M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14', latih: 'M4 6h2M4 12h2M4 18h2M10 6h10M10 12h10M10 18h10',
+  kertas2: 'M4 20l1-5L16 4l4 4L9 19zM13 7l4 4', percubaan: 'M12 8v5l3 2M9 2h6M12 5a8 8 0 1 0 0 16 8 8 0 0 0 0-16z', bab: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',
+  salah: 'M4 12a8 8 0 1 0 3-6.2M4 4v5h5', kekuatan: 'M5 20v-7M12 20V4M19 20v-11', sumber: 'M6 3h9l4 4v14H6zM9 12h7M9 16h5',
+  siap: 'M5 12l5 5 9-10', tutup: 'M6 6l12 12M18 6L6 18', balik: 'M15 5l-7 7 7 7', kanan: 'M9 5l7 7-7 7', bawah: 'M6 9l6 6 6-6',
+};
+export const ikon = n => `<svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="${IKON[n]}"/></svg>`;

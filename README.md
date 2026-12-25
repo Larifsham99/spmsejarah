@@ -12,11 +12,11 @@ npm run mula
 
 Buka http://localhost:8080. Tiada langkah bina atau pakej untuk dipasang. Folder ini boleh dihoskan terus sebagai laman statik.
 
-## Pelan harian dan peta pelayaran
+## Pelan harian dan kapal
 
-Halaman utama membina satu pelan kira-kira 20 minit setiap hari: ulangan (atau nota), subtopik paling lemah dan satu struktur Kertas 2. Peraturannya ada dalam `binaPelan` di `src/enjin.js`.
+Halaman utama membina satu pelan kira-kira 20 minit setiap hari: ulangan (atau nota), subtopik paling lemah dan satu struktur Kertas 2. Kad kapal menunjukkan tugas seterusnya, atau sesi yang belum selesai. Peraturannya ada dalam `binaPelan` di `src/enjin.js`.
 
-Setiap bab ialah pulau pada peta. Kapal berlabuh di bab semasa, bergerak mengikut jawapan betul dalam latih tubi, dan bendera dipacak apabila semua soalan bab itu dijawab betul. Lukisannya ada dalam `src/gambar.js`.
+Dalam latih tubi, kapal bergerak mengikut jawapan betul. Pada halaman `#semua-bab`, setiap bab ialah pulau, dan bendera dipacak apabila semua soalan bab itu dijawab betul. Lukisannya ada dalam `src/gambar.js`.
 
 ## Maksud status soalan
 
