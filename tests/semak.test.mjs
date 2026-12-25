@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
-import { semakStruktur, semakBukti, pilihanUntuk } from '../tools/semak.mjs';
+import { semakStruktur, semakBukti, semakHafal, semakBuktiHafal, pilihanUntuk } from '../tools/semak.mjs';
 
 const bab = () => JSON.parse(readFileSync(new URL('../data/t4-b01.json', import.meta.url)));
 
@@ -66,4 +66,19 @@ test('halaman Tingkatan 5 disemak dalam jilid yang betul', () => {
   assert.equal(pilihanUntuk(4, 146), '--t4');
   assert.equal(pilihanUntuk(5, 113), '--t5');
   assert.equal(pilihanUntuk(5, 114), '--t5b');
+});
+
+test('halaman Hafal meliputi semua bab dan lulus semakan struktur', () => {
+  const h = baca('data/hafal.json');
+  assert.deepEqual(Object.keys(h).sort(), sedia.map(b => b.id).sort());
+  Object.entries(h).forEach(([id, d]) => assert.deepEqual(semakHafal(d), [], id));
+});
+test('semakan Hafal mengesan fakta tanpa bukti, lirik, ayat ajaib dan petikan yang salah', () => {
+  const d = baca('data/hafal.json')['t4-b01'];
+  assert.ok(semakBuktiHafal(d, () => '').salah.length > 20);
+  d.tarikh[0].bukti = [];
+  d.lagu[0].baris[0].teks = 'satu|dua';
+  d.ayat[0].isi.pop();
+  const r = semakHafal(d).join('\n');
+  for (const p of [/tanpa bukti/, /4 frasa/, /tidak sepadan/]) assert.match(r, p);
 });
