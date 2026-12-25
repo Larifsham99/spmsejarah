@@ -64,3 +64,22 @@ test('halaman Tingkatan 5 disemak dalam jilid yang betul', () => {
   assert.equal(pilihanUntuk(5, 113), '--t5');
   assert.equal(pilihanUntuk(5, 114), '--t5b');
 });
+
+test('Bab 4 Tingkatan 4 mempunyai kisah bagi setiap subtopik dan contoh perenggan bagi setiap esei', () => {
+  const d = baca('data/t4-b04.json');
+  assert.ok(d.nota.every(n => n.kisah));
+  assert.ok(d.kertas2.filter(k => k.bahagian === 'B').every(k => k.contoh));
+});
+test('kisah tanpa bukti, dilema satu pilihan dan contoh perenggan rosak ditolak', () => {
+  const d = baca('data/t4-b04.json');
+  d.nota[0].kisah.babak[0].bukti = [];
+  d.nota[1].kisah.dilema.pilihan.length = 1;
+  d.kertas2.find(k => k.contoh).contoh.isi = 99;
+  const r = semakStruktur(d).join('\n');
+  for (const p of [/kisah 4\.1: teks tanpa bukti/, /kisah 4\.2: dilema/, /contoh perenggan/]) assert.match(r, p);
+});
+test('petikan kisah dan contoh perenggan turut disemak', () => {
+  const d = baca('data/t4-b04.json'), r = semakBukti(d, () => '').salah.join('\n');
+  assert.match(r, /kisah 4\.1/);
+  assert.match(r, /contoh t4b04-b1/);
+});

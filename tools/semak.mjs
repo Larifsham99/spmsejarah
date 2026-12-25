@@ -25,8 +25,15 @@ export function semakStruktur(d) {
     if (q.pernyataan && !q.tetap) r.push(`${q.id}: soalan gabungan perlu "tetap"`);
     if (q.semakan && !(q.semakan.nama && /^\d{4}-\d{2}-\d{2}$/.test(q.semakan.tarikh ?? ''))) r.push(`${q.id}: semakan perlu nama dan tarikh`);
   }
+  for (const { sub, kisah } of d.nota.filter(n => n.kisah)) {
+    const { tajuk, babak = [], dilema, berlaku = [] } = kisah;
+    if (!tajuk || babak.length < 2 || babak.length > 4 || !berlaku.length) r.push(`kisah ${sub}: perlu tajuk, 2 hingga 4 babak dan penutup`);
+    if (!dilema?.soalan || !(dilema.pilihan?.length >= 2 && dilema.pilihan.length <= 3)) r.push(`kisah ${sub}: dilema perlu soalan dan 2 atau 3 pilihan`);
+    if ([...babak, ...berlaku].some(x => !x.teks || !x.bukti?.length)) r.push(`kisah ${sub}: teks tanpa bukti`);
+  }
   for (const k of d.kertas2) {
     unik(k.id);
+    if (k.contoh && !(k.soalan[0].skema[k.contoh.isi] && k.contoh.teks?.length === 3 && k.contoh.bukti?.length)) r.push(`${k.id}: contoh perenggan tidak sah`);
     const jumlah = k.soalan.reduce((n, s) => n + s.markah, 0);
     if (jumlah !== MARKAH[k.bahagian]) r.push(`${k.id}: ${jumlah} markah, sepatutnya ${MARKAH[k.bahagian]}`);
     k.soalan.forEach((s, i) => {
@@ -41,6 +48,8 @@ export function semakBukti(d, halaman) {
   const semua = [
     ...d.soalan.map(q => [q.id, q.bukti]),
     ...d.nota.flatMap(n => n.poin.map(p => [`nota ${n.sub}`, p.bukti])),
+    ...d.nota.flatMap(n => n.kisah ? [...n.kisah.babak, ...n.kisah.berlaku].map(x => [`kisah ${n.sub}`, x.bukti]) : []),
+    ...d.kertas2.map(k => [`contoh ${k.id}`, k.contoh?.bukti]),
     ...d.garisMasa.map(g => [`garis masa ${g.nama}`, g.bukti]),
     ['ilustrasi', d.ilustrasi?.bukti],
     ...d.tokoh.map(t => [`tokoh ${t.nama}`, t.bukti]),

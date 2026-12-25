@@ -175,7 +175,15 @@
    ]
   }
  ],
-  "ilustrasi": {"tajuk": "Songkok berlilit kain putih tanda berkabung", "bukti": [{"ms": 105, "petikan": "memakai lilitan kain putih di songkok sebagai tanda berkabung"}]},
+ "ilustrasi": {
+  "tajuk": "Songkok berlilit kain putih tanda berkabung",
+  "bukti": [
+   {
+    "ms": 105,
+    "petikan": "memakai lilitan kain putih di songkok sebagai tanda berkabung"
+   }
+  ]
+ },
  "nota": [
   {
    "sub": "4.1",
@@ -208,7 +216,83 @@
       }
      ]
     }
-   ]
+   ],
+   "kisah": {
+    "tajuk": "Harga sebiji telur",
+    "babak": [
+     {
+      "teks": "Sebelum perang, sebiji telur di Tanah Melayu berharga 3 sen. Pada Ogos 1945, harganya 35 dolar dalam mata wang Jepun.",
+      "bukti": [
+       {
+        "ms": 95,
+        "petikan": "Telur Setiap satu 0.03 1.25 8.50 35.00"
+       }
+      ]
+     },
+     {
+      "teks": "Makanan dan ubat sukar didapati. Penyakit merebak, dan kebuluran berlaku di kebanyakan tempat.",
+      "bukti": [
+       {
+        "ms": 94,
+        "petikan": "Bekalan makanan dan ubat-ubatan sukar didapati"
+       },
+       {
+        "ms": 94,
+        "petikan": "kebuluran berlaku di kebanyakan tempat"
+       }
+      ]
+     },
+     {
+      "teks": "Jepun menyerah kalah. Pada 12 September 1945, British kembali dengan pentadbiran tentera yang dipanggil British Military Administration, atau BMA. Rakyat berharap diselamatkan.",
+      "bukti": [
+       {
+        "ms": 94,
+        "petikan": "bermula pada 12 September 1945"
+       },
+       {
+        "ms": 94,
+        "petikan": "berharap dapat diselamatkan oleh"
+       }
+      ]
+     }
+    ],
+    "dilema": {
+     "soalan": "Kalau anda mengetuai BMA, apakah yang anda dahulukan?",
+     "pilihan": [
+      "Bekalan makanan dan ubat",
+      "Keamanan di jalanan",
+      "Ladang getah dan lombong"
+     ]
+    },
+    "berlaku": [
+     {
+      "teks": "BMA mencuba ketiga-tiganya, tetapi gagal. Pasar gelap tidak dapat dibanteras, dan mesin untuk memulihkan ekonomi sukar dibawa masuk.",
+      "bukti": [
+       {
+        "ms": 94,
+        "petikan": "sehingga gagal dibanteras oleh BMA"
+       },
+       {
+        "ms": 95,
+        "petikan": "untuk membawa masuk jentera"
+       }
+      ]
+     },
+     {
+      "teks": "Rakyat hampa. Dalam keadaan inilah British memperkenalkan rancangan baharu: Malayan Union.",
+      "bukti": [
+       {
+        "ms": 95,
+        "petikan": "rakyat hampa dengan ketidakupayaan"
+       },
+       {
+        "ms": 96,
+        "petikan": "diperkenalkan di Tanah Melayu bagi menggantikan BMA"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "sub": "4.2",
@@ -241,7 +325,91 @@
       }
      ]
     }
-   ]
+   ],
+   "kisah": {
+    "tajuk": "Satu tandatangan",
+    "babak": [
+     {
+      "teks": "British mahu menyatukan Negeri-negeri Melayu dan Negeri-negeri Selat, kecuali Singapura, di bawah seorang Gabenor British. Rancangan ini dipanggil Malayan Union.",
+      "bukti": [
+       {
+        "ms": 97,
+        "petikan": "Selat kecuali Singapura disatukan"
+       },
+       {
+        "ms": 97,
+        "petikan": "Malayan Union diketuai oleh"
+       }
+      ]
+     },
+     {
+      "teks": "Sultan hanya akan membincangkan agama Islam dan adat istiadat Melayu. Kewarganegaraan pula diberikan melalui jus soli, iaitu mengikut tempat lahir.",
+      "bukti": [
+       {
+        "ms": 97,
+        "petikan": "soal agama Islam dan"
+       },
+       {
+        "ms": 96,
+        "petikan": "kewarganegaraan berdasarkan tempat lahir"
+       }
+      ]
+     },
+     {
+      "teks": "Pada Oktober 1945, wakil British, Sir Harold MacMichael, tiba untuk mendapatkan tandatangan Raja-raja Melayu. Dia mengugut untuk tidak mengiktiraf raja yang enggan.",
+      "bukti": [
+       {
+        "ms": 98,
+        "petikan": "Pada 11 Oktober 1945, MacMichael"
+       },
+       {
+        "ms": 99,
+        "petikan": "mengugut untuk tidak mengiktiraf"
+       }
+      ]
+     }
+    ],
+    "dilema": {
+     "soalan": "Kalau anda penasihat raja, apakah nasihat anda?",
+     "pilihan": [
+      "Tandatangan, supaya takhta selamat",
+      "Tolak, walau apa pun akibatnya",
+      "Minta lebih banyak masa"
+     ]
+    },
+    "berlaku": [
+     {
+      "teks": "Sultan Perak cuba melengah-lengahkan masa. Sultan Kedah berdebat dan bertegas enggan. Akhirnya, kesembilan-sembilan Raja Melayu menurunkan tandatangan dalam tempoh dua bulan.",
+      "bukti": [
+       {
+        "ms": 99,
+        "petikan": "Baginda cuba melengah-lengahkan"
+       },
+       {
+        "ms": 99,
+        "petikan": "bertegas enggan menandatangani"
+       },
+       {
+        "ms": 98,
+        "petikan": "persetujuan sembilan orang Raja-raja Melayu"
+       }
+      ]
+     },
+     {
+      "teks": "Tandatangan itu diperoleh melalui desakan dan paksaan. Sebab itulah raja dan rakyat kemudian bangun membantah.",
+      "bukti": [
+       {
+        "ms": 99,
+        "petikan": "menggunakan desakan dan paksaan untuk mendapatkan persetujuan"
+       },
+       {
+        "ms": 99,
+        "petikan": "menimbulkan reaksi penentangan daripada pelbagai pihak"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "sub": "4.3",
@@ -274,7 +442,83 @@
       }
      ]
     }
-   ]
+   ],
+   "kisah": {
+    "tajuk": "Kain putih di songkok",
+    "babak": [
+     {
+      "teks": "1 April 1946. Malayan Union diisytiharkan. Orang Melayu menganggapnya sebagai “Hari Kematian”.",
+      "bukti": [
+       {
+        "ms": 100,
+        "petikan": "mengisytiharkan Malayan Union pada 1 April 1946"
+       },
+       {
+        "ms": 105,
+        "petikan": "dianggap sebagai “Hari Kematian”"
+       }
+      ]
+     },
+     {
+      "teks": "Ribuan orang berhimpun dengan lilitan kain putih di songkok sebagai tanda berkabung.",
+      "bukti": [
+       {
+        "ms": 105,
+        "petikan": "memakai lilitan kain putih di songkok sebagai tanda berkabung"
+       }
+      ]
+     },
+     {
+      "teks": "Upacara melantik Gabenor akan diadakan. Dato’ Onn Jaafar memohon Raja-raja Melayu memboikotnya bersama-sama rakyat.",
+      "bukti": [
+       {
+        "ms": 101,
+        "petikan": "memboikot upacara pelantikan Gabenor"
+       }
+      ]
+     }
+    ],
+    "dilema": {
+     "soalan": "Kalau anda hidup pada tahun 1946, bagaimanakah anda membantah?",
+     "pilihan": [
+      "Menulis dalam akhbar",
+      "Turun ke perhimpunan",
+      "Menyertai persatuan"
+     ]
+    },
+    "berlaku": [
+     {
+      "teks": "Ketiga-tiga cara itu digunakan. Akhbar mengecam, persatuan bergabung, dan 20 ribu orang berhimpun di Batu Pahat.",
+      "bukti": [
+       {
+        "ms": 102,
+        "petikan": "dilaksanakan melalui akhbar, cendekiawan, persatuan Melayu, kongres"
+       },
+       {
+        "ms": 104,
+        "petikan": "Seramai 20 ribu orang Melayu berhimpun di bandar Batu Pahat"
+       }
+      ]
+     },
+     {
+      "teks": "Raja-raja Melayu memulaukan pelantikan Gabenor. Pada 11 Mei 1946, UMNO ditubuhkan di Istana Johor untuk menentang Malayan Union secara tersusun.",
+      "bukti": [
+       {
+        "ms": 101,
+        "petikan": "Raja-raja Melayu nekad memulaukan upacara"
+       },
+       {
+        "ms": 105,
+        "petikan": "UMNO ditubuhkan di Istana Johor pada 11 Mei 1946"
+       },
+       {
+        "ms": 105,
+        "petikan": "menentang Malayan Union secara tersusun"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "sub": "4.4",
@@ -298,7 +542,82 @@
       }
      ]
     }
-   ]
+   ],
+   "kisah": {
+    "tajuk": "Raja tanpa pewaris",
+    "babak": [
+     {
+      "teks": "Sarawak diperintah oleh Vyner Brooke. Dia semakin tua dan uzur, dan tidak mempunyai anak lelaki. Dia pula enggan melantik anak saudaranya, Anthony Brooke.",
+      "bukti": [
+       {
+        "ms": 107,
+        "petikan": "tidak mempunyai anak lelaki untuk menggantikan"
+       },
+       {
+        "ms": 107,
+        "petikan": "enggan melantik anak saudaranya Anthony Brooke"
+       }
+      ]
+     },
+     {
+      "teks": "Perang memusnahkan lombong minyak dan membiarkan ladang getah terbiar. Vyner Brooke tidak mampu membangunkan Sarawak semula.",
+      "bukti": [
+       {
+        "ms": 107,
+        "petikan": "lombong minyak musnah dan ladang getah juga terbiar"
+       },
+       {
+        "ms": 107,
+        "petikan": "tidak mampu untuk membangunkan negeri Sarawak semula"
+       }
+      ]
+     },
+     {
+      "teks": "Dia bersetuju menyerahkan Sarawak kepada British tanpa pengetahuan rakyat. British kemudian meminta persetujuan Majlis Negeri.",
+      "bukti": [
+       {
+        "ms": 108,
+        "petikan": "tanpa pengetahuan rakyat Sarawak"
+       },
+       {
+        "ms": 108,
+        "petikan": "supaya mendapatkan kelulusan Majlis Negeri"
+       }
+      ]
+     }
+    ],
+    "dilema": {
+     "soalan": "Kalau anda ahli Majlis Negeri, bagaimanakah anda mengundi?",
+     "pilihan": [
+      "Menyokong penyerahan",
+      "Menentang penyerahan"
+     ]
+    },
+    "berlaku": [
+     {
+      "teks": "Keputusannya sangat rapat: 19 undi menyokong dan 16 undi menentang.",
+      "bukti": [
+       {
+        "ms": 108,
+        "petikan": "19 undi, sementara 16 undi menentang"
+       }
+      ]
+     },
+     {
+      "teks": "Pada 1 Julai 1946, Sarawak menjadi tanah jajahan British.",
+      "bukti": [
+       {
+        "ms": 108,
+        "petikan": "Pada 1 Julai 1946, Hari Penyerahan Sarawak diisytiharkan"
+       },
+       {
+        "ms": 108,
+        "petikan": "tanah jajahan British"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "sub": "4.5",
@@ -331,7 +650,83 @@
       }
      ]
     }
-   ]
+   ],
+   "kisah": {
+    "tajuk": "Surat larangan",
+    "babak": [
+     {
+      "teks": "Ramai rakyat Sarawak menentang penyerahan. Sepanduk mereka berbunyi “Sarawak adalah hak kami”.",
+      "bukti": [
+       {
+        "ms": 108,
+        "petikan": "Sebahagian besar peribumi menentang penyerahan"
+       },
+       {
+        "ms": 110,
+        "petikan": "Sarawak adalah hak kami"
+       }
+      ]
+     },
+     {
+      "teks": "British menyedari bahawa pemimpin gerakan itu ialah pegawai kerajaan dan guru.",
+      "bukti": [
+       {
+        "ms": 110,
+        "petikan": "terdiri daripada pegawai perkhidmatan awam dan guru"
+       }
+      ]
+     },
+     {
+      "teks": "Pada Disember 1946, British mengeluarkan Pekeliling No. 9. Pegawai awam dilarang menyertai gerakan antipenyerahan, iaitu gerakan yang menentang penyerahan Sarawak.",
+      "bukti": [
+       {
+        "ms": 110,
+        "petikan": "yang melarang pegawai awam menyertai gerakan antipenyerahan"
+       }
+      ]
+     }
+    ],
+    "dilema": {
+     "soalan": "Kalau anda guru yang menentang penyerahan, apakah yang anda buat?",
+     "pilihan": [
+      "Kekal bekerja dan berdiam diri",
+      "Meletakkan jawatan",
+      "Membantah secara sulit"
+     ]
+    },
+    "berlaku": [
+     {
+      "teks": "Pada 2 April 1947, 409 orang kakitangan kerajaan meletakkan jawatan. Guru ada antara mereka.",
+      "bukti": [
+       {
+        "ms": 110,
+        "petikan": "409 orang kakitangan"
+       },
+       {
+        "ms": 110,
+        "petikan": "termasuklah guru serta"
+       }
+      ]
+     },
+     {
+      "teks": "Ada penduduk yang menyokong penyerahan kerana mahu Sarawak dimajukan selepas perang. Gerakan antipenyerahan akhirnya gagal, tetapi ia membangkitkan nasionalisme penduduk.",
+      "bukti": [
+       {
+        "ms": 113,
+        "petikan": "memajukan negeri dan penduduk tempatan"
+       },
+       {
+        "ms": 112,
+        "petikan": "Gerakan antipenyerahan Sarawak menemui kegagalan"
+       },
+       {
+        "ms": 112,
+        "petikan": "membangkitkan nasionalisme dalam kalangan penduduk tempatan"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "sub": "4.6",
@@ -355,7 +750,69 @@
       }
      ]
     }
-   ]
+   ],
+   "kisah": {
+    "tajuk": "Syarikat yang kehabisan wang",
+    "babak": [
+     {
+      "teks": "Sebelum perang, Sabah diperintah oleh sebuah syarikat, iaitu Syarikat Borneo Utara British atau SBUB.",
+      "bukti": [
+       {
+        "ms": 114,
+        "petikan": "Syarikat Borneo Utara British (SBUB)"
+       },
+       {
+        "ms": 114,
+        "petikan": "Semasa pemerintahan SBUB, Sabah menjadi negeri naungan British"
+       }
+      ]
+     },
+     {
+      "teks": "Sebelum meninggalkan Sabah, tentera Jepun memusnahkan Jesselton, Kudat dan Sandakan.",
+      "bukti": [
+       {
+        "ms": 115,
+        "petikan": "memusnahkan Jesselton, Kudat dan Sandakan"
+       }
+      ]
+     },
+     {
+      "teks": "Kos untuk membina semula terlalu besar. Pada masa yang sama, British melihat Sabah sebagai sumber bahan mentah dan pasaran.",
+      "bukti": [
+       {
+        "ms": 115,
+        "petikan": "memerlukan kos yang besar dan tidak mampu ditanggung oleh SBUB"
+       },
+       {
+        "ms": 114,
+        "petikan": "sumber bahan mentah dan kawasan pasaran"
+       }
+      ]
+     }
+    ],
+    "dilema": {
+     "soalan": "Kalau anda mengetuai syarikat itu, apakah yang anda buat?",
+     "pilihan": [
+      "Cari pinjaman dan bina semula",
+      "Serahkan Sabah kepada British"
+     ]
+    },
+    "berlaku": [
+     {
+      "teks": "SBUB memilih untuk menyerahkan Sabah. Perjanjian ditandatangani pada 26 Jun 1946, dan Sabah menjadi tanah jajahan yang ditadbir oleh seorang Gabenor.",
+      "bukti": [
+       {
+        "ms": 114,
+        "petikan": "26 Jun 1946. Sabah kemudiannya menjadi tanah jajahan British"
+       },
+       {
+        "ms": 114,
+        "petikan": "ditadbir oleh seorang Gabenor"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "sub": "4.7",
@@ -388,7 +845,78 @@
       }
      ]
     }
-   ]
+   ],
+   "kisah": {
+    "tajuk": "Tawaran naik pangkat",
+    "babak": [
+     {
+      "teks": "Sarawak bergolak, tetapi penyerahan Sabah tidak mendapat penentangan daripada rakyat tempatan. Mengapa?",
+      "bukti": [
+       {
+        "ms": 116,
+        "petikan": "tidak mendapat penentangan daripada rakyat"
+       }
+      ]
+     },
+     {
+      "teks": "Sabah sebenarnya mempunyai persatuan. Pemimpinnya mula membangkitkan kesedaran politik, dan British khuatir.",
+      "bukti": [
+       {
+        "ms": 116,
+        "petikan": "membangkitkan kesedaran berpolitik"
+       },
+       {
+        "ms": 116,
+        "petikan": "British khuatir pengaruh pemimpin ini"
+       }
+      ]
+     },
+     {
+      "teks": "British bertindak secara halus. Ahli persatuan ditawarkan kenaikan pangkat, dan pemimpin yang aktif dipindahkan ke bandar lain.",
+      "bukti": [
+       {
+        "ms": 116,
+        "petikan": "menawarkan jawatan kenaikan pangkat"
+       },
+       {
+        "ms": 116,
+        "petikan": "memindahkan ahli dan pemimpin yang aktif"
+       }
+      ]
+     }
+    ],
+    "dilema": {
+     "soalan": "Kalau anda pemimpin persatuan dan ditawarkan naik pangkat, apakah yang anda buat?",
+     "pilihan": [
+      "Terima tawaran itu",
+      "Tolak dan terus bergerak"
+     ]
+    },
+    "berlaku": [
+     {
+      "teks": "Persatuan menjadi lemah kerana kekurangan wang dan pemimpin.",
+      "bukti": [
+       {
+        "ms": 116,
+        "petikan": "mengalami masalah kewangan dan kekurangan pemimpin"
+       }
+      ]
+     },
+     {
+      "teks": "Ramai penduduk pula berharap penyerahan akan membangunkan Sabah selepas perang, jadi mereka enggan menentangnya.",
+      "bukti": [
+       {
+        "ms": 117,
+        "petikan": "membangunkan negeri Sabah selepas perang"
+       },
+       {
+        "ms": 117,
+        "petikan": "penduduk enggan melibatkan diri dalam aktiviti menentang"
+       }
+      ]
+     }
+    ]
+   }
   }
  ],
  "soalan": [
@@ -1749,7 +2277,29 @@
       }
      ]
     }
-   ]
+   ],
+   "contoh": {
+    "isi": 5,
+    "teks": [
+     "Raja-raja Melayu membantah Malayan Union dengan memulaukan upacara pelantikan Gabenor.",
+     "Tindakan ini diambil selepas Dato’ Onn Jaafar mempersembahkan resolusi Kongres Melayu yang memohon baginda memboikot upacara itu bersama-sama rakyat.",
+     "Contohnya, baginda memulaukan pelantikan Sir Edward Gent ketika ribuan orang Melayu berhimpun di Hotel Station."
+    ],
+    "bukti": [
+     {
+      "ms": 101,
+      "petikan": "Dato’ Onn Jaafar mempersembahkan resolusi"
+     },
+     {
+      "ms": 101,
+      "petikan": "Ribuan orang Melayu yang berhimpun di Hotel Station"
+     },
+     {
+      "ms": 101,
+      "petikan": "Malayan Union, iaitu Sir Edward Gent"
+     }
+    ]
+   }
   },
   {
    "id": "t4b04-b2",
@@ -1941,7 +2491,25 @@
       }
      ]
     }
-   ]
+   ],
+   "contoh": {
+    "isi": 3,
+    "teks": [
+     "Penduduk menentang penyerahan Sarawak dengan meletakkan jawatan beramai-ramai.",
+     "Hal ini berlaku kerana British mengeluarkan Pekeliling No. 9 yang melarang pegawai awam menyertai gerakan antipenyerahan.",
+     "Contohnya, pada 2 April 1947, seramai 409 orang kakitangan kerajaan meletakkan jawatan, termasuk guru."
+    ],
+    "bukti": [
+     {
+      "ms": 110,
+      "petikan": "yang melarang pegawai awam menyertai gerakan antipenyerahan"
+     },
+     {
+      "ms": 110,
+      "petikan": "409 orang kakitangan"
+     }
+    ]
+   }
   }
  ]
 }
