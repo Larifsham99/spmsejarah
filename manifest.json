@@ -4,7 +4,10 @@
   "lang": "ms",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#eff1f0",
-  "theme_color": "#eff1f0",
-  "icons": [{ "src": "ikon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+  "background_color": "#071921",
+  "theme_color": "#071921",
+  "icons": [
+    { "src": "gambar/ikon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "gambar/ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
 }

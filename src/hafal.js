@@ -25,7 +25,7 @@ export function pilihanTarikh(q, semua, rawak = Math.random) {
 const POLA = [['D.tkD.t.', [0, 3, 5, 3]], ['D..kt.Dk', [0, 0, 5, 3]], ['D.t.DDt.', [0, 5, 3, 7]], ['D.kt.kD.', [0, 3, 7, 5]], ['DktkD.t.', [0, 7, 5, 3]]];
 const REBANA = (() => {
   const ulang = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
-  return `<svg viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="196" fill="#8c2410"/>${ulang(24, i => `<rect x="193" y="9" width="14" height="22" rx="5" fill="${i % 2 ? '#f3b94d' : '#fff'}" transform="rotate(${i * 15} 200 200)"/>`)}<circle cx="200" cy="200" r="164" fill="#b8321a"/>${ulang(16, i => `<path d="M200 40C224 66 222 92 200 116C178 92 176 66 200 40Z" fill="${i % 2 ? '#f3b94d' : '#1b6570'}" transform="rotate(${i * 22.5} 200 200)"/>`)}<circle cx="200" cy="200" r="98" fill="#8c2410"/><circle cx="200" cy="200" r="90" fill="#fff"/></svg>`;
+  return `<svg viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="196" fill="#54201c"/>${ulang(24, i => `<rect x="193" y="9" width="14" height="22" rx="5" fill="${i % 2 ? '#ecc98f' : '#f3e6cd'}" transform="rotate(${i * 15} 200 200)"/>`)}<circle cx="200" cy="200" r="164" fill="#8a3527"/>${ulang(16, i => `<path d="M200 40C224 66 222 92 200 116C178 92 176 66 200 40Z" fill="${i % 2 ? '#ecc98f' : '#24505b'}" transform="rotate(${i * 22.5} 200 200)"/>`)}<circle cx="200" cy="200" r="98" fill="#54201c"/><circle cx="200" cy="200" r="90" fill="#f3e6cd"/></svg>`;
 })();
 function pemainRentak() {
   let ac, main = null;

@@ -12,4 +12,4 @@ Diminta oleh pemilik projek pada 2026-12-25 ("masukkan semua ni dalam app spmsej
 
 **Anti-matlamat.** Fakta tanpa halaman; menggambarkan ayat ajaib atau formula sebagai skema rasmi.
 
-**Pilihan pembina.** Rupa Kad Kapal dikekalkan. Pintasan kelima pada halaman utama, dan butang pada halaman Nota. Draf bengkel, tab, skop kuiz dan kelajuan disimpan dalam pelayar. Bunyi dijana dalam pelayar, tanpa fail audio.
+**Pilihan pembina.** Rupa Senja di Selat diikuti. Pintasan baharu pada halaman utama, dan butang pada halaman Nota. Draf bengkel, tab, skop kuiz dan kelajuan disimpan dalam pelayar. Bunyi dijana dalam pelayar, tanpa fail audio.
