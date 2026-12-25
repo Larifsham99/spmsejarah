@@ -1,6 +1,6 @@
 // Rangkaian dahulu supaya pembetulan soalan sampai segera; cache digunakan apabila luar talian.
-const CACHE = 'spmsejarah-11';
-const FAIL = ['./', 'index.html', 'gaya.css', 'ikon.svg', 'manifest.json', 'src/app.js', 'src/enjin.js', 'src/gambar.js', 'src/storan.js', 'data/bab.json', 'data/format.json', 'data/t4-b01.json', 'data/t4-b02.json', 'data/t4-b03.json', 'data/t4-b04.json', 'data/t4-b05.json', 'data/t4-b06.json', 'data/t4-b07.json', 'data/t4-b08.json', 'data/t4-b09.json', 'data/t4-b10.json', 'data/t5-b01.json', 'data/t5-b02.json', 'data/t5-b03.json', 'data/t5-b04.json', 'data/t5-b05.json', 'data/t5-b06.json', 'data/t5-b07.json', 'data/t5-b08.json', 'data/t5-b09.json', 'data/t5-b10.json'];
+const CACHE = 'spmsejarah-12';
+const FAIL = ['./', 'index.html', 'gaya.css', 'gambar/laut.webp', 'gambar/ikon-180.png', 'gambar/ikon-512.png', 'manifest.json', 'src/app.js', 'src/enjin.js', 'src/gambar.js', 'src/storan.js', 'data/bab.json', 'data/format.json', 'data/t4-b01.json', 'data/t4-b02.json', 'data/t4-b03.json', 'data/t4-b04.json', 'data/t4-b05.json', 'data/t4-b06.json', 'data/t4-b07.json', 'data/t4-b08.json', 'data/t4-b09.json', 'data/t4-b10.json', 'data/t5-b01.json', 'data/t5-b02.json', 'data/t5-b03.json', 'data/t5-b04.json', 'data/t5-b05.json', 'data/t5-b06.json', 'data/t5-b07.json', 'data/t5-b08.json', 'data/t5-b09.json', 'data/t5-b10.json'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FAIL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('spmsejarah-') && x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

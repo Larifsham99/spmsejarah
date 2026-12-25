@@ -12,11 +12,11 @@ npm run mula
 
 Buka http://localhost:8080. Tiada langkah bina atau pakej untuk dipasang. Folder ini boleh dihoskan terus sebagai laman statik.
 
-## Pelan harian dan kapal
+## Pelan harian dan rupa
 
-Halaman utama membina satu pelan kira-kira 20 minit setiap hari: ulangan (atau nota), subtopik paling lemah dan satu struktur Kertas 2. Kad kapal menunjukkan tugas seterusnya, atau sesi yang belum selesai. Peraturannya ada dalam `binaPelan` di `src/enjin.js`.
+Halaman utama membina satu pelan kira-kira 20 minit setiap hari: ulangan (atau nota), subtopik paling lemah dan satu struktur Kertas 2. Ia menunjukkan tugas seterusnya, atau sesi yang belum selesai. Peraturannya ada dalam `binaPelan` di `src/enjin.js`.
 
-Dalam latih tubi, kapal bergerak mengikut jawapan betul. Pada halaman `#semua-bab`, setiap bab ialah pulau, dan bendera dipacak apabila semua soalan bab itu dijawab betul. Lukisannya ada dalam `src/gambar.js`.
+Gambar kapal (`gambar/laut.webp`) dijana khas untuk aplikasi ini. Ilustrasi bab dilukis dalam `src/gambar.js`.
 
 ## Maksud status soalan
 
@@ -55,7 +55,7 @@ Arahan kedua memerlukan `pdftotext`. Ia membuktikan setiap petikan bukti wujud p
 3. Lukis gambar bab itu dalam `src/gambar.js`, dan tambah `"ilustrasi"` (tajuk serta bukti halaman) dalam fail babnya.
 4. Jalankan kedua-dua semakan di atas.
 
-Gambar ialah lukisan SVG asal, bukan salinan gambar buku teks.
+Ilustrasi bab ialah lukisan SVG asal, bukan salinan gambar buku teks.
 
 ## Percanggahan dalam buku teks
 

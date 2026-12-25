@@ -5,7 +5,7 @@ import { createRequire } from 'node:module';
 import assert from 'node:assert/strict';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const akar = new URL('../', import.meta.url), gambar = process.argv[2];
-const JENIS = { html: 'text/html', js: 'text/javascript', css: 'text/css', json: 'application/json', svg: 'image/svg+xml' };
+const JENIS = { html: 'text/html', js: 'text/javascript', css: 'text/css', json: 'application/json', svg: 'image/svg+xml', webp: 'image/webp', png: 'image/png' };
 const pelayan = createServer(async (q, r) => {
   const f = q.url === '/' ? 'index.html' : q.url.slice(1).split('?')[0];
   try { const d = await readFile(new URL(f, akar)); r.writeHead(200, { 'content-type': JENIS[f.split('.').pop()] }); r.end(d); } catch { r.writeHead(404); r.end(); }
@@ -39,7 +39,8 @@ try {
       await p.click('#menu >> text=Latih tubi'); await p.click('text=Mula latih tubi');
       await jawab(p, false);
       await p.waitForSelector('.huraian'); await foto(p, 'latih');
-      assert.match(await p.locator('.laluan').getAttribute('aria-label'), /maju 0 daripada 10/, 'jawapan salah tidak menggerakkan kapal');
+      assert.equal(await p.locator('.garis').getAttribute('aria-label'), 'Soalan 1 daripada 10');
+      assert.ok(await p.evaluate(() => document.querySelector('.laut').naturalWidth > 0), 'gambar kapal dimuatkan');
       assert.ok(await p.locator('.opsyen .betul').count());
       await p.reload(); await p.waitForSelector('.huraian');
       await p.click('.pita a'); assert.match(await p.textContent('#pelan h1'), /belum selesai/); await foto(p, 'sambung');
@@ -50,7 +51,6 @@ try {
       await p.click('text=Ulang 1 soalan salah');
       await jawab(p, true); await p.click('#terus');
       assert.match(await p.textContent('.hero'), /Tiada soalan perlu diulang/);
-      assert.equal(await p.locator('.laluan').getAttribute('aria-label'), 'Kapal maju 1 daripada 1 langkah');
       await p.click('#menu >> text=Utama'); await foto(p, 'utama2');
       assert.equal(await p.textContent('.kemajuan'), '10/44');
       await p.click('.pintas >> text=Sumber'); await p.click('text=Padam kemajuan saya'); await p.click('text=Padam semuanya');
@@ -117,7 +117,7 @@ try {
       assert.equal(await status(), '0 daripada 3 siap');
       await p.click('#pelan li [data-i="0"]'); await p.click('text=Saya sudah baca nota ini'); await p.waitForSelector('#pelan');
       assert.equal(await status(), '1 daripada 3 siap');
-      assert.match(await p.textContent('#pelan .tajuk'), /Latih tubi10 soalan/); await foto(p, 'tugas-kedua');
+      assert.match(await p.textContent('#pelan .tajuk'), /Latih tubi10 minit/); await foto(p, 'tugas-kedua');
       await p.click('#pelan li [data-i="1"]'); await p.waitForSelector('.opsyen'); await jawab(p, true); await p.click('text=Tamatkan latihan');
       await p.click('#menu >> text=Utama'); await p.waitForSelector('#pelan');
       assert.equal(await status(), '1 daripada 3 siap', 'latihan separuh jalan tidak dikira siap');
@@ -142,16 +142,16 @@ try {
       assert.equal(await status(), '0 daripada 3 siap');
       assert.deepEqual(p.ralat, []);
     }),
-    uji('halaman pintasan: bendera, soalan salah, kekuatan dan satu skrin', async () => {
+    uji('halaman pintasan: bab siap, soalan salah, kekuatan dan satu skrin', async () => {
       const p = await buka();
       assert.ok(await p.evaluate(() => document.documentElement.scrollHeight <= innerHeight), 'halaman utama muat satu skrin telefon');
       await p.click('.pintas >> text=20 bab');
-      const lukisan = () => p.locator('.babs [data-id=t5-b10] svg').innerHTML();
+      const statusBab = () => p.locator('.babs [data-id=t5-b10] > .kecil').textContent();
       assert.equal(await p.locator('.babs button').count(), 20);
-      const sebelum = await lukisan();
+      assert.equal(await statusBab(), 'Belum cuba');
       await p.evaluate(([ids, x]) => { localStorage['spmsejarah:kemajuan'] = JSON.stringify({ ...Object.fromEntries(ids.map(id => [id, { betul: 1, salah: 0, akhir: true }])), [x]: { cubaan: 1, betul: 0, akhir: false, ulang: { kotak: 0, bila: 0 } } }); }, [bank.filter(q => q.id.startsWith('t5b10')).map(q => q.id), 't4b01-01']);
       await p.reload(); await p.waitForSelector('.babs');
-      assert.ok((await lukisan()).length > sebelum.length + 100, 'bendera dipacak');
+      assert.equal(await statusBab(), 'Siap');
       await p.click('.balik'); assert.equal(await p.textContent('.pintas em'), '1');
       await p.click('.pintas >> text=Kekuatan'); assert.match(await p.textContent('.lemah'), /^1\.1.*0%/); await foto(p, 'kekuatan');
       await p.click('.balik'); await p.click('.pintas >> text=Soalan salah'); await foto(p, 'salah');
