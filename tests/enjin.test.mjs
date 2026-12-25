@@ -44,8 +44,6 @@ test('soalan tidak dijawab dikira salah', () => {
 });
 test('soalan salah masuk ulang kaji, kemudian keluar selepas 4 kali betul', () => {
   let k = {}, t = 1e12;
-  k = e.catatJawapan(k, 'r0', true, t);
-  assert.equal(e.perluUlang(k, bank, t).length, 0);
   k = e.catatJawapan(k, 'r0', false, t);
   assert.deepEqual(e.perluUlang(k, bank, t).map(x => x.id), ['r0']);
   for (const jeda of [1, 3, 7]) {
@@ -109,10 +107,10 @@ test('pelan memilih ulangan dan subtopik paling lemah, bukan bab pilihan', () =>
   let k = {};
   for (let i = 0; i < 8; i++) k = e.catatJawapan(k, 'a/1.2/' + i, i < 1, 0);
   k = e.catatJawapan(k, 'b/1.1/0', false, 0); // satu jawapan sahaja tidak cukup untuk menilai
-  const t = e.binaPelan(k, dua, 'b', { 'a-a1': { buka: true } }, 1);
+  const t = e.binaPelan(k, dua, 'b', { 'a-a1': { buka: true }, 'a-b1': { langkah: 1 } }, 1);
   assert.deepEqual(t.map(x => x.jenis), ['ulang', 'latih', 'kertas2']);
   assert.equal(t[0].ids.length, 5);
-  assert.deepEqual([t[1].bab, t[1].sub, t[1].ids.length, t[1].peratus], ['a', '1.2', 10, 13]);
+  assert.deepEqual([t[1].bab, t[1].sub, t[1].ids.length, t[1].peratus], ['a', '1.2', 8, 13]);
   assert.ok(['8', '9', '10', '11'].every(n => t[1].ids.includes('a/1.2/' + n)), 'soalan belum dijawab didahulukan');
   assert.equal(t[2].id, 'b-a1');
 });
@@ -120,7 +118,7 @@ test('pelan masih wujud apabila semua sudah dikuasai', () => {
   const satu = [babUji('a')];
   let k = {};
   satu[0].soalan.forEach(s => { k = e.catatJawapan(k, s.id, true, 0); });
-  const t = e.binaPelan(k, satu, 'a', { 'a-a1': { buka: true } }, 1);
+  const t = e.binaPelan(k, satu, 'a', { 'a-a1': { buka: true }, 'a-b1': { buka: true } }, 1);
   assert.equal(t.find(x => x.jenis === 'latih').ids.length, 6);
   assert.equal(t.find(x => x.jenis === 'kertas2').id, 'a-a1');
 });
@@ -134,4 +132,68 @@ test('tekaan betul diulang esok tanpa mengubah rekod betul', () => {
 test('kunci hari menggunakan tarikh tempatan', () => {
   assert.equal(e.kunciHari(new Date(2026, 0, 5, 0, 1)), '2026-01-05');
   assert.notEqual(e.kunciHari(new Date(2026, 0, 5, 23, 59)), e.kunciHari(new Date(2026, 0, 6, 0, 0)));
+});
+
+test('betul pada kali pertama disemak sekali lagi selepas 14 hari sahaja', () => {
+  let k = e.catatJawapan({}, 'r0', true, 0);
+  assert.equal(e.perluUlang(k, bank, 14 * HARI - 1).length, 0);
+  assert.equal(e.perluUlang(k, bank, 14 * HARI).length, 1);
+  const salah = e.catatJawapan(k, 'r0', false, 14 * HARI);
+  assert.deepEqual(salah.r0.ulang, { kotak: 0, bila: 14 * HARI });
+  k = e.catatJawapan(k, 'r0', true, 14 * HARI);
+  assert.equal(k.r0.ulang, undefined);
+});
+test('soalan salah didahulukan daripada semakan 14 hari', () => {
+  let k = e.catatJawapan({}, 'r0', true, 0);
+  k = e.catatJawapan(k, 'r1', false, 15 * HARI);
+  assert.deepEqual(e.perluUlang(k, bank, 16 * HARI).map(q => q.id), ['r1', 'r0']);
+});
+const berkisah = () => { const b = babUji('a', 12); b.nota[0].kisah = {}; return b; };
+const jenis = t => t.map(x => x.jenis);
+test('pelan 5 minit: kisah dan 3 soalan, atau 5 soalan tanpa kisah', () => {
+  const b = [berkisah()];
+  const t = e.binaPelan({}, b, 'a', {}, 0, { minit: 5 });
+  assert.deepEqual([jenis(t), t[1].ids.length, t.reduce((n, x) => n + x.minit, 0)], [['kisah', 'pantas'], 3, 5]);
+  const k = e.catatJawapan({}, 'a/1.2/3', false, 0);
+  const u = e.binaPelan(k, b, 'a', {}, 1, { minit: 5, kisah: { 'a/1.1': 0 } });
+  assert.deepEqual([jenis(u), u[0].ids.length, u[0].ids[0]], [['pantas'], 5, 'a/1.2/3']);
+});
+test('pelan 20 minit: kisah menggantikan nota sehingga dibaca', () => {
+  const b = [berkisah()];
+  assert.deepEqual(jenis(e.binaPelan({}, b, 'a', {}, 0)), ['kisah', 'latih', 'kertas2']);
+  assert.deepEqual(jenis(e.binaPelan({}, b, 'a', {}, 0, { kisah: { 'a/1.1': 2 } })), ['nota', 'latih', 'kertas2']);
+});
+test('struktur dan tangga esei berselang mengikut yang sudah dibuat', () => {
+  const b = [babUji('a'), babUji('b')], akhir = esei => e.binaPelan({}, b, 'a', esei, 0).at(-1);
+  assert.equal(akhir({}).id, 'a-a1');
+  assert.deepEqual([akhir({ 'a-a1': { buka: true } }).id, akhir({ 'a-a1': { buka: true } }).hingga], ['a-b1', 1]);
+  assert.equal(akhir({ 'a-a1': { buka: true }, 'a-b1': { langkah: 1 } }).id, 'b-a1');
+  assert.equal(akhir({ 'a-a1': { buka: true }, 'b-a1': { buka: true }, 'a-b1': { langkah: 1 }, 'b-b1': { langkah: 1 } }).jenis, 'kertas2');
+});
+test('pelan 45 minit menyambung esei yang sudah dimulakan', () => {
+  const b = [babUji('a', 20), babUji('b')], akhir = esei => { const { id, hingga, minit } = e.binaPelan({}, b, 'a', esei, 0, { minit: 45 }).at(-1); return [id, hingga, minit]; };
+  assert.deepEqual(akhir({}), ['a-b1', 2, 15]);
+  assert.deepEqual(akhir({ 'b-b1': { langkah: 2 } }), ['b-b1', 3, 30]);
+  assert.deepEqual(akhir({ 'a-b1': { buka: true } }), ['b-b1', 2, 15]);
+  assert.equal(e.binaPelan({}, b, 'a', {}, 0, { minit: 45 }).find(t => t.jenis === 'latih').ids.length, 15);
+});
+test('lebih 15 ulangan menggantikan soalan baharu', () => {
+  const b = [babUji('a', 12)];
+  let k = {};
+  for (let i = 0; i < 16; i++) k = e.catatJawapan(k, b[0].soalan[i].id, false, 0);
+  const t = e.binaPelan(k, b, 'a', {}, 1);
+  assert.deepEqual([jenis(t), t[0].ids.length], [['ulang', 'kertas2'], 13]);
+});
+test('tukar masa mengekalkan tugas yang siap', () => {
+  const lama = [{ jenis: 'kisah', siap: true }, { jenis: 'latih', siap: false, ids: ['x'] }];
+  assert.deepEqual(e.tukarPelan(lama, [{ jenis: 'pantas', siap: false }]), [lama[0], { jenis: 'pantas', siap: false }]);
+  assert.equal(e.tukarPelan([{ jenis: 'latih', siap: true }], [{ jenis: 'latih', siap: false }]).length, 1);
+});
+test('hari belajar dikira dalam minggu semasa sahaja, bermula Isnin', () => {
+  const rabu = new Date(2026, 11, 23, 9);
+  assert.equal(e.hariMingguIni(['2026-12-20', '2026-12-21', '2026-12-23', '2026-12-23'], rabu), 2);
+  assert.equal(e.hariMingguIni(['2026-12-21'], new Date(2026, 11, 27, 9)), 1);
+});
+test('langkah esei: draf lama yang skemanya dibuka dikira penuh', () => {
+  assert.deepEqual([undefined, {}, { langkah: 2 }, { buka: true }].map(e.langkahEsei), [0, 0, 2, 3]);
 });

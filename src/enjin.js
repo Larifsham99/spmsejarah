@@ -1,6 +1,7 @@
 // Logik tulen: tiada DOM, tiada storan. Diuji dalam tests/enjin.test.mjs.
 const HARI = 86400000;
 const JEDA = [0, 1, 3, 7]; // hari sebelum ulangan seterusnya, mengikut kotak
+const SEMAK = 14; // hari sebelum soalan yang betul pada kali pertama disemak sekali lagi
 const NISBAH = { rendah: 0.5, sederhana: 0.3, tinggi: 0.2 }; // 5:3:2, format 1249/1
 
 export function kocok(senarai, rawak = Math.random) {
@@ -44,6 +45,7 @@ export function catatJawapan(kemajuan, id, betul, kini = Date.now()) {
   const lama = kemajuan[id] ?? { cubaan: 0, betul: 0 };
   const baru = { ...lama, cubaan: lama.cubaan + 1, betul: lama.betul + (betul ? 1 : 0), akhir: betul };
   if (!betul) baru.ulang = { kotak: 0, bila: kini };
+  else if (!lama.cubaan) baru.ulang = { kotak: JEDA.length - 1, semak: true, bila: kini + SEMAK * HARI };
   else if (lama.ulang && kini >= lama.ulang.bila) {
     const kotak = lama.ulang.kotak + 1;
     if (kotak < JEDA.length) baru.ulang = { kotak, bila: kini + JEDA[kotak] * HARI };
@@ -52,9 +54,11 @@ export function catatJawapan(kemajuan, id, betul, kini = Date.now()) {
   return { ...kemajuan, [id]: baru };
 }
 
+// Yang salah atau diteka dahulu, kemudian semakan 14 hari.
 export function perluUlang(kemajuan, bank, kini = Date.now()) {
   return bank.filter(q => kemajuan[q.id]?.ulang && kemajuan[q.id].ulang.bila <= kini)
-    .sort((a, b) => kemajuan[a.id].ulang.bila - kemajuan[b.id].ulang.bila);
+    .map(q => [q, kemajuan[q.id].ulang])
+    .sort(([, a], [, b]) => !!a.semak - !!b.semak || a.bila - b.bila).map(([q]) => q);
 }
 
 export function pencapaian(kemajuan, bank, kunci = q => q.sub) {
@@ -80,27 +84,74 @@ export function tandaTeka(kemajuan, id, kini = Date.now()) {
 export const kunciHari = (d = new Date()) =>
   [d.getFullYear(), String(d.getMonth() + 1).padStart(2, '0'), String(d.getDate()).padStart(2, '0')].join('-');
 
-// Pelan harian kira-kira 20 minit: ulangan (atau nota), subtopik sasaran, satu struktur Kertas 2.
-export function binaPelan(kemajuan, semuaBab, babPilihan, esei = {}, kini = Date.now()) {
+// Bilangan hari belajar dalam minggu semasa, bermula Isnin.
+export function hariMingguIni(senarai, kini = new Date()) {
+  const isnin = new Date(kini.getFullYear(), kini.getMonth(), kini.getDate() - (kini.getDay() + 6) % 7);
+  return new Set(senarai.filter(h => h >= kunciHari(isnin) && h <= kunciHari(kini))).size;
+}
+
+export const kunciKisah = (bab, sub) => `${bab}/${sub}`;
+// Bilangan langkah tangga esei yang siap: ingat isi, satu perenggan, esei penuh.
+export const langkahEsei = d => d?.buka ? 3 : d?.langkah ?? 0;
+
+// Pelan harian mengikut masa yang ada (5, 20 atau 45 minit). Kira-kira satu minit bagi satu soalan.
+export function binaPelan(kemajuan, semuaBab, babPilihan, esei = {}, kini = Date.now(), { minit = 20, kisah = {} } = {}) {
   const subtopik = semuaBab.flatMap(b => {
     const p = pencapaian(kemajuan, b.soalan);
-    return b.nota.map(n => ({ bab: b.id, sub: n.sub, ...p[n.sub] })).filter(s => s.jumlah);
+    return b.nota.map(n => ({ bab: b.id, sub: n.sub, kisah: n.kisah, ...p[n.sub] })).filter(s => s.jumlah);
   });
   const lemah = subtopik.filter(s => s.dijawab >= 3 && s.peratus < 80).sort((a, b) => a.peratus - b.peratus)[0];
   const belum = s => s.dijawab < s.jumlah;
   const sasaran = lemah ?? subtopik.find(s => s.bab === babPilihan && belum(s)) ?? subtopik.find(belum)
     ?? subtopik.find(s => s.bab === babPilihan) ?? subtopik[0];
-  const ulang = perluUlang(kemajuan, semuaBab.flatMap(b => b.soalan), kini).slice(0, 5).map(q => q.id);
+
+  // Kertas 2: bab sasaran dahulu, kemudian bab pilihan.
+  const giliran = bahagian => [...semuaBab].sort((a, b) => (b.id === sasaran.bab) - (a.id === sasaran.bab) || (b.id === babPilihan) - (a.id === babPilihan))
+    .flatMap(b => b.kertas2.filter(k => k.bahagian === bahagian).map(k => ({ bab: b.id, id: k.id, langkah: langkahEsei(esei[k.id]) })));
+  const struktur = giliran('A'), panjang = giliran('B');
+  const tugasEsei = (k, hingga) => ({ jenis: 'esei', bab: k.bab, id: k.id, hingga, minit: [5, 15, 30][hingga - 1] });
+  let k2;
+  if (minit >= 45 && panjang.length) {
+    const k = panjang.find(x => x.langkah > 0 && x.langkah < 3) ?? panjang.find(x => !x.langkah) ?? panjang[0];
+    k2 = tugasEsei(k, k.langkah < 2 ? 2 : 3);
+  } else if (minit >= 20) {
+    // Struktur dan tangga berselang mengikut bilangan yang sudah dibuat.
+    const s = struktur.find(k => k.langkah < 3), t = panjang.find(k => !k.langkah);
+    const giliranStruktur = struktur.filter(k => k.langkah === 3).length <= panjang.filter(k => k.langkah).length;
+    const pilih = s && (giliranStruktur || !t) ? s : t ? null : struktur[0];
+    k2 = pilih ? { jenis: 'kertas2', bab: pilih.bab, id: pilih.id, minit: 5 } : t && tugasEsei(t, 1);
+  }
+
+  const cerita = sasaran.kisah && kisah[kunciKisah(sasaran.bab, sasaran.sub)] === undefined
+    ? [{ jenis: 'kisah', bab: sasaran.bab, sub: sasaran.sub, minit: 2 }] : [];
+  const tunggu = perluUlang(kemajuan, semuaBab.flatMap(b => b.soalan), kini).map(q => q.id);
+  const [nUlang, nLatih] = k2?.hingga === 2 ? [10, 15] : [5, 8];
+  const sesak = tunggu.length > 15; // kosongkan ulangan dahulu sebelum menambah soalan baharu
+  const ulang = tunggu.slice(0, sesak ? nUlang + nLatih : nUlang);
   // Belum dijawab dahulu, kemudian yang salah, kemudian yang sudah betul. Yang sudah ada dalam ulangan di belakang sekali.
   const utama = q => (ulang.includes(q.id) ? 3 : 0) + (!kemajuan[q.id] ? 0 : kemajuan[q.id].akhir ? 2 : 1);
-  const ids = semuaBab.find(b => b.id === sasaran.bab).soalan.filter(q => q.sub === sasaran.sub)
-    .sort((a, b) => utama(a) - utama(b)).slice(0, 10).map(q => q.id);
-  const giliran = [...semuaBab].sort((a, b) => (b.id === sasaran.bab) - (a.id === sasaran.bab) || (b.id === babPilihan) - (a.id === babPilihan))
-    .flatMap(b => b.kertas2.filter(k => k.bahagian === 'A').map(k => ({ bab: b.id, id: k.id })));
-  const k2 = giliran.find(k => !esei[k.id]?.buka) ?? giliran[0];
-  return [
-    ulang.length ? { jenis: 'ulang', ids: ulang, minit: 5 } : { jenis: 'nota', bab: sasaran.bab, minit: 5 },
-    { jenis: 'latih', bab: sasaran.bab, sub: sasaran.sub, ids, peratus: lemah ? sasaran.peratus : null, minit: 10 },
-    ...(k2 ? [{ jenis: 'kertas2', ...k2, minit: 5 }] : []),
-  ].map(t => ({ ...t, siap: false }));
+  const baharu = semuaBab.find(b => b.id === sasaran.bab).soalan.filter(q => q.sub === sasaran.sub)
+    .sort((a, b) => utama(a) - utama(b)).map(q => q.id);
+
+  let tugas;
+  if (minit < 20) {
+    const n = cerita.length ? 3 : 5;
+    const ids = [...new Set([...tunggu, ...baharu])].slice(0, n);
+    tugas = [...cerita, { jenis: 'pantas', ids, minit: ids.length }];
+  } else {
+    const ids = baharu.slice(0, nLatih);
+    tugas = [
+      ...cerita,
+      ...(ulang.length ? [{ jenis: 'ulang', ids: ulang, minit: ulang.length }] : cerita.length ? [] : [{ jenis: 'nota', bab: sasaran.bab, minit: 5 }]),
+      ...(sesak ? [] : [{ jenis: 'latih', bab: sasaran.bab, sub: sasaran.sub, ids, peratus: lemah ? sasaran.peratus : null, minit: ids.length }]),
+      ...(k2 ? [k2] : []),
+    ];
+  }
+  return tugas.map(t => ({ ...t, siap: false }));
+}
+
+// Tukar masa di tengah hari: tugas yang sudah siap kekal dan tidak diberikan semula.
+export function tukarPelan(lama, baru) {
+  const siap = lama.filter(t => t.siap);
+  return [...siap, ...baru.filter(t => !siap.some(s => s.jenis === t.jenis))];
 }
