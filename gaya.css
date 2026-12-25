@@ -29,7 +29,7 @@ button:disabled{opacity:.45;cursor:default}
 .papan{--ruang:clamp(150px,calc(100svh - 574px),340px)}
 .papan .laut{position:absolute;left:0;top:0;width:100%;height:calc(var(--ruang) + 230px);object-fit:cover;object-position:50% 62%;-webkit-mask:linear-gradient(#000 calc(100% - 215px),rgba(0,0,0,.2) calc(100% - 118px),transparent calc(100% - 50px));mask:linear-gradient(#000 calc(100% - 215px),rgba(0,0,0,.2) calc(100% - 118px),transparent calc(100% - 50px))}
 .papan>div{position:relative;padding:var(--ruang) 24px 8px}
-.di-utama header::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(4,16,22,.55),transparent)}
+.gambar-atas header::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(4,16,22,.55),transparent)}
 #pelan .tajuk{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
 #pelan h1{font-size:clamp(2.5rem,12vw,2.9rem);line-height:1;margin:0}#pelan h1.panjang{font-size:2.1rem;line-height:1.08}
 #pelan .tajuk>b{font:1.5rem/1.2 var(--tajuk);color:var(--emas);white-space:nowrap}
@@ -57,7 +57,10 @@ select{width:100%;min-height:48px;font:500 16px/1.3 var(--badan);padding:8px 0;b
 .kecil{font-size:14px;line-height:1.45;color:var(--lembut)}
 
 .hero{display:grid;gap:28px;align-items:center}.hero .pilih-bab{margin:20px 0 0}
-.gambar{margin:0;text-align:center}.gambar svg{width:min(52%,210px);margin:0 auto;display:block;filter:sepia(.55) saturate(.75) brightness(.92)}.gambar figcaption{font-size:14px;color:var(--lembut);max-width:46ch;margin:14px auto 0;text-wrap:balance}.gambar b{font-weight:500;color:var(--teks)}
+.gambar{margin:0}.gambar img{display:block;object-fit:cover}.gambar figcaption{font-size:14px;line-height:1.45;color:var(--teks)}
+.kulit{--tinggi:clamp(330px,58svh,500px);position:static;padding-top:calc(var(--tinggi) - 150px);gap:16px}
+.kulit img{position:absolute;left:0;top:0;width:100%;height:var(--tinggi);object-position:50% 72%;-webkit-mask:linear-gradient(#000 calc(100% - 130px),transparent);mask:linear-gradient(#000 calc(100% - 130px),transparent)}
+.kulit>div{position:relative;z-index:1;order:-1}.kulit h1{margin:0}.kulit figcaption{position:relative}.kulit .pilih-bab{margin:16px 0 0}.kulit .garis-masa{margin-top:12px}
 
 fieldset{border:0;padding:0;margin:0 0 28px}legend{font:1.2rem var(--tajuk);margin-bottom:12px;padding:0}
 .pilih{display:flex;flex-wrap:wrap;gap:8px}
@@ -112,9 +115,9 @@ body{padding-bottom:0}header{padding-block:16px}
 #menu{position:static;display:flex;background:none;border:0;padding:0;gap:4px}#menu a{justify-content:center;min-height:44px;padding:0 14px;font-size:15px}#menu .ikon{display:none}
 .papan,.fokus main:has(.bergambar){display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;min-height:calc(100svh - 76px)}
 .papan .laut{position:static;height:calc(100svh - 76px);min-height:560px;object-position:50% 50%;-webkit-mask:none;mask:none}.papan>div{padding:32px max(32px,calc(50vw - 560px)) 32px 56px}
-.di-utama header::before{display:none}#pelan h1{font-size:4rem}#pelan h1.panjang{font-size:3rem}
+.gambar-atas header::before{display:none}#pelan h1{font-size:4rem}#pelan h1.panjang{font-size:3rem}
 .fokus .bergambar{position:sticky;top:0;align-self:start;height:calc(100svh - 76px)}.bergambar .laut{height:100%;object-fit:cover;transform:none}.bergambar+.jalur{padding-inline:56px max(32px,calc(50vw - 560px))}
 .pita:not(.bergambar){margin:0 max(24px,calc(50vw - 340px))}.pita:not(.bergambar) .atas{padding:0}
-.hero{grid-template-columns:1fr 1fr}.dua{grid-template-columns:1fr 1fr}.jalur{padding-top:32px}
+.hero{grid-template-columns:1fr 1fr}.kulit{gap:32px 56px;padding-top:24px}.kulit>div{order:0}.kulit .gambar{order:1}.kulit .garis-masa{order:2}.kulit img{position:static;height:min(620px,calc(100svh - 190px));min-height:380px;-webkit-mask:none;mask:none}.kulit figcaption{margin-top:12px}.kulit h1{font-size:3.4rem}.dua{grid-template-columns:1fr 1fr}.jalur{padding-top:32px}
 .garis-masa{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0 24px}.garis-masa li{display:block}.garis-masa b{display:block;margin-top:4px}
 }

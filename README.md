@@ -52,10 +52,10 @@ Arahan kedua memerlukan `pdftotext`. Ia membuktikan setiap petikan bukti wujud p
 
 1. Cipta `data/t4-bNN.json` mengikut bentuk `data/t4-b01.json`.
 2. Tambah `"fail"` bagi bab itu dalam `data/bab.json`, dan fail itu dalam `sw.js`.
-3. Lukis gambar bab itu dalam `src/gambar.js`, dan tambah `"ilustrasi"` (tajuk serta bukti halaman) dalam fail babnya.
+3. Letak gambar bab itu (936×1200) sebagai `gambar/bab/t4-bNN.webp`, tambah fail itu dalam `sw.js`, dan tambah `"ilustrasi"` (tajuk serta bukti halaman) dalam fail babnya.
 4. Jalankan kedua-dua semakan di atas.
 
-Ilustrasi bab ialah lukisan SVG asal, bukan salinan gambar buku teks.
+Gambar bab ialah render 3D asal yang dibuat dengan Blender (skrip dalam `tools/gambar/`), bukan salinan gambar buku teks.
 
 ## Percanggahan dalam buku teks
 

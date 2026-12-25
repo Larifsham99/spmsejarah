@@ -1,6 +1,6 @@
 import { sediaSoalan, kocok, statusSoalan, pilihPercubaan, kiraMarkah, catatJawapan, perluUlang, pencapaian, tandaTeka, binaPelan, kunciHari } from './enjin.js';
 import { bukaStoran } from './storan.js';
-import { medal, ikon } from './gambar.js';
+import { ikon } from './gambar.js';
 
 const app = document.getElementById('app'), pilBab = document.getElementById('pil-bab');
 document.querySelectorAll('[data-ikon]').forEach(e => e.insertAdjacentHTML(e.dataset.letak ?? 'afterbegin', ikon(e.dataset.ikon)));
@@ -20,7 +20,7 @@ const simpanSesi = s => { sesi = s; if (s) storan.tulis('sesi', s); else storan.
 const rekod = (id, betul) => storan.tulis('kemajuan', kemajuan = catatJawapan(kemajuan, id, betul));
 
 const LAUT = '<img class="laut" src="gambar/laut.webp" width="1170" height="1500" alt="">';
-const lukisan = b => `<figure class="gambar"><svg viewBox="0 0 100 100" aria-hidden="true">${medal(b.id)}</svg><figcaption><b>${esc(b.ilustrasi.tajuk)}</b> <span>hlm. ${halaman(b.ilustrasi.bukti)}</span></figcaption></figure>`;
+const lukisan = b => `<figure class="gambar"><img src="gambar/bab/${b.id}.webp" width="936" height="1200" alt=""><figcaption>Gambaran: ${esc(b.ilustrasi.tajuk)} <span class="ms">hlm. ${halaman(b.ilustrasi.bukti)}</span></figcaption></figure>`;
 function pelanHariIni() {
   const hari = kunciHari();
   let p = storan.baca('pelan', {});
@@ -81,7 +81,7 @@ ${lemah ? `<p>Subtopik ${lemah} paling memerlukan latihan.</p><button class="uta
 const sumber = () => `<section class="jalur sempit">${balik}<h1>Sumber dan semakan</h1>
 <p>Soalan ditulis khas untuk aplikasi ini, bukan soalan sebenar SPM. Fakta dirujuk kepada buku teks Kementerian Pendidikan Malaysia: ${[...new Map(semuaBab.map(b => [b.tingkatan, b.sumber])).values()].map(s => `<cite>${esc(s.nama)}</cite> (${s.tahun})`).join(' dan ')}.</p>
 <p>${(() => { const g = bank.filter(q => statusSoalan(q) === 'guru').length; return g ? `${g} daripada ${bank.length} soalan telah disahkan guru.` : 'Semua soalan berstatus “Ada sumber”. Belum ada yang disahkan guru.'; })()} Aplikasi ini bukan keluaran KPM.</p>
-<p>Gambar kapal layar dijana dan ilustrasi bab dilukis khas untuk aplikasi ini. Semuanya gambaran, bukan gambar sejarah sebenar. Nombor halaman menunjukkan tempat subjeknya disebut dalam buku teks.</p>
+<p>Gambar kapal layar dan gambar setiap bab dijana komputer khas untuk aplikasi ini. Semuanya gambaran, bukan foto atau salinan tepat; butirannya boleh berbeza daripada yang sebenar. Nombor halaman menunjukkan tempat subjeknya disebut dalam buku teks.</p>
 <div class="baris"><a class="btn" href="#senarai">Semak semua soalan</a></div>
 <h2>Kemajuan saya</h2><p>Kemajuan disimpan dalam pelayar pada peranti ini sahaja.</p><button data-aksi="padam">Padam kemajuan saya</button>
 ${paparAmaran ? `<div class="amaran" role="alert"><p>Semua kemajuan, draf esei dan keputusan percubaan pada peranti ini akan dipadam.</p><div class="baris"><button class="utama" data-aksi="padamYa">Padam semuanya</button><button data-aksi="padamTidak">Batal</button></div></div>` : ''}</section>`;
@@ -96,7 +96,7 @@ function namaSesi() {
 }
 
 const ms = b => `<span class="ms">hlm. ${halaman(b)}</span>`;
-const nota = () => `<section class="hero jalur"><div><h1>${esc(bab.tajuk)}</h1>${pilihBab()}</div>${lukisan(bab)}
+const nota = () => `<section class="hero jalur kulit">${lukisan(bab)}<div><h1>${esc(bab.tajuk)}</h1>${pilihBab()}</div>
 <ul class="garis-masa">${bab.garisMasa.map(g => `<li><span>${esc(g.abad)}</span><b>${esc(g.nama)}</b></li>`).join('')}</ul></section>
 <div class="jalur sempit nota">${bab.nota.map(n => `<section><h2>${n.sub} ${esc(n.tajuk)}</h2><ul>${n.poin.map(p => `<li>${esc(p.teks)} ${ms(p.bukti)}</li>`).join('')}</ul><div class="baris"><button data-aksi="lemah" data-sub="${n.sub}">Latih subtopik ${n.sub}</button></div></section>`).join('')}
 <section><h2>Tokoh</h2><ul>${bab.tokoh.map(t => `<li><b>${esc(t.nama)}</b><br>${esc(t.peranan)} ${ms(t.bukti)}</li>`).join('')}</ul></section>${pelanHariIni().tugas.some(t => t.jenis === 'nota' && t.bab === bab.id && !t.siap) ? '<button class="utama" data-aksi="sudahBaca">Saya sudah baca nota ini</button>' : ''}</div>`;
@@ -184,7 +184,7 @@ function lukis(fokus) {
   const l = laluan();
   app.innerHTML = PAPARAN[l]();
   document.body.classList.toggle('fokus', !!app.querySelector('.pita'));
-  document.body.classList.toggle('di-utama', l === 'utama');
+  document.body.classList.toggle('gambar-atas', l === 'utama' || l === 'nota');
   pilBab.textContent = namaBab(bab);
   document.querySelectorAll('#menu a').forEach(a => a.hash === '#' + (MENU.includes(l) ? l : 'utama') ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (l === 'percubaan' && sesi?.jenis === 'percubaan') jam = setInterval(() => {

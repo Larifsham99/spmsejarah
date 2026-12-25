@@ -1,7 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-import { medal, BAB_BERGAMBAR } from '../src/gambar.js';
+import { existsSync, readFileSync } from 'node:fs';
 import { semakStruktur, semakBukti, pilihanUntuk } from '../tools/semak.mjs';
 
 const bab = () => JSON.parse(readFileSync(new URL('../data/t4-b01.json', import.meta.url)));
@@ -22,9 +21,13 @@ test('setiap bab yang sedia disimpan untuk kegunaan luar talian', () => {
   const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
   sedia.forEach(b => assert.ok(sw.includes(`'data/${b.fail}'`), b.fail));
 });
-test('setiap bab ada ilustrasi yang dilukis dan bersumber', () => {
-  assert.deepEqual([...BAB_BERGAMBAR].sort(), sedia.map(b => b.id).sort());
-  BAB_BERGAMBAR.forEach(id => assert.doesNotMatch(medal(id), /NaN|undefined/, id));
+test('setiap bab ada gambar yang bersumber dan disimpan untuk kegunaan luar talian', () => {
+  const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
+  sedia.forEach(({ id }) => {
+    const f = `gambar/bab/${id}.webp`;
+    assert.ok(existsSync(new URL('../' + f, import.meta.url)), f);
+    assert.ok(sw.includes(`'${f}'`), f);
+  });
   const d = bab(); delete d.ilustrasi;
   assert.match(semakStruktur(d).join(), /ilustrasi/);
 });
