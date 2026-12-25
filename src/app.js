@@ -1,5 +1,6 @@
 import { sediaSoalan, kocok, statusSoalan, pilihPercubaan, kiraMarkah, catatJawapan, perluUlang, pencapaian, tandaTeka, binaPelan, kunciHari } from './enjin.js';
 import { bukaStoran } from './storan.js';
+import { binaHafal } from './hafal.js';
 import { medal, ikon } from './gambar.js';
 
 const app = document.getElementById('app'), pilBab = document.getElementById('pil-bab');
@@ -9,7 +10,7 @@ const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 const HURUF = 'ABCD', ROM = ['I', 'II', 'III', 'IV'];
 const STATUS = { draf: 'Draf', sumber: 'Ada sumber', guru: 'Disahkan guru' };
 
-let bab, semuaBab, bank, format, senarai, kemajuan, sesi, jam, hasil, latihTamat, paparAmaran = false, kertasId = null, sedia = false;
+let bab, semuaBab, bank, format, senarai, kemajuan, sesi, jam, hasil, latihTamat, paparAmaran = false, kertasId = null, sedia = false, hafal;
 
 const muat = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f); return r.json(); };
 const namaBab = b => `Tingkatan ${b.tingkatan} Bab ${b.bab}`;
@@ -54,7 +55,7 @@ function pelan() {
 
 function utama() {
   const ulang = perluUlang(kemajuan, bank).length, n = bab.soalan.length, st = bab.soalan.filter(q => kemajuan[q.id]).length;
-  const pintas = [['semua-bab', '20 bab'], ['salah', 'Soalan salah', ulang], ['kekuatan', 'Kekuatan'], ['sumber', 'Sumber']];
+  const pintas = [['hafal', 'Hafal'], ['semua-bab', '20 bab'], ['salah', 'Soalan salah', ulang], ['kekuatan', 'Kekuatan'], ['sumber', 'Sumber']];
   return `<div class="papan">${LAUT}<div>${pelan()}
 <a class="baris-bab" href="#nota"><b>${esc(bab.tajuk)}</b><span class="kemajuan" aria-label="${st} daripada ${n} soalan dijawab">${st}/${n}</span><i class="aras"><i style="width:${st / n * 100}%"></i></i></a>
 <nav class="pintas" aria-label="Pintasan">${pintas.map(([l, t, bil]) => `<a href="#${l}">${t}${bil ? ` <em>${bil}</em>` : ''}</a>`).join('')}</nav></div></div>`;
@@ -81,6 +82,7 @@ ${lemah ? `<p>Subtopik ${lemah} paling memerlukan latihan.</p><button class="uta
 const sumber = () => `<section class="jalur sempit">${balik}<h1>Sumber dan semakan</h1>
 <p>Soalan ditulis khas untuk aplikasi ini, bukan soalan sebenar SPM. Fakta dirujuk kepada buku teks Kementerian Pendidikan Malaysia: ${[...new Map(semuaBab.map(b => [b.tingkatan, b.sumber])).values()].map(s => `<cite>${esc(s.nama)}</cite> (${s.tahun})`).join(' dan ')}.</p>
 <p>${(() => { const g = bank.filter(q => statusSoalan(q) === 'guru').length; return g ? `${g} daripada ${bank.length} soalan telah disahkan guru.` : 'Semua soalan berstatus “Ada sumber”. Belum ada yang disahkan guru.'; })()} Aplikasi ini bukan keluaran KPM.</p>
+<p>Dalam halaman Hafal, lirik, ayat ajaib, petua dan formula ialah rekaan untuk membantu ingatan, bukan skema rasmi.</p>
 <p>Gambar kapal layar dijana dan ilustrasi bab dilukis khas untuk aplikasi ini. Semuanya gambaran, bukan gambar sejarah sebenar. Nombor halaman menunjukkan tempat subjeknya disebut dalam buku teks.</p>
 <div class="baris"><a class="btn" href="#senarai">Semak semua soalan</a></div>
 <h2>Kemajuan saya</h2><p>Kemajuan disimpan dalam pelayar pada peranti ini sahaja.</p><button data-aksi="padam">Padam kemajuan saya</button>
@@ -96,7 +98,7 @@ function namaSesi() {
 }
 
 const ms = b => `<span class="ms">hlm. ${halaman(b)}</span>`;
-const nota = () => `<section class="hero jalur"><div><h1>${esc(bab.tajuk)}</h1>${pilihBab()}</div>${lukisan(bab)}
+const nota = () => `<section class="hero jalur"><div><h1>${esc(bab.tajuk)}</h1>${pilihBab()}<a class="btn hafal-bab" href="#hafal">Hafal bab ini</a></div>${lukisan(bab)}
 <ul class="garis-masa">${bab.garisMasa.map(g => `<li><span>${esc(g.abad)}</span><b>${esc(g.nama)}</b></li>`).join('')}</ul></section>
 <div class="jalur sempit nota">${bab.nota.map(n => `<section><h2>${n.sub} ${esc(n.tajuk)}</h2><ul>${n.poin.map(p => `<li>${esc(p.teks)} ${ms(p.bukti)}</li>`).join('')}</ul><div class="baris"><button data-aksi="lemah" data-sub="${n.sub}">Latih subtopik ${n.sub}</button></div></section>`).join('')}
 <section><h2>Tokoh</h2><ul>${bab.tokoh.map(t => `<li><b>${esc(t.nama)}</b><br>${esc(t.peranan)} ${ms(t.bukti)}</li>`).join('')}</ul></section>${pelanHariIni().tugas.some(t => t.jenis === 'nota' && t.bab === bab.id && !t.siap) ? '<button class="utama" data-aksi="sudahBaca">Saya sudah baca nota ini</button>' : ''}</div>`;
@@ -173,13 +175,14 @@ ${d.buka ? '<p class="kecil">Satu isi dikira satu markah, sehingga had markah so
 const senaraiPapar = () => `<section class="jalur sempit"><h1>Semakan soalan</h1><p>Halaman ini untuk guru atau penyemak. Bandingkan setiap jawapan dengan buku teks pada halaman yang ditunjukkan.</p>${pilihBab()}
 ${bab.soalan.map(q => `<details><summary>${esc(q.id.slice(6))}. ${esc(q.soalan)}</summary><div>${q.pernyataan ? `<ul class="rom">${q.pernyataan.map((p, i) => `<li><b>${ROM[i]}</b><span>${esc(p)}</span></li>`).join('')}</ul>` : ''}<p><b>Jawapan: ${esc(q.pilihan[q.jawapan])}</b><br>Pilihan lain: ${q.pilihan.filter((_, i) => i !== q.jawapan).map(esc).join('; ')}</p><p>${esc(q.huraian)}</p>${q.bukti.map(b => `<blockquote>“${esc(b.petikan)}” (hlm. ${b.ms})</blockquote>`).join('')}<p class="kecil">Subtopik ${q.sub}, aras ${q.aras}. ${STATUS[statusSoalan(q)]}${q.semakan ? `: ${esc(q.semakan.nama)}, ${esc(q.semakan.tarikh)}` : ''}.</p></div></details>`).join('')}</section>`;
 
-const PAPARAN = { utama, nota, latih, kertas2, percubaan, senarai: senaraiPapar, 'semua-bab': semuaBabPapar, salah, kekuatan, sumber };
+const PAPARAN = { utama, nota, latih, kertas2, percubaan, senarai: senaraiPapar, 'semua-bab': semuaBabPapar, salah, kekuatan, sumber, hafal: () => hafal.papar() };
 const MENU = ['utama', 'nota', 'latih', 'kertas2', 'percubaan'];
 const laluan = () => PAPARAN[location.hash.slice(1)] ? location.hash.slice(1) : 'utama';
 
 function lukis(fokus) {
   if (!sedia) return; // menu boleh ditekan sebelum data siap; lukis() dipanggil semula selepas dimuatkan
   clearInterval(jam);
+  hafal.henti();
   if (sesi?.jenis === 'percubaan' && Date.now() >= sesi.tamat) tamatPercubaan(true);
   const l = laluan();
   app.innerHTML = PAPARAN[l]();
@@ -279,7 +282,7 @@ const AKSI = {
   hantarYa: () => { tamatPercubaan(); lukis('atas'); },
   padam: () => { paparAmaran = true; lukis('.amaran button:last-child'); },
   padamTidak: () => { paparAmaran = false; lukis('[data-aksi="hantar"],[data-aksi="padam"]'); },
-  padamYa: () => { ['kemajuan', 'sesi', 'esei', 'percubaan', 'bab', 'pelan'].forEach(storan.padam); kemajuan = {}; sesi = hasil = latihTamat = null; paparAmaran = false; lukis('atas'); },
+  padamYa: () => { ['kemajuan', 'sesi', 'esei', 'percubaan', 'bab', 'pelan', 'hafal'].forEach(storan.padam); hafal.padam(); kemajuan = {}; sesi = hasil = latihTamat = null; paparAmaran = false; lukis('atas'); },
   bukaEsei: b => { kertasId = b.dataset.id; lukis('atas'); },
   tutupEsei: () => { kertasId = null; lukis('atas'); },
   skema: () => { ubahEsei(d => { d.buka = true; }); siapTugas(t => t.jenis === 'kertas2' && t.id === kertasId); lukis('.skema input'); },
@@ -301,7 +304,8 @@ addEventListener('hashchange', () => { paparAmaran = false; if (laluan() !== 'la
 document.addEventListener('visibilitychange', () => { if (!document.hidden && sesi?.jenis === 'percubaan' && Date.now() >= sesi.tamat) lukis('atas'); });
 
 try {
-  [senarai, format] = await Promise.all(['data/bab.json', 'data/format.json'].map(muat));
+  let isiHafal;
+  [senarai, format, isiHafal] = await Promise.all(['data/bab.json', 'data/format.json', 'data/hafal.json'].map(muat));
   semuaBab = await Promise.all(senarai.tingkatan.flatMap(t => t.bab).filter(b => b.fail).map(b => muat('data/' + b.fail)));
   semuaBab.forEach(b => b.soalan.forEach(q => { q.bab = b.id; }));
   bank = semuaBab.flatMap(b => b.soalan);
@@ -311,6 +315,8 @@ try {
   // Buang sesi yang rosak atau yang merujuk soalan yang telah dibuang.
   sesi = Array.isArray(s.soalan) && s.soalan[s.i] && s.jawab && s.soalan.every(q => bank.some(x => x.id === q.id)) ? s : null;
   sesi?.soalan.forEach(q => { q.bab = bank.find(x => x.id === q.id).bab; }); // sesi lama tiada medan bab
+  hafal = binaHafal({ app, hafal: isiHafal, senaraiBab: semuaBab, bab: () => bab, esc, storan, lukis, pilihBab });
+  Object.assign(AKSI, hafal.aksi);
   sedia = true;
   lukis();
 } catch (ralat) {

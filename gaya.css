@@ -42,7 +42,7 @@ button:disabled{opacity:.45;cursor:default}
 .baris-bab{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:baseline;margin-top:20px;color:var(--ink);text-decoration:none}.baris-bab b{font:1.2rem/1.25 var(--tajuk)}
 .kemajuan{font-size:14px;color:var(--teks);font-variant-numeric:tabular-nums}
 .aras{grid-column:1/-1;display:block;height:1px;margin:11px 0 1px;background:#37505a}.aras i{display:block;height:2px;background:var(--emas)}
-.pintas{display:flex;justify-content:space-between;gap:8px;margin-top:8px}.pintas a{display:flex;align-items:center;gap:5px;min-height:44px;font-size:clamp(14px,3.85vw,15px);color:var(--teks);text-decoration:none;white-space:nowrap}.pintas em{font-style:normal;font-weight:600;color:var(--emas)}
+.pintas{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px;margin-top:8px}.pintas a{display:flex;align-items:center;gap:5px;min-height:44px;font-size:clamp(14px,3.85vw,15px);color:var(--teks);text-decoration:none;white-space:nowrap}.pintas em{font-style:normal;font-weight:600;color:var(--emas)}
 
 .kad{margin:0 0 20px;border-block:1px solid var(--garis)}.kad.senarai{margin-top:28px}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:16px 0;border-top:1px solid var(--garis)}.bar:first-child{border:0}.bar>span:nth-child(2),.bar>b{color:var(--emas);font-weight:500}
@@ -104,10 +104,35 @@ textarea{width:100%;min-height:150px;font:16px/1.55 var(--badan);padding:14px 16
 .skema input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--emas)}
 .amaran{padding:18px;border:1px solid var(--salah);border-radius:6px;margin-top:20px}.amaran p{color:var(--ink)}
 
+.hafal h2{margin:0 0 12px}.hafal .kad{margin-bottom:28px}.hafal .isi{padding:22px 0;margin-bottom:0;border-bottom:0}.hafal>section{margin-bottom:28px}.lega{margin-top:14px}.hafal-bab{margin-top:18px}
+.hafal li{color:var(--teks)}.hafal li b{font-weight:500;color:var(--ink)}.hafal .ajaib+h3,.hafal #kuiz{margin-top:36px}
+.tab{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-bottom:24px;border-bottom:1px solid var(--garis)}.tab button{padding:0;border:0;border-bottom:2px solid transparent;border-radius:0;font-weight:500;font-size:15px;color:var(--lembut)}.tab [aria-pressed=true]{border-color:var(--emas);color:var(--emas)}
+.pilihan{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.pilihan button{min-height:44px;padding:8px 14px;border-color:var(--garis);font-weight:500}.pilihan [aria-pressed=true]{background:var(--emas);border-color:var(--emas);color:var(--gelap)}
+.gendang{display:grid;gap:22px}
+.rebana{position:relative;width:min(100%,240px);margin:auto;padding:0;border:0;border-radius:50%}.rebana svg{display:block;width:100%}
+.rebana b{position:absolute;inset:29%;display:grid;place-items:center;color:#54201c;font:1.15rem/1.1 var(--tajuk);overflow-wrap:anywhere}
+#lirik{margin:18px 0 0;padding:0;list-style:none;font-size:18px;line-height:1.7}#lirik li{padding:8px 0;border-top:1px solid var(--garis)}
+#lirik span{display:inline-block;margin-left:-5px;margin-right:9px;padding:0 5px;border-radius:4px}#lirik .kunci{color:var(--emas);font-weight:600}#lirik.sorok .kunci:not(.kini){background:var(--emas)}#lirik .kini{background:var(--gading);color:var(--gelap)}
+.laju{display:flex;align-items:center;gap:12px;min-height:44px;margin-top:8px}.laju input{flex:1;max-width:220px;height:44px;accent-color:var(--emas)}
+.kepala{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:14px}.kepala h2{margin:0}
+.tarikh li{display:grid;gap:4px;padding:16px 0;border-top:1px solid var(--garis)}.tarikh li:first-child,.babak li:first-child,.tertukar li:first-child,.kata li:first-child{border:0}.tarikh li .bila{color:var(--emas);font:1.4rem/1.25 var(--tajuk)}.tarikh button{justify-self:start;min-height:44px;padding:8px 18px}
+.dwi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dwi button{display:flex;justify-content:center;text-align:center;padding:10px;border:1px solid var(--garis);border-radius:6px}.dwi button.salah{border-color:var(--salah)}
+.babak{list-style:none;padding:0}.babak li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;padding:16px 0;border-top:1px solid var(--garis)}.babak i{font:2rem/1 var(--tajuk);color:var(--emas)}
+.kunci-kisah{font:1.35rem/1.35 var(--tajuk);color:var(--emas)}.kunci-kisah span{display:block;font:14px var(--badan);color:var(--lembut)}
+.ajaib{display:grid;grid-template-columns:minmax(28px,auto) minmax(0,1fr);gap:10px 14px;align-items:baseline}.ajaib li{display:contents}.ajaib li>b{color:var(--emas);font:1.6rem/1.1 var(--tajuk)}.ajaib li>span{color:var(--teks)}
+.tertukar li{padding:14px 0;border-top:1px solid var(--garis)}
+.kata li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:14px 0;border-top:1px solid var(--garis)}.kata li span{grid-row:2}.kata li b:last-child{grid-area:1/2/3/3;align-self:center;color:var(--emas);font:1.3rem var(--tajuk)}
+.huruf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:18px;font-size:15px;line-height:1.35}.huruf div{padding:12px;border-radius:6px}.huruf b{display:block;font:2rem/1.2 var(--tajuk)}
+.w0{background:#7a3024;color:#fff}.w1{background:#24505b;color:#fff}.w2{background:var(--emas);color:var(--gelap)}
+.contoh{line-height:1.9}.contoh mark{padding:3px 7px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.minit{margin-bottom:18px}.minit li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:4px 8px;padding:8px 0;align-items:baseline}.minit li b{font:1.4rem var(--tajuk)}.minit i{grid-column:1/-1;height:6px}
+.hari{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px}.hari li b{display:block;color:var(--emas);font:1.25rem var(--tajuk)}
+
 @media(max-width:799px){
 .fokus header{display:none}.fokus{padding-bottom:env(safe-area-inset-bottom)}.fokus .pita .atas{padding-top:env(safe-area-inset-top)}
 }
 @media(min-width:800px){
+.gendang{grid-template-columns:240px minmax(0,1fr);gap:36px}.tarikh li{grid-template-columns:12rem minmax(0,1fr);gap:16px}
 body{padding-bottom:0}header{padding-block:16px}
 #menu{position:static;display:flex;background:none;border:0;padding:0;gap:4px}#menu a{justify-content:center;min-height:44px;padding:0 14px;font-size:15px}#menu .ikon{display:none}
 .papan,.fokus main:has(.bergambar){display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;min-height:calc(100svh - 76px)}
