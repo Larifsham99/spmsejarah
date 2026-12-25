@@ -13,9 +13,11 @@ const pelayan = createServer(async (q, r) => {
 const asas = `http://localhost:${pelayan.address().port}/`;
 const bank = (await Promise.all(['t4-b01', 't4-b02', 't4-b03', 't4-b04', 't4-b05', 't4-b06', 't4-b07', 't4-b08', 't4-b09', 't4-b10', 't5-b01', 't5-b02', 't5-b03', 't5-b04', 't5-b05', 't5-b06', 't5-b07', 't5-b08', 't5-b09', 't5-b10'].map(async f => JSON.parse(await readFile(new URL(`data/${f}.json`, akar))).soalan))).flat();
 const pelayar = await chromium.launch();
-const buka = async (pilihan = {}) => {
+// Ujian lama bermula pada Bab 1; bab: null meniru pengguna baharu.
+const buka = async ({ bab = 't4-b01', ...pilihan } = {}) => {
   const k = await pelayar.newContext({ viewport: { width: 390, height: 844 }, ...pilihan });
   if (!process.env.FON) await k.route(/fonts\.(googleapis|gstatic)/, r => r.abort());
+  if (bab) await k.addInitScript(b => { localStorage['spmsejarah:bab'] ??= JSON.stringify(b); }, bab);
   const p = await k.newPage();
   p.setDefaultTimeout(8000);
   p.ralat = [];
@@ -47,7 +49,7 @@ try {
       for (let i = 1; i < 10; i++) { await p.click('#terus'); await jawab(p, true); }
       await p.click('#terus');
       assert.match(await p.textContent('h1'), /9 daripada 10/);
-      await p.click('text=Ulang 1 soalan salah');
+      await p.click('text=Ulang 1 soalan');
       await jawab(p, true); await p.click('#terus');
       assert.match(await p.textContent('.hero'), /Tiada soalan perlu diulang/);
       assert.equal(await p.locator('.laluan').getAttribute('aria-label'), 'Kapal maju 1 daripada 1 langkah');
@@ -117,7 +119,7 @@ try {
       assert.equal(await status(), '0 daripada 3 siap');
       await p.click('#pelan li [data-i="0"]'); await p.click('text=Saya sudah baca nota ini'); await p.waitForSelector('#pelan');
       assert.equal(await status(), '1 daripada 3 siap');
-      assert.match(await p.textContent('#pelan .tajuk'), /Latih tubi10 soalan/); await foto(p, 'tugas-kedua');
+      assert.match(await p.textContent('#pelan .tajuk'), /Latih tubi8 soalan/); await foto(p, 'tugas-kedua');
       await p.click('#pelan li [data-i="1"]'); await p.waitForSelector('.opsyen'); await jawab(p, true); await p.click('text=Tamatkan latihan');
       await p.click('#menu >> text=Utama'); await p.waitForSelector('#pelan');
       assert.equal(await status(), '1 daripada 3 siap', 'latihan separuh jalan tidak dikira siap');
@@ -125,7 +127,7 @@ try {
       const n = +(await p.textContent('.pita .atas')).match(/\/(\d+)/)[1];
       await jawab(p, true); await p.click('text=Saya meneka, ulang esok');
       assert.match(await p.textContent('.seterusnya'), /akan diulang esok/);
-      const teka = await p.evaluate(() => Object.values(JSON.parse(localStorage['spmsejarah:kemajuan'])).filter(k => k.ulang).length);
+      const teka = await p.evaluate(() => Object.values(JSON.parse(localStorage['spmsejarah:kemajuan'])).filter(k => k.ulang && !k.ulang.semak).length);
       assert.equal(teka, 1);
       await foto(p, 'latih-betul');
       await p.click('#terus');
@@ -154,8 +156,66 @@ try {
       assert.ok((await lukisan()).length > sebelum.length + 100, 'bendera dipacak');
       await p.click('.balik'); assert.equal(await p.textContent('.pintas em'), '1');
       await p.click('.pintas >> text=Kekuatan'); assert.match(await p.textContent('.lemah'), /^1\.1.*0%/); await foto(p, 'kekuatan');
-      await p.click('.balik'); await p.click('.pintas >> text=Soalan salah'); await foto(p, 'salah');
-      await p.click('text=Ulang 1 soalan salah'); await p.waitForSelector('.opsyen');
+      await p.click('.balik'); await p.click('.pintas >> text=Ulang kaji'); await foto(p, 'salah');
+      await p.click('text=Ulang 1 soalan'); await p.waitForSelector('.opsyen');
+      assert.deepEqual(p.ralat, []);
+    }),
+    uji('pengguna baharu: kisah, tukar masa dan hari belajar', async () => {
+      const p = await buka({ bab: null });
+      assert.equal(await p.textContent('#pil-bab'), 'Tingkatan 4 Bab 4');
+      assert.match(await p.textContent('#pelan .tajuk'), /Baca kisah/); await foto(p, 'baharu');
+      assert.ok(await p.evaluate(() => document.documentElement.scrollHeight <= innerHeight), 'empat butang masa masih muat satu skrin');
+      await p.click('[data-aksi=minit][data-n="5"]');
+      assert.equal(await p.locator('#pelan li').count(), 2);
+      await p.click('text=Mula tugas pertama'); await p.waitForSelector('.babak'); await foto(p, 'kisah');
+      await p.click('text=Seterusnya'); await p.reload(); await p.waitForSelector('.babak');
+      for (let i = 0; i < 3; i++) await p.click('text=Seterusnya');
+      await foto(p, 'dilema'); await p.click('.opsyen button >> nth=1');
+      assert.match(await p.textContent('#berlaku'), /Yang berlaku/); assert.ok(await p.isVisible('text=Siap, kembali ke pelan'), 'asal dari pelan diingati selepas muat semula'); await foto(p, 'berlaku');
+      await p.goto(asas + '#utama'); await p.waitForSelector('#pelan');
+      assert.equal(await p.textContent('#pelan [role=status]'), '1 daripada 2 siap');
+      await p.click('text=Mula tugas kedua');
+      for (let i = 0; i < 3; i++) { await jawab(p, true); await p.click('#terus'); }
+      await p.goto(asas + '#utama'); await p.waitForSelector('.minggu');
+      assert.match(await p.textContent('.minggu'), /1$/); await foto(p, 'siap5');
+      await p.click('[data-aksi=minit][data-n="20"]');
+      assert.equal(await p.locator('#pelan li:has-text("Siap")').count(), 2, 'tugas siap kekal');
+      assert.ok(await p.isVisible('#pelan >> text=Objektif'));
+      await p.reload(); await p.waitForSelector('#pelan'); assert.equal(await p.getAttribute('[data-n="20"]', 'aria-pressed'), 'true');
+      await lebar(p, 'pelan bercampur'); await foto(p, 'campur');
+      assert.deepEqual(p.ralat, []);
+    }),
+    uji('tangga esei: ingat, perenggan, esei penuh berjam', async () => {
+      const p = await buka({ bab: 't4-b04' });
+      await p.click('[data-aksi=minit][data-n="45"]'); await foto(p, 'pelan45');
+      await p.click('#pelan li >> text=Esei'); await p.waitForSelector('.tangga'); await foto(p, 'tangga1');
+      assert.ok(await p.isDisabled('.tangga [data-n="2"]')); assert.ok(await p.isEnabled('.tangga [data-n="3"]'));
+      await p.click('[data-aksi=sembunyi]'); assert.equal(await p.locator('.isi').count(), 0);
+      await p.click('[data-aksi=semakIngat]'); assert.ok(await p.isVisible('.amaran'));
+      await p.fill('#ingat-0', '<i>telegram</i>'); await p.reload();
+      await p.click('[data-id=t4b04-b1]'); assert.equal(await p.inputValue('#ingat-0'), '<i>telegram</i>');
+      await p.click('[data-aksi=semakIngat]'); await p.locator('[data-tanda=ingat]').nth(2).check(); await foto(p, 'tangga1b');
+      await p.click('text=Terus ke satu perenggan'); await p.click('text=Tukar isi'); await p.click('text=Lihat contoh perenggan');
+      assert.match(await p.textContent('details'), /Hotel Station/);
+      for (const i of [0, 1, 2]) await p.fill('#pg-' + i, 'x' + i);
+      await foto(p, 'tangga2'); await p.click('[data-aksi=semakPerenggan]'); await p.locator('[data-tanda=pg]').first().check();
+      await p.goto(asas + '#utama'); await p.waitForSelector('#pelan');
+      assert.match(await p.locator('#pelan li', { hasText: 'Esei' }).textContent(), /Siap/, 'sasaran langkah 2 dicapai');
+      await p.goto(asas + '#kertas2'); await p.click('text=Terus ke esei penuh'); await p.waitForSelector('#jam-esei');
+      assert.match(await p.textContent('#jam-esei'), /\/ 30 min/); await foto(p, 'tangga3');
+      const mula = await p.textContent('#jam-esei'); await p.waitForTimeout(2100); assert.notEqual(await p.textContent('#jam-esei'), mula);
+      await p.fill('#esei-0', 'penuh'); await p.click('text=Tunjuk skema'); assert.equal(await p.locator('#jam-esei').count(), 0);
+      assert.deepEqual(p.ralat, []);
+    }),
+    uji('data lama: draf esei dan pelan lama kekal; bab tanpa kisah menghala ke nota', async () => {
+      const p = await buka();
+      await p.evaluate(() => {
+        localStorage['spmsejarah:esei'] = JSON.stringify({ 't4b01-b1': { teks: ['draf lama'], tanda: [] } });
+        localStorage['spmsejarah:pelan'] = JSON.stringify({ hari: new Date().toLocaleDateString('sv'), tugas: [{ jenis: 'nota', bab: 't4-b01', minit: 5, siap: true }, { jenis: 'kertas2', bab: 't4-b01', id: 't4b01-a1', minit: 5, siap: false }] });
+      });
+      await p.reload(); await p.waitForSelector('#pelan'); assert.equal(await p.textContent('#pelan [role=status]'), '1 daripada 2 siap');
+      await p.goto(asas + '#kertas2'); await p.click('[data-id=t4b01-b1]'); assert.equal(await p.inputValue('#esei-0'), 'draf lama');
+      await p.goto(asas + '#kisah'); await p.click('a.btn >> text=Baca nota'); await p.waitForSelector('.nota');
       assert.deepEqual(p.ralat, []);
     }),
     uji('menu ditekan sebelum data siap dimuatkan', async () => {
@@ -184,7 +244,7 @@ try {
     }),
     uji('tiada limpahan pada 360px dan mod gelap', async () => {
       const p = await buka({ viewport: { width: 360, height: 740 }, colorScheme: 'dark' });
-      for (const l of ['utama', 'nota', 'latih', 'kertas2', 'percubaan', 'senarai', 'semua-bab', 'salah', 'kekuatan', 'sumber']) { await p.goto(asas + '#' + l); await p.waitForTimeout(80); await lebar(p, l); await foto(p, 'gelap-' + l); }
+      for (const l of ['utama', 'nota', 'kisah', 'latih', 'kertas2', 'percubaan', 'senarai', 'semua-bab', 'salah', 'kekuatan', 'sumber']) { await p.goto(asas + '#' + l); await p.waitForTimeout(80); await lebar(p, l); await foto(p, 'gelap-' + l); }
       const d = await buka({ viewport: { width: 1280, height: 860 } }); await lebar(d, 'desktop'); await foto(d, 'desktop');
       await d.goto(asas + '#nota'); await d.waitForTimeout(80); await foto(d, 'desktop-nota');
     }),

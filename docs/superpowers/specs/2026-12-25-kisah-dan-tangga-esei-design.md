@@ -1,6 +1,6 @@
 # Kisah, tangga esei dan pelan ikut masa: reka bentuk
 
-Arah dipilih oleh pemilik projek pada 2026-12-25 ("Kisah dan esei dahulu"). Butiran di bawah menunggu kelulusan.
+Arah dipilih oleh pemilik projek pada 2026-12-25 ("Kisah dan esei dahulu"). Reka bentuk diluluskan pada hari yang sama.
 
 **Pelajar.** Berusia 28 tahun, ada komitmen lain, belum pernah menduduki SPM, tidak meminati Sejarah, tetapi mahu skor A.
 
@@ -87,3 +87,11 @@ Selepas pelajar menghabiskan Bab 4: adakah dia membuka bab seterusnya tanpa disu
 ## Diserahkan kepada pembina
 
 Susun atur skrin, teks butang dan bentuk data, mengikut rupa Kad Kapal sekarang.
+
+## Keputusan semasa pembinaan
+
+- Pengguna baharu bermula pada Tingkatan 4 Bab 4, bab pertama yang ada kisah. Pengguna sedia ada kekal pada bab mereka.
+- Jumlah ulangan dan soalan disesuaikan supaya masa yang dipilih benar-benar diisi: kira-kira 13 soalan pada hari 20 minit, dan 13 atau 25 pada hari 45 minit. Subtopik yang pendek dipenuhkan dengan soalan lain dalam bab itu.
+- Hari 45 minit: esei yang belum sampai langkah 2 diberi langkah 1 dan 2 (15 minit) dengan lebih banyak soalan; selepas itu esei penuh (30 minit).
+- Struktur dan tangga berselang mengikut bilangan yang sudah dibuat, bukan tarikh.
+- Kesemua petikan kisah dan contoh perenggan ditemui dalam PDF buku teks Tingkatan 4.

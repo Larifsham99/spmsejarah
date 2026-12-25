@@ -14,7 +14,12 @@ Buka http://localhost:8080. Tiada langkah bina atau pakej untuk dipasang. Folder
 
 ## Pelan harian dan kapal
 
-Halaman utama membina satu pelan kira-kira 20 minit setiap hari: ulangan (atau nota), subtopik paling lemah dan satu struktur Kertas 2. Kad kapal menunjukkan tugas seterusnya, atau sesi yang belum selesai. Peraturannya ada dalam `binaPelan` di `src/enjin.js`.
+Pelajar memilih 5, 20 atau 45 minit pada kad kapal. Pelan hari itu dibina daripada kisah yang belum dibaca, ulangan, soalan subtopik sasaran dan latihan Kertas 2. Peraturannya ada dalam `binaPelan` di `src/enjin.js`.
+
+- **Ulangan:** soalan salah diulang selepas 0, 1, 3 dan 7 hari. Soalan yang betul pada kali pertama disemak sekali lagi selepas 14 hari. Jika lebih 15 menunggu, tiada soalan baharu diberikan.
+- **Kertas 2:** hari 20 minit berselang antara struktur dengan langkah pertama tangga esei. Hari 45 minit menyambung satu esei.
+- **Tangga esei (Bahagian B):** ingat tiga isi, tulis satu perenggan, kemudian esei penuh berjam. Semuanya semakan sendiri.
+- **Kisah:** satu kisah pendek dengan dilema tanpa markah bagi setiap subtopik. Setakat ini hanya Tingkatan 4 Bab 4, dan pengguna baharu bermula di situ. Kisah belum disemak oleh guru.
 
 Dalam latih tubi, kapal bergerak mengikut jawapan betul. Pada halaman `#semua-bab`, setiap bab ialah pulau, dan bendera dipacak apabila semua soalan bab itu dijawab betul. Lukisannya ada dalam `src/gambar.js`.
 
@@ -54,6 +59,15 @@ Arahan kedua memerlukan `pdftotext`. Ia membuktikan setiap petikan bukti wujud p
 2. Tambah `"fail"` bagi bab itu dalam `data/bab.json`, dan fail itu dalam `sw.js`.
 3. Lukis gambar bab itu dalam `src/gambar.js`, dan tambah `"ilustrasi"` (tajuk serta bukti halaman) dalam fail babnya.
 4. Jalankan kedua-dua semakan di atas.
+
+Kisah dan contoh perenggan adalah pilihan:
+
+```json
+"kisah": { "tajuk": "…", "babak": [{ "teks": "…", "bukti": [{ "ms": 95, "petikan": "…" }] }],
+  "dilema": { "soalan": "Kalau anda…?", "pilihan": ["…", "…"] }, "berlaku": [{ "teks": "…", "bukti": [] }] }
+```
+
+`kisah` diletakkan pada subtopik dalam `nota`: 2 hingga 4 babak, 2 atau 3 pilihan, dan setiap teks perlu bukti. `contoh` diletakkan pada esei dalam `kertas2`: `isi` ialah kedudukan isi dalam skema bahagian (a), dan `teks` ialah isi, huraian serta contoh. Jangan reka dialog atau butiran yang tiada dalam buku teks.
 
 Gambar ialah lukisan SVG asal, bukan salinan gambar buku teks.
 

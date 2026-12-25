@@ -99,7 +99,7 @@ test('pelan murid baharu: nota, soalan bab pilihan, kemudian struktur', () => {
   assert.deepEqual(t.map(x => x.jenis), ['nota', 'latih', 'kertas2']);
   assert.ok(t.every(x => x.bab === 'b' && !x.siap));
   assert.equal(t[1].sub, '1.1');
-  assert.equal(t[1].ids.length, 6);
+  assert.equal(t[1].ids.length, 8);
   assert.equal(t[2].id, 'b-a1');
 });
 test('pelan memilih ulangan dan subtopik paling lemah, bukan bab pilihan', () => {
@@ -175,7 +175,7 @@ test('pelan 45 minit menyambung esei yang sudah dimulakan', () => {
   assert.deepEqual(akhir({}), ['a-b1', 2, 15]);
   assert.deepEqual(akhir({ 'b-b1': { langkah: 2 } }), ['b-b1', 3, 30]);
   assert.deepEqual(akhir({ 'a-b1': { buka: true } }), ['b-b1', 2, 15]);
-  assert.equal(e.binaPelan({}, b, 'a', {}, 0, { minit: 45 }).find(t => t.jenis === 'latih').ids.length, 15);
+  assert.equal(e.binaPelan({}, b, 'a', {}, 0, { minit: 45 }).find(t => t.jenis === 'latih').ids.length, 20, 'nota 5 minit menggunakan sebahagian masa');
 });
 test('lebih 15 ulangan menggantikan soalan baharu', () => {
   const b = [babUji('a', 12)];
@@ -196,4 +196,17 @@ test('hari belajar dikira dalam minggu semasa sahaja, bermula Isnin', () => {
 });
 test('langkah esei: draf lama yang skemanya dibuka dikira penuh', () => {
   assert.deepEqual([undefined, {}, { langkah: 2 }, { buka: true }].map(e.langkahEsei), [0, 0, 2, 3]);
+});
+
+test('jumlah minit pelan hampir dengan masa yang dipilih, walaupun subtopik pendek', () => {
+  const b = [babUji('a', 6), babUji('b', 20)]; b[0].soalan.push(...babUji('c', 20).soalan.map(x => ({ ...x, sub: '1.2' }))); b[0].nota[0].kisah = {};
+  const jumlah = (minit, esei = {}, kisah = {}) => e.binaPelan({}, b, 'a', esei, 0, { minit, kisah }).reduce((n, t) => n + t.minit, 0);
+  assert.deepEqual([jumlah(5), jumlah(20), jumlah(45), jumlah(45, { 'a-b1': { langkah: 2 } })], [5, 20, 42, 45]);
+  assert.deepEqual([jumlah(5, {}, { 'a/1.1': 0 }), jumlah(20, {}, { 'a/1.1': 0 })], [5, 18]);
+});
+test('kisah subtopik yang sudah mula dijawab tidak terlepas', () => {
+  const b = [babUji('a')]; b[0].nota.forEach(n => { n.kisah = {}; });
+  const k = e.catatJawapan({}, 'a/1.2/0', true, 0);
+  assert.equal(e.binaPelan(k, b, 'a', {}, 1, { kisah: { 'a/1.1': 0 } })[0].sub, '1.2');
+  assert.equal(e.binaPelan({}, b, 'a', {}, 1, { kisah: { 'a/1.1': 0 } })[0].jenis, 'nota');
 });

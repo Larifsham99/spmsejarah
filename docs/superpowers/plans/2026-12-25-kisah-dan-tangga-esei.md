@@ -40,7 +40,7 @@
 - `binaPelan(kemajuan, semuaBab, babPilihan, esei = {}, kini, { minit = 20, kisah = {} } = {})`; jenis tugas: `kisah {bab, sub}`, `pantas {ids}`, `ulang`, `nota`, `latih`, `kertas2`, `esei {bab, id, hingga}`.
 - `kunciKisah(bab, sub) → 'bab/sub'`; `tukarPelan(lama, baru)` mengekalkan tugas siap; `hariMingguIni(senarai, kini: Date) → n` (minggu bermula Isnin).
 
-- [ ] Ujian gagal bagi setiap peraturan di atas, kemudian pelaksanaan, `npm test` lulus, commit.
+- [x] Ujian gagal bagi setiap peraturan di atas, kemudian pelaksanaan, `npm test` lulus, commit.
 
 ## Task 2: Kisah dan contoh perenggan Bab 4
 
@@ -48,17 +48,17 @@
 
 **Produces:** `nota[].kisah = { tajuk, babak: [{teks, bukti}] (2–4), dilema: { soalan, pilihan (2–3) }, berlaku: [{teks, bukti}] }`; `kertas2[].contoh = { isi: indeks skema bahagian (a), teks: [isi, huraian, contoh], bukti }`.
 
-- [ ] Ujian: babak tanpa bukti, dilema satu pilihan dan indeks contoh luar julat ditolak; petikan kisah disemak. Pelaksanaan, kandungan, `npm run semak -- --t4 <pdf>` tanpa masalah bagi t4-b04, commit.
+- [x] Ujian: babak tanpa bukti, dilema satu pilihan dan indeks contoh luar julat ditolak; petikan kisah disemak. Pelaksanaan, kandungan, `npm run semak -- --t4 <pdf>` tanpa masalah bagi t4-b04, commit.
 
 ## Task 3: Paparan
 
 **Files:** `src/app.js`, `src/gambar.js`, `gaya.css`, `sw.js`, `tests/pelayar.mjs`
 
-- [ ] Halaman `#kisah`, butang kisah dalam Nota dan label "Ada kisah" dalam senarai bab.
-- [ ] Tangga tiga langkah bagi Bahagian B; jam pada esei penuh; draf lama terus ke langkah 3.
-- [ ] Butang 5/20/45, hari belajar minggu ini, "Ulang kaji".
-- [ ] Ujian pelayar bagi kisah, tangga, tukar minit dan setiap perkara dalam Review Focus. Halaman utama masih muat satu skrin 390×844, tiada limpahan pada 360px. Semak tangkap layar, commit.
+- [x] Halaman `#kisah`, butang kisah dalam Nota dan label "Ada kisah" dalam senarai bab.
+- [x] Tangga tiga langkah bagi Bahagian B; jam pada esei penuh; draf lama terus ke langkah 3.
+- [x] Butang 5/20/45, hari belajar minggu ini, "Ulang kaji".
+- [x] Ujian pelayar bagi kisah, tangga, tukar minit dan setiap perkara dalam Review Focus. Halaman utama masih muat satu skrin 390×844, tiada limpahan pada 360px. Semak tangkap layar, commit.
 
 ## Task 4: Dokumen
 
-- [ ] README: kisah, tangga, pelan, bentuk data. Kemas kini spec dengan keputusan pembina. Commit dan tolak.
+- [x] README: kisah, tangga, pelan, bentuk data. Kemas kini spec dengan keputusan pembina. Commit dan tolak.

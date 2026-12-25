@@ -122,16 +122,22 @@ export function binaPelan(kemajuan, semuaBab, babPilihan, esei = {}, kini = Date
     k2 = pilih ? { jenis: 'kertas2', bab: pilih.bab, id: pilih.id, minit: 5 } : t && tugasEsei(t, 1);
   }
 
-  const cerita = sasaran.kisah && kisah[kunciKisah(sasaran.bab, sasaran.sub)] === undefined
-    ? [{ jenis: 'kisah', bab: sasaran.bab, sub: sasaran.sub, minit: 2 }] : [];
+  // Kisah subtopik sasaran, atau subtopik lain dalam bab itu yang soalannya sudah mula dijawab.
+  const c = [sasaran, ...subtopik.filter(s => s.bab === sasaran.bab && s.dijawab)].find(s => s.kisah && kisah[kunciKisah(s.bab, s.sub)] === undefined);
+  const cerita = c ? [{ jenis: 'kisah', bab: c.bab, sub: c.sub, minit: 2 }] : [];
   const tunggu = perluUlang(kemajuan, semuaBab.flatMap(b => b.soalan), kini).map(q => q.id);
   const [nUlang, nLatih] = k2?.hingga === 2 ? [10, 15] : [5, 8];
   const sesak = tunggu.length > 15; // kosongkan ulangan dahulu sebelum menambah soalan baharu
   const ulang = tunggu.slice(0, sesak ? nUlang + nLatih : nUlang);
   // Belum dijawab dahulu, kemudian yang salah, kemudian yang sudah betul. Yang sudah ada dalam ulangan di belakang sekali.
   const utama = q => (ulang.includes(q.id) ? 3 : 0) + (!kemajuan[q.id] ? 0 : kemajuan[q.id].akhir ? 2 : 1);
-  const baharu = semuaBab.find(b => b.id === sasaran.bab).soalan.filter(q => q.sub === sasaran.sub)
-    .sort((a, b) => utama(a) - utama(b)).map(q => q.id);
+  // Subtopik yang pendek dipenuhkan dengan soalan bab itu yang belum dijawab.
+  const soalanBab = semuaBab.find(b => b.id === sasaran.bab).soalan;
+  const baharu = [
+    ...soalanBab.filter(q => q.sub === sasaran.sub && (lemah || utama(q) < 2)).sort((a, b) => utama(a) - utama(b)),
+    ...soalanBab.filter(q => q.sub !== sasaran.sub && !kemajuan[q.id]),
+    ...soalanBab.filter(q => q.sub === sasaran.sub && !lemah && utama(q) >= 2).sort((a, b) => utama(a) - utama(b)),
+  ].map(q => q.id);
 
   let tugas;
   if (minit < 20) {
@@ -139,10 +145,11 @@ export function binaPelan(kemajuan, semuaBab, babPilihan, esei = {}, kini = Date
     const ids = [...new Set([...tunggu, ...baharu])].slice(0, n);
     tugas = [...cerita, { jenis: 'pantas', ids, minit: ids.length }];
   } else {
-    const ids = baharu.slice(0, nLatih);
+    const nota = !ulang.length && !cerita.length;
+    const ids = baharu.slice(0, nLatih + nUlang - (nota ? 5 : ulang.length));
     tugas = [
       ...cerita,
-      ...(ulang.length ? [{ jenis: 'ulang', ids: ulang, minit: ulang.length }] : cerita.length ? [] : [{ jenis: 'nota', bab: sasaran.bab, minit: 5 }]),
+      ...(ulang.length ? [{ jenis: 'ulang', ids: ulang, minit: ulang.length }] : nota ? [{ jenis: 'nota', bab: sasaran.bab, minit: 5 }] : []),
       ...(sesak ? [] : [{ jenis: 'latih', bab: sasaran.bab, sub: sasaran.sub, ids, peratus: lemah ? sasaran.peratus : null, minit: ids.length }]),
       ...(k2 ? [k2] : []),
     ];
