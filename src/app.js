@@ -8,7 +8,7 @@ const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 const HURUF = 'ABCD', ROM = ['I', 'II', 'III', 'IV'];
 const STATUS = { draf: 'Draf', sumber: 'Ada sumber', guru: 'Disahkan guru' };
 
-let bab, semuaBab, bank, format, senarai, kemajuan, sesi, jam, hasil, latihTamat, paparAmaran = false, kertasId = null;
+let bab, semuaBab, bank, format, senarai, kemajuan, sesi, jam, hasil, latihTamat, paparAmaran = false, kertasId = null, sedia = false;
 
 const muat = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f); return r.json(); };
 const namaBab = b => `Tingkatan ${b.tingkatan} Bab ${b.bab}`;
@@ -169,6 +169,7 @@ const PAPARAN = { utama, nota, latih, kertas2, percubaan, senarai: senaraiPapar 
 const laluan = () => PAPARAN[location.hash.slice(1)] ? location.hash.slice(1) : 'utama';
 
 function lukis(fokus) {
+  if (!sedia) return; // menu boleh ditekan sebelum data siap; lukis() dipanggil semula selepas dimuatkan
   clearInterval(jam);
   if (sesi?.jenis === 'percubaan' && Date.now() >= sesi.tamat) tamatPercubaan(true);
   const l = laluan();
@@ -298,6 +299,7 @@ try {
   // Buang sesi yang rosak atau yang merujuk soalan yang telah dibuang.
   sesi = Array.isArray(s.soalan) && s.soalan[s.i] && s.jawab && s.soalan.every(q => bank.some(x => x.id === q.id)) ? s : null;
   sesi?.soalan.forEach(q => { q.bab = bank.find(x => x.id === q.id).bab; }); // sesi lama tiada medan bab
+  sedia = true;
   lukis();
 } catch (ralat) {
   console.error(ralat);

@@ -151,6 +151,14 @@ try {
       assert.ok((await lukisan()).length > sebelum.length, 'bendera dipacak');
       assert.deepEqual(p.ralat, []);
     }),
+    uji('menu ditekan sebelum data siap dimuatkan', async () => {
+      const p = await buka();
+      await p.context().route(/data\/t4-b01/, async r => { await new Promise(t => setTimeout(t, 600)); await r.continue(); });
+      await p.reload({ waitUntil: 'commit' }); await p.waitForSelector('.muat');
+      await p.waitForTimeout(200); await p.click('nav >> text=Nota');
+      await p.waitForSelector('.nota');
+      assert.deepEqual(p.ralat, []);
+    }),
     uji('luar talian', async () => {
       const p = await buka();
       await p.evaluate(() => navigator.serviceWorker.ready); 
