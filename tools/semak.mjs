@@ -37,15 +37,39 @@ export function semakStruktur(d) {
   return r;
 }
 
+// data/hafal.json: setiap fakta perlu bukti, lirik empat frasa, dan ayat ajaib sepadan dengan hurufnya.
+export function semakHafal(d) {
+  const r = [], fakta = isiHafal(d);
+  fakta.forEach(([nama, x]) => { if (!x.bukti?.length && x.jenis !== 'pendapat') r.push(`${nama}: tanpa bukti`); });
+  d.lagu.forEach(l => l.baris.forEach(b => { if (b.teks.split('|').length !== 4) r.push(`lirik "${b.teks}": perlu 4 frasa`); }));
+  for (const a of d.ayat) {
+    const ayat = a.ayat.split(',')[0]; // selepas koma ialah penjelasan
+    const h = a.isi.map(x => x.huruf.toLowerCase()), kata = ayat.toLowerCase().split(/\s+/);
+    if (ratakan(h.join('')) !== ratakan(ayat) && !(kata.length === h.length && kata.every((k, i) => k.startsWith(h[i])))) r.push(`ayat "${a.ayat}": tidak sepadan dengan ${h.join(', ')}`);
+    a.isi.forEach(x => { if (!x.isi.toLowerCase().startsWith(x.huruf.toLowerCase())) r.push(`ayat "${a.ayat}": "${x.isi}" tidak bermula dengan ${x.huruf}`); });
+  }
+  d.soal.forEach(s => { if (s.skema.length < s.markah) r.push(`${s.soalan}: skema kurang daripada markah`); });
+  return r;
+}
+const isiHafal = d => [
+  ...d.lagu.flatMap(l => l.baris.map(x => [`lagu ${l.tajuk}`, x])), ...d.tarikh.map(x => [`tarikh ${x.peristiwa}`, x]),
+  ...d.kisah.flatMap(k => k.babak.map(x => [`kisah ${k.tajuk}`, x])), ...d.ayat.flatMap(a => a.isi.map(x => [`ayat ${a.ayat}`, x])),
+  ...d.keliru.map(x => [`keliru ${x.teks}`, x]), ...d.soal.flatMap(s => s.skema.map(x => [s.soalan, x])), [d.pendapat.soalan, d.pendapat],
+];
+
 export function semakBukti(d, halaman) {
-  const semua = [
+  return kiraBukti([
     ...d.soalan.map(q => [q.id, q.bukti]),
     ...d.nota.flatMap(n => n.poin.map(p => [`nota ${n.sub}`, p.bukti])),
     ...d.garisMasa.map(g => [`garis masa ${g.nama}`, g.bukti]),
     ['ilustrasi', d.ilustrasi?.bukti],
     ...d.tokoh.map(t => [`tokoh ${t.nama}`, t.bukti]),
     ...d.kertas2.flatMap(k => k.soalan.flatMap(s => s.skema.map(x => [k.id, x.bukti]))),
-  ].flatMap(([nama, bukti]) => (bukti ?? []).map(b => ({ nama, ...b })));
+  ], halaman);
+}
+export const semakBuktiHafal = (d, halaman) => kiraBukti(isiHafal(d).map(([n, x]) => [n, x.bukti]), halaman);
+function kiraBukti(senarai, halaman) {
+  const semua = senarai.flatMap(([nama, bukti]) => (bukti ?? []).map(b => ({ nama, ...b })));
   const salah = semua.filter(b => !ratakan(halaman(b.ms)).includes(ratakan(b.petikan)))
     .map(b => `${b.nama}: "${b.petikan}" tiada pada halaman ${b.ms}`);
   return { jumlah: semua.length, salah };
@@ -75,21 +99,24 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   }
   const dir = new URL('../data/', import.meta.url);
   let gagal = 0;
-  for (const f of readdirSync(dir).filter(f => /^t[45]-b\d+\.json$/.test(f))) {
-    const d = JSON.parse(readFileSync(new URL(f, dir)));
-    const r = semakStruktur(d);
+  const lapor = (nama, d, tingkatan, r, semak) => {
     // Jilid yang diperlukan tetapi tidak diberi dilaporkan, bukan dianggap lulus.
-    const perlu = [...new Set(JSON.stringify(d).match(/"ms":\d+/g).map(x => pilihanUntuk(d.tingkatan, +x.slice(5))))];
+    const perlu = [...new Set(JSON.stringify(d).match(/"ms":\d+/g).map(x => pilihanUntuk(tingkatan, +x.slice(5))))];
     const tiada = perlu.filter(k => !buku[k]);
     let nota = `bukti tidak disemak (beri ${tiada.join(' dan ')})`;
     if (!tiada.length) {
-      const b = semakBukti(d, ms => { const k = pilihanUntuk(d.tingkatan, ms); return buku[k](ms + JILID[k].anjakan); });
+      const b = semak(d, ms => { const k = pilihanUntuk(tingkatan, ms); return buku[k](ms + JILID[k].anjakan); });
       r.push(...b.salah);
       nota = `${b.jumlah - b.salah.length}/${b.jumlah} petikan bukti ditemui`;
     }
-    console.log(`${f}: ${d.soalan.length} soalan, ${r.length} masalah, ${nota}`);
+    console.log(`${nama}, ${r.length} masalah, ${nota}`);
     r.forEach(x => console.log('  ' + x));
     gagal += r.length;
+  };
+  for (const f of readdirSync(dir).filter(f => /^t[45]-b\d+\.json$/.test(f))) {
+    const d = JSON.parse(readFileSync(new URL(f, dir)));
+    lapor(`${f}: ${d.soalan.length} soalan`, d, d.tingkatan, semakStruktur(d), semakBukti);
   }
+  for (const [id, d] of Object.entries(JSON.parse(readFileSync(new URL('hafal.json', dir))))) lapor(`hafal ${id}: ${d.tarikh.length} tarikh`, d, +id[1], semakHafal(d), semakBuktiHafal);
   process.exitCode = gagal ? 1 : 0;
 }

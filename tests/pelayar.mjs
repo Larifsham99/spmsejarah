@@ -158,6 +158,43 @@ try {
       await p.click('text=Ulang 1 soalan salah'); await p.waitForSelector('.opsyen');
       assert.deepEqual(p.ralat, []);
     }),
+    uji('hafal: rentak, tarikh, kuiz, kisah dan bengkel', async () => {
+      const p = await buka({ viewport: { width: 360, height: 740 } });
+      await p.click('.pintas >> text=Hafal'); await p.waitForSelector('#lirik'); await foto(p, 'hafal-rentak');
+      await p.click('text=Main rentak'); await p.waitForSelector('#lirik .kini');
+      assert.equal(await p.locator('#lirik .kini').count(), 1);
+      await p.click('text=Berhenti'); assert.equal(await p.locator('#lirik .kini').count(), 0);
+      await p.click('text=Main rentak'); await p.click('.tab >> text=Tarikh');
+      await p.click('text=Sorok tarikh'); assert.equal(await p.locator('.tarikh .bila').count(), 0);
+      await p.locator('.tarikh button').first().click(); assert.equal(await p.locator('.tarikh .bila').count(), 1); await foto(p, 'hafal-tarikh');
+      const hafal = JSON.parse(await readFile(new URL('data/hafal.json', akar))), n = hafal['t4-b01'].tarikh.length;
+      const jawabTarikh = async betul => {
+        const s = await p.textContent('#tanya'), t = hafal['t4-b01'].tarikh.find(x => x.peristiwa === s).bila, y = /^(\d{1,2} |Abad)/.test(t) ? t : t.match(/\d{4}/)[0];
+        const b = p.locator('.dwi button'), teks = await b.allTextContents();
+        await b.nth(teks.findIndex(x => (x === y) === betul)).click();
+      };
+      await jawabTarikh(false); assert.match(await p.textContent('.huraian'), /Belum/); await foto(p, 'hafal-kuiz'); await p.click('#lagi');
+      for (let i = 0; i < n; i++) { await jawabTarikh(true); await p.click('#lagi'); }
+      assert.match(await p.textContent('#kuiz'), /Semua tarikh dikuasai/);
+      await p.click('text=Semua 20 bab'); assert.match(await p.textContent('#kuiz'), new RegExp(`0 daripada ${Object.values(hafal).reduce((a, d) => a + d.tarikh.length, 0)}`));
+      await p.click('.tab >> text=Jawab'); await p.fill('#bengkel', '<b>isi</b>'); await foto(p, 'hafal-jawab');
+      await p.reload(); await p.waitForSelector('#bengkel'); assert.equal(await p.inputValue('#bengkel'), '<b>isi</b>');
+      await p.click('text=Buka isi jawapan'); await p.locator('[data-isi]').first().check(); assert.match(await p.textContent('#kira-isi'), /^1 daripada/);
+      // Setiap bab, setiap tab: tiada limpahan atau nilai hilang.
+      for (const id of Object.keys(hafal)) {
+        await p.selectOption('#bab', id);
+        for (const t of ['rentak', 'tarikh', 'kisah', 'ayat', 'jawab']) {
+          await p.click(`.tab [data-v=${t}]`); await lebar(p, `${id} ${t}`);
+          assert.doesNotMatch(await p.textContent('#app'), /undefined|\bNaN\b|\[object/, `${id} ${t}`);
+          assert.deepEqual(await p.evaluate(() => [...document.querySelectorAll('.hafal button, .hafal li > b, .hafal li > span')].filter(e => e.clientWidth && e.scrollWidth > e.clientWidth + 1).map(e => e.textContent)), [], `${id} ${t}`);
+          if (id === 't5-b05' && gambar) await p.screenshot({ path: `${gambar}/hafal-${t}.png`, fullPage: true });
+        }
+      }
+      await p.goto(asas + '#sumber'); await p.click('text=Padam kemajuan saya'); await p.click('text=Padam semuanya');
+      await p.goto(asas + '#hafal'); await p.click('.tab >> text=Jawab'); assert.equal(await p.inputValue('#bengkel'), '');
+      assert.deepEqual(p.ralat, []);
+      const d = await buka({ viewport: { width: 1280, height: 860 } }); await d.goto(asas + '#hafal'); await d.waitForSelector('#lirik'); await foto(d, 'hafal-desktop');
+    }),
     uji('menu ditekan sebelum data siap dimuatkan', async () => {
       const p = await buka();
       await p.context().route(/data\/t4-b01/, async r => { await new Promise(t => setTimeout(t, 600)); await r.continue(); });
@@ -184,7 +221,7 @@ try {
     }),
     uji('tiada limpahan pada 360px dan mod gelap', async () => {
       const p = await buka({ viewport: { width: 360, height: 740 }, colorScheme: 'dark' });
-      for (const l of ['utama', 'nota', 'latih', 'kertas2', 'percubaan', 'senarai', 'semua-bab', 'salah', 'kekuatan', 'sumber']) { await p.goto(asas + '#' + l); await p.waitForTimeout(80); await lebar(p, l); await foto(p, 'gelap-' + l); }
+      for (const l of ['utama', 'nota', 'latih', 'kertas2', 'percubaan', 'senarai', 'semua-bab', 'salah', 'kekuatan', 'sumber', 'hafal']) { await p.goto(asas + '#' + l); await p.waitForTimeout(80); await lebar(p, l); await foto(p, 'gelap-' + l); }
       const d = await buka({ viewport: { width: 1280, height: 860 } }); await lebar(d, 'desktop'); await foto(d, 'desktop');
       await d.goto(asas + '#nota'); await d.waitForTimeout(80); await foto(d, 'desktop-nota');
     }),

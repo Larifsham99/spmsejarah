@@ -18,6 +18,12 @@ Halaman utama membina satu pelan kira-kira 20 minit setiap hari: ulangan (atau n
 
 Dalam latih tubi, kapal bergerak mengikut jawapan betul. Pada halaman `#semua-bab`, setiap bab ialah pulau, dan bendera dipacak apabila semua soalan bab itu dijawab betul. Lukisannya ada dalam `src/gambar.js`.
 
+## Halaman Hafal
+
+`#hafal` membantu murid mengingat setiap bab melalui rentak gendang dengan lirik, tarikh penting dan kuiznya, kisah empat babak, ayat ajaib, serta formula dan bengkel jawapan. Kodnya dalam `src/hafal.js` dan kandungannya dalam `data/hafal.json`.
+
+Setiap fakta di situ ada petikan dan halaman yang disemak oleh `npm run semak`. Lirik, ayat ajaib, petua dan formula ialah rekaan, bukan skema rasmi. Keputusan kuiz tarikh tidak mengubah kemajuan soalan atau pelan harian.
+
 ## Maksud status soalan
 
 | Status | Syarat |
@@ -52,8 +58,9 @@ Arahan kedua memerlukan `pdftotext`. Ia membuktikan setiap petikan bukti wujud p
 
 1. Cipta `data/t4-bNN.json` mengikut bentuk `data/t4-b01.json`.
 2. Tambah `"fail"` bagi bab itu dalam `data/bab.json`, dan fail itu dalam `sw.js`.
-3. Lukis gambar bab itu dalam `src/gambar.js`, dan tambah `"ilustrasi"` (tajuk serta bukti halaman) dalam fail babnya.
-4. Jalankan kedua-dua semakan di atas.
+3. Tambah bab itu dalam `data/hafal.json`.
+4. Lukis gambar bab itu dalam `src/gambar.js`, dan tambah `"ilustrasi"` (tajuk serta bukti halaman) dalam fail babnya.
+5. Jalankan kedua-dua semakan di atas.
 
 Gambar ialah lukisan SVG asal, bukan salinan gambar buku teks.
 
@@ -68,6 +75,8 @@ Perkara yang berikut sengaja tidak disoal:
 - Tingkatan 4, hlm. 153 menyatakan Special Constables ditubuhkan pada tahun 1948 semasa Rancangan Briggs dilaksanakan, tetapi hlm. 157 menyatakan rancangan itu dilancarkan pada tahun 1950.
 - Tingkatan 4, hlm. 186 menyatakan PUTERA dan AMCJA bergabung pada Disember 1947, tetapi hlm. 130 menceritakan tindakan bersama mereka pada Julai 1947.
 - Tingkatan 4, hlm. 186 menulis Februari 1954 bagi Persidangan Kebangsaan, tetapi hlm. 191 menulis 1953.
+- Tingkatan 5, hlm. 31 menyebut usul pemisahan Singapura dibentangkan pada 7 Ogos 1965, tetapi hlm. 120 menulis 9 Ogos 1965. Halaman Hafal menggunakan 9 Ogos.
+- Tingkatan 5, hlm. 106 dan 107 tidak selaras tentang tarikh serangan gerila semasa konfrontasi pada tahun 1963.
 - Tingkatan 5, hlm. 142 menulis 1 Januari 1973 bagi penubuhan Barisan Nasional, sedangkan Wikipedia menulis 1 Jun 1974.
 - Tingkatan 5, hlm. 207 menulis Dasar Aparteid dilaksanakan hingga tahun 1999, sedangkan Wikipedia menulis 1994. Tarikh tamatnya tidak ditanya.
 - Tingkatan 5, hlm. 241 menyenaraikan China antara 12 negara pakatan Antartika 1959, sedangkan Wikipedia menyenaraikan Chile; China hanya menyertainya pada 1983. Senarai ini tidak ditanya.
