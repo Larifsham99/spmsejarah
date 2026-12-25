@@ -102,13 +102,29 @@ export function medal(id, skala = 1) {
   return `<g transform="translate(${a} ${a}) scale(${skala})"><clipPath id="${k}"><circle cx="50" cy="50" r="46"/></clipPath><circle cx="50" cy="50" r="50" fill="${D}"/><circle cx="50" cy="50" r="48" fill="${G}"/><g clip-path="url(#${k})">${LUKIS[id]?.() ?? latar(D)}</g></g>`;
 }
 
-// Songket: satu motif bagi setiap soalan. Keadaan: siap (emas), longgar (salah), kini, kosong.
-const MOTIF = [0, 90, 180, 270].map(a => `<path transform="rotate(${a})" d="M0 -14L4.5 -8.5L0 -3L-4.5 -8.5Z"/><path transform="rotate(${a})" d="M7 -7L10.5 -6L6 -2.5L2.5 -6L6 -10.5Z"/>`).join('') + '<path d="M0 -2.4L2.4 0L0 2.4L-2.4 0Z"/>';
-export const motif = (x, y, skala, keadaan) => `<g class="motif ${keadaan}" transform="translate(${x} ${y}) scale(${keadaan === 'kosong' ? skala * .75 : skala})">${keadaan === 'siap' ? MOTIF : '<path d="M0 -12L12 0L0 12L-12 0Z"/>'}</g>`;
-export function kainSongket(keadaan) {
-  const lajur = Math.ceil(keadaan.length / 4), jarak = 380 / lajur;
-  const pucuk = ulang(10, i => { const x = i * 39; return bentuk(`M${x} 260L${x + 19.5} 200L${x + 39} 260Z`, '#e9b94e') + bentuk(`M${x + 7} 260L${x + 19.5} 221L${x + 32} 260Z`, '#3a0619') + bentuk(`M${x + 13} 260L${x + 19.5} 238L${x + 26} 260Z`, '#e9b94e'); });
-  return kotak(0, 0, 390, 270, '#3a0619') + ulang(45, i => kotak(0, i * 6, 390, 1, '#560d27')) + kotak(0, 0, 390, 5, '#e9b94e') + kotak(0, 9, 390, 2, '#e9b94e')
-    + keadaan.map((k, i) => motif(+(5 + jarak * (i % lajur + .5)).toFixed(1), 35 + Math.floor(i / lajur) * 43, Math.min(1.25, jarak / 31), k)).join('')
-    + kotak(0, 192, 390, 2, '#e9b94e') + pucuk + kotak(0, 263, 390, 7, '#e9b94e');
+// Peta pelayaran: pulau ialah bab, kapal ialah murid. Ini gambaran, bukan peta geografi sebenar.
+const DAKWAT = '#2b2413', PASIR = '#f0cf86', MERAH = '#e4472b', DALAM = '#0c3f47', KRIM = '#fff6dd';
+const BENTUK = ['M-52 6C-56 -26 -34 -50 -8 -47C14 -58 44 -42 50 -14C60 12 42 42 16 44C-8 56 -46 40 -52 6Z', 'M-46 16C-60 -8 -44 -42 -16 -46C8 -58 38 -44 46 -20C62 -4 50 34 24 44C-2 56 -34 44 -46 16Z'];
+const BENDERA = `<path d="M30 -30V-66" stroke="${DAKWAT}" stroke-width="3"/><path d="M30 -66L54 -58L30 -49Z" fill="${MERAH}" stroke="${DAKWAT}" stroke-width="1.5"/>`;
+// Pulau dalam ruang -70..70. siap menambah bendera.
+export const pulau = (id, i = 0, siap = false) => {
+  const b = BENTUK[i % 2];
+  return `<path d="${b}" fill="none" stroke="#2d8088" stroke-width="26"/><path d="${b}" fill="none" stroke="#5aa5a4" stroke-width="12"/><path d="${b}" fill="${PASIR}" stroke="${DAKWAT}" stroke-width="2"/><g transform="translate(-37 -38) scale(.74)">${medal(id)}</g>${siap ? BENDERA : ''}`;
+};
+export const kapal = `<path d="M-40 14q10 7 20 0t20 0t20 0t20 0" fill="none" stroke="#9fd0cb" stroke-width="2.5"/><path d="M-34 -6C-28 12 -14 13 4 13C22 13 32 6 38 -12L26 -5H-24Z" fill="#7a3a1c" stroke="${DAKWAT}" stroke-width="1.5"/><path d="M-10 -5V-58M14 -5V-46" stroke="${DAKWAT}" stroke-width="2.4"/><path d="M-11 -56C4 -44 6 -26 0 -10L-30 -12C-20 -26 -14 -40 -11 -56Z" fill="${KRIM}" stroke="${DAKWAT}" stroke-width="1.5"/><path d="M14 -45C26 -36 28 -22 23 -10L4 -10C10 -20 13 -32 14 -45Z" fill="${MERAH}" stroke="${DAKWAT}" stroke-width="1.5"/><path d="M-10 -58l14 -5l-14 -5Z" fill="${MERAH}"/>`;
+const jejak = d => `<path d="${d}" fill="none" stroke="${KRIM}" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>`;
+const ombak = t => t.map(([x, y]) => `<path d="M${x} ${y}q5 -6 10 0q5 -6 10 0" fill="none" stroke="#5aa5a4" stroke-width="1.6"/>`).join('');
+const angin = (x, y) => ulang(24, i => `<path d="M${x} ${y}L${(x + 900 * Math.cos(i * Math.PI / 12)).toFixed(0)} ${(y + 900 * Math.sin(i * Math.PI / 12)).toFixed(0)}" stroke="#2f7b82" stroke-width=".8"/>`);
+const kompas = (x, y, r) => `<g transform="translate(${x} ${y})"><circle r="${r}" fill="none" stroke="${PASIR}" stroke-width="1.4"/><circle r="${r * .8}" fill="none" stroke="${PASIR}" stroke-width=".8"/>${ulang(8, i => { const q = r * (i % 2 ? .62 : .98), k = r * .16; return `<g transform="rotate(${i * 45})"><path d="M0 ${-q}L${k} ${-k}L0 0Z" fill="${i ? PASIR : MERAH}"/><path d="M0 ${-q}L${-k} ${-k}L0 0Z" fill="${DALAM}" stroke="${PASIR}" stroke-width=".7"/></g>`; })}</g>`;
+// Kedudukan empat pulau halaman utama dalam ruang 390×440, dari bawah ke atas.
+export const PELABUHAN = [[92, 306], [298, 280], [92, 100], [298, 74]];
+// kini: 0–3, tempat kapal berlabuh.
+export const petaLaut = kini => `${angin(195, 40)}${ombak([[20, 200], [350, 180], [170, 400], [355, 420], [14, 246], [12, 30]])}${jejak('M146 318C180 336 214 322 246 296M250 252C196 232 214 150 148 118M146 88C176 66 212 60 246 70')}${kompas(195, 36, 22)}<g transform="translate(${kini % 2 ? 206 : 184} ${PELABUHAN[kini][1] + 6}) scale(.78)">${kapal}</g>`;
+// Laluan satu sesi: kapal maju mengikut bilangan jawapan betul. maju: baru sahaja bergerak satu langkah.
+export function pelayaran(betul, jumlah, idA, idB, maju) {
+  const titik = t => [100 + 190 * t, 78 + 80 * t * (1 - t)], [x, y] = titik(betul / jumlah), [x0, y0] = titik(Math.max(0, betul - 1) / jumlah);
+  const pelampung = jumlah > 20 ? jejak('M100 78Q195 118 290 78') : ulang(jumlah + 1, i => { const [a, b] = titik(i / jumlah); return `<circle cx="${a.toFixed(1)}" cy="${b.toFixed(1)}" r="3" fill="${i <= betul ? KRIM : 'none'}" stroke="${KRIM}" stroke-width="1.4"/>`; });
+  return `${angin(195, -30)}${ombak([[120, 34], [236, 30], [180, 126], [20, 132], [340, 134]])}<g transform="translate(40 72) scale(.6)">${pulau(idA)}</g><g transform="translate(350 72) scale(.6)">${pulau(idB, 1, betul === jumlah)}</g>${pelampung}<g transform="translate(${x.toFixed(1)} ${(y - 8).toFixed(1)}) scale(.72)"><g${maju ? ` class="belayar" style="--x:${((x0 - x) / .72).toFixed(1)}px;--y:${((y0 - y) / .72).toFixed(1)}px"` : ''}>${kapal}</g></g>`;
 }
+// Tanda bulat: siap (betul), salah, atau kosong.
+export const tanda = k => `<circle cx="20" cy="20" r="17" fill="${k === 'siap' ? '#b8321a' : 'none'}" stroke="${k === 'salah' ? '#8c2410' : DAKWAT}" stroke-width="2.6"/>${k === 'siap' ? `<path d="M11 20L18 27L29 13" fill="none" stroke="#fff" stroke-width="4"/>` : k === 'salah' ? '<path d="M13 13L27 27M27 13L13 27" stroke="#8c2410" stroke-width="3.6"/>' : `<circle cx="20" cy="20" r="4" fill="${DAKWAT}"/>`}`;
