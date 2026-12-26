@@ -135,3 +135,10 @@ test('kunci hari menggunakan tarikh tempatan', () => {
   assert.equal(e.kunciHari(new Date(2026, 0, 5, 0, 1)), '2026-01-05');
   assert.notEqual(e.kunciHari(new Date(2026, 0, 5, 23, 59)), e.kunciHari(new Date(2026, 0, 6, 0, 0)));
 });
+test('maklum balas: nombor antarabangsa dan aksara khas kekal dalam mesej', () => {
+  const u = new URL(e.pautanWhatsApp(e.mesejMaklum('Cadangan', '  A & B #1 + 50%?\nbaris dua ')));
+  assert.equal(u.origin + u.pathname, 'https://wa.me/60107708277');
+  assert.match(u.searchParams.get('text'), /\*Cadangan\*\nA & B #1 \+ 50%\?\nbaris dua\n\nTerima kasih/);
+  assert.equal(u.hash, '');
+  assert.match(e.mesejLapor({ id: 't4b01-01', soalan: 'Apa?' }, 'Tingkatan 4 Bab 1'), /Tingkatan 4 Bab 1, soalan t4b01-01\*\nApa\?/);
+});

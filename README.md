@@ -24,6 +24,10 @@ Gambar kapal (`gambar/laut.webp`) dijana khas untuk aplikasi ini. Ilustrasi bab 
 
 Setiap fakta di situ ada petikan dan halaman yang disemak oleh `npm run semak`. Lirik, ayat ajaib, petua dan formula ialah rekaan, bukan skema rasmi. Keputusan kuiz tarikh tidak mengubah kemajuan soalan atau pelan harian.
 
+## Maklum balas
+
+`#maklum-balas` dan pautan **Lapor soalan ini** membuka WhatsApp dengan mesej siap tulis. Pengguna sendiri yang menekan hantar; aplikasi tidak menyimpan mesej itu. Nombor penerima dan ayat mesej ada di hujung `src/enjin.js`.
+
 ## Maksud status soalan
 
 | Status | Syarat |
