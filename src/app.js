@@ -10,7 +10,7 @@ const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 const HURUF = 'ABCD', ROM = ['I', 'II', 'III', 'IV'];
 const STATUS = { draf: 'Draf', sumber: 'Ada sumber', guru: 'Disahkan guru' };
 
-let bab, semuaBab, bank, format, senarai, kemajuan, sesi, jam, hasil, latihTamat, paparAmaran = false, kertasId = null, sedia = false, hafal, maklum = { jenis: 'cadangan', teks: '' };
+let bab, semuaBab, bank, format, senarai, kemajuan, sesi, jam, hasil, latihTamat, paparAmaran = false, kertasId = null, sedia = false, hafal, maklum;
 
 const muat = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f); return r.json(); };
 const namaBab = b => `Tingkatan ${b.tingkatan} Bab ${b.bab}`;
@@ -59,7 +59,7 @@ function utama() {
   return `<div class="papan">${LAUT}<div>${pelan()}
 <a class="baris-bab" href="#nota"><b>${esc(bab.tajuk)}</b><span class="kemajuan" aria-label="${st} daripada ${n} soalan dijawab">${st}/${n}</span><i class="aras"><i style="width:${st / n * 100}%"></i></i></a>
 <nav class="pintas" aria-label="Pintasan">${pintas.map(([l, t, bil]) => `<a href="#${l}">${t}${bil ? ` <em>${bil}</em>` : ''}</a>`).join('')}</nav>
-<p class="beritahu">Ada cadangan atau kesilapan? <a href="#maklum-balas">Beritahu kami</a></p></div></div>`;
+<p class="beritahu">Rasa aplikasi ini terbaik? <a href="#maklum-balas">Beritahu kami</a></p></div></div>`;
 }
 
 const balik = '<a class="balik" href="#utama">' + ikon('balik') + 'Utama</a>';
@@ -90,14 +90,17 @@ const sumber = () => `<section class="jalur sempit">${balik}<h1>Sumber dan semak
 ${paparAmaran ? `<div class="amaran" role="alert"><p>Semua kemajuan, draf esei dan keputusan percubaan pada peranti ini akan dipadam.</p><div class="baris"><button class="utama" data-aksi="padamYa">Padam semuanya</button><button data-aksi="padamTidak">Batal</button></div></div>` : ''}</section>`;
 
 // [nama jenis, contoh ayat dalam kotak mesej]
+const PUJIAN = 'Aplikasi ini terbaik! Saya suka guna untuk ulang kaji Sejarah SPM.';
 const MAKLUM = {
+  pujian: ['Pujian', 'Contoh: ' + PUJIAN],
   cadangan: ['Cadangan', 'Contoh: Saya harap ada lebih banyak soalan esei untuk Tingkatan 5.'],
   silap: ['Kesilapan isi', 'Contoh: Nota Bab 3 menulis tahun yang berbeza daripada buku teks hlm. 60.'],
   masalah: ['Masalah aplikasi', 'Contoh: Butang rentak tidak berbunyi pada telefon saya.'],
-  lain: ['Lain-lain', 'Contoh: Halaman Hafal sangat membantu saya ingat tarikh.'],
+  lain: ['Lain-lain', 'Contoh: Bolehkah saya kongsi aplikasi ini dengan kelas saya?'],
 };
+maklum = { jenis: 'pujian', teks: PUJIAN }; // pujian siap ditulis; murid boleh ubah atau terus hantar
 const maklumBalas = () => `<section class="jalur sempit">${balik}<h1>Maklum balas</h1>
-<p>Ada idea, jumpa fakta yang silap, atau ada bahagian yang susah digunakan? Ceritakan kepada kami. Maklum balas anda membantu kami membaiki aplikasi ini untuk semua calon SPM.</p>
+<p>Rasa aplikasi ini terbaik? Hantar sepatah dua kata, kami suka membacanya! Kalau ada idea atau jumpa kesilapan, beritahu juga supaya kami boleh membaikinya.</p>
 <form id="maklum" novalidate><fieldset><legend>Tentang apa?</legend><div class="pilih">${Object.entries(MAKLUM).map(([v, [t]]) => `<label><input type="radio" name="jenis" value="${v}" ${v === maklum.jenis ? 'checked' : ''}>${t}</label>`).join('')}</div></fieldset>
 <div class="bahagian"><label class="tek" for="mesej">Mesej anda</label><textarea id="mesej" name="teks" maxlength="1500" aria-describedby="maklum-status" placeholder="${MAKLUM[maklum.jenis][1]}">${esc(maklum.teks)}</textarea></div>
 <button class="utama">Hantar melalui WhatsApp${ikon('maju')}</button><p id="maklum-status" class="lega" role="status"></p></form>
@@ -130,7 +133,8 @@ function latih() {
   if (latihTamat) {
     const { r, ulang } = latihTamat;
     return `<section class="hero jalur"><div><h1>${r.betul} daripada ${r.jumlah} betul</h1><p>${ulang ? 'Soalan yang salah sudah masuk senarai ulang kaji.' : 'Tiada soalan perlu diulang sekarang.'}</p>
-<div class="baris">${ulang ? `<button class="utama" data-aksi="ulang">Ulang ${ulang} soalan salah</button>` : ''}<button class="${ulang ? '' : 'utama'}" data-aksi="latihBaru">Pilih latihan lain</button></div></div></section>`;
+<div class="baris">${ulang ? `<button class="utama" data-aksi="ulang">Ulang ${ulang} soalan salah</button>` : ''}<button class="${ulang ? '' : 'utama'}" data-aksi="latihBaru">Pilih latihan lain</button></div>
+<p class="beritahu lega">Aplikasi ini membantu anda? <a href="#maklum-balas">Hantar kata-kata anda</a></p></div></section>`;
   }
   if (sesi?.jenis === 'percubaan') return `<section class="jalur sempit"><h1>Percubaan sedang berjalan</h1><p>Masa percubaan masih dikira. Selesaikan percubaan sebelum membuka latih tubi.</p><a class="btn utama" href="#percubaan">Sambung percubaan</a></section>`;
   if (!sesi) {
@@ -314,7 +318,14 @@ app.addEventListener('submit', e => { e.preventDefault(); if (e.target.id === 'm
 app.addEventListener('input', e => { if (e.target.id === 'mesej') maklum.teks = e.target.value; if (e.target.dataset.esei) ubahEsei(d => { d.teks[+e.target.dataset.esei] = e.target.value; }); });
 app.addEventListener('change', e => {
   if (e.target.id === 'bab') { tukarBab(e.target.value); lukis('#bab'); return; }
-  if (e.target.name === 'jenis') { maklum.jenis = e.target.value; document.getElementById('mesej').placeholder = MAKLUM[maklum.jenis][1]; return; }
+  if (e.target.name === 'jenis') { 
+    const m = document.getElementById('mesej');
+    maklum.jenis = e.target.value;
+    m.placeholder = MAKLUM[maklum.jenis][1];
+    // Tukar ayat pujian siap tulis sahaja; jangan sentuh ayat yang ditaip murid.
+    if (maklum.jenis === 'pujian' ? !maklum.teks.trim() : maklum.teks === PUJIAN) m.value = maklum.teks = maklum.jenis === 'pujian' ? PUJIAN : '';
+    return;
+  }
   const i = e.target.dataset.skema;
   if (i !== undefined) {
     const d = ubahEsei(x => { x.tanda[+i] = [...app.querySelectorAll(`[data-skema="${i}"]:checked`)].map(c => +c.value); });

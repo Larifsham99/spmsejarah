@@ -47,7 +47,8 @@ try {
       await p.click('text=Sambung latih tubi'); await p.waitForSelector('.huraian');
       for (let i = 1; i < 10; i++) { await p.click('#terus'); await jawab(p, true); }
       await p.click('#terus');
-      assert.match(await p.textContent('h1'), /9 daripada 10/);
+      assert.match(await p.textContent('h1'), /9 daripada 10/); await foto(p, 'tamat');
+      assert.equal(await p.getAttribute('text=Hantar kata-kata anda', 'href'), '#maklum-balas');
       await p.click('text=Ulang 1 soalan salah');
       await jawab(p, true); await p.click('#terus');
       assert.match(await p.textContent('.hero'), /Tiada soalan perlu diulang/);
@@ -199,11 +200,14 @@ try {
       const p = await buka(), k = p.context();
       await k.route(/wa\.me/, r => r.fulfill({ contentType: 'text/html', body: 'ok' }));
       await p.click('text=Beritahu kami'); await p.waitForSelector('#mesej');
+      assert.ok(await p.isChecked('[value=pujian]')); assert.match(await p.inputValue('#mesej'), /terbaik/); await foto(p, 'pujian');
+      await p.click('text=Cadangan'); assert.equal(await p.inputValue('#mesej'), '');
       await p.click('text=Hantar melalui WhatsApp');
       assert.equal(await p.textContent('#maklum-status'), 'Tulis mesej anda dahulu.'); assert.equal(k.pages().length, 1);
       await p.click('text=Masalah aplikasi'); assert.match(await p.getAttribute('#mesej', 'placeholder'), /rentak/);
-      await p.fill('#mesej', '<b>Butang</b> & bunyi'); await foto(p, 'maklum');
+      await p.click('.pilih >> text=Pujian'); assert.match(await p.inputValue('#mesej'), /terbaik/); await p.fill('#mesej', '<b>Butang</b> & bunyi'); await p.click('text=Masalah aplikasi'); await foto(p, 'maklum');
       const klik = async s => { const [t] = await Promise.all([k.waitForEvent('page'), p.click(s)]); await t.waitForURL(/wa\.me/); const u = new URL(t.url()); await t.close(); assert.equal(u.pathname, '/60107708277'); return u.searchParams.get('text'); };
+      assert.equal(await p.inputValue('#mesej'), '<b>Butang</b> & bunyi', 'ayat murid tidak dibuang');
       assert.match(await klik('text=Hantar melalui WhatsApp'), /\*Masalah aplikasi\*\n<b>Butang<\/b> & bunyi/);
       await p.click('.balik'); await p.click('text=Beritahu kami'); assert.equal(await p.inputValue('#mesej'), '<b>Butang</b> & bunyi', 'draf kekal');
       await p.click('#menu >> text=Latih tubi'); await p.click('text=Mula latih tubi'); await jawab(p, true);
