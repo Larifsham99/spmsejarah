@@ -195,6 +195,22 @@ try {
       assert.deepEqual(p.ralat, []);
       const d = await buka({ viewport: { width: 1280, height: 860 } }); await d.goto(asas + '#hafal'); await d.waitForSelector('#lirik'); await foto(d, 'hafal-desktop');
     }),
+    uji('maklum balas dan lapor soalan membuka WhatsApp', async () => {
+      const p = await buka(), k = p.context();
+      await k.route(/wa\.me/, r => r.fulfill({ contentType: 'text/html', body: 'ok' }));
+      await p.click('text=Beritahu kami'); await p.waitForSelector('#mesej');
+      await p.click('text=Hantar melalui WhatsApp');
+      assert.equal(await p.textContent('#maklum-status'), 'Tulis mesej anda dahulu.'); assert.equal(k.pages().length, 1);
+      await p.click('text=Masalah aplikasi'); assert.match(await p.getAttribute('#mesej', 'placeholder'), /rentak/);
+      await p.fill('#mesej', '<b>Butang</b> & bunyi'); await foto(p, 'maklum');
+      const klik = async s => { const [t] = await Promise.all([k.waitForEvent('page'), p.click(s)]); await t.waitForURL(/wa\.me/); const u = new URL(t.url()); await t.close(); assert.equal(u.pathname, '/60107708277'); return u.searchParams.get('text'); };
+      assert.match(await klik('text=Hantar melalui WhatsApp'), /\*Masalah aplikasi\*\n<b>Butang<\/b> & bunyi/);
+      await p.click('.balik'); await p.click('text=Beritahu kami'); assert.equal(await p.inputValue('#mesej'), '<b>Butang</b> & bunyi', 'draf kekal');
+      await p.click('#menu >> text=Latih tubi'); await p.click('text=Mula latih tubi'); await jawab(p, true);
+      const s = await p.textContent('#soalan'); await foto(p, 'lapor');
+      assert.ok((await klik('text=Lapor soalan ini')).includes(s));
+      assert.deepEqual(p.ralat, []);
+    }),
     uji('menu ditekan sebelum data siap dimuatkan', async () => {
       const p = await buka();
       await p.context().route(/data\/t4-b01/, async r => { await new Promise(t => setTimeout(t, 600)); await r.continue(); });
@@ -221,7 +237,7 @@ try {
     }),
     uji('tiada limpahan pada 360px dan mod gelap', async () => {
       const p = await buka({ viewport: { width: 360, height: 740 }, colorScheme: 'dark' });
-      for (const l of ['utama', 'nota', 'latih', 'kertas2', 'percubaan', 'senarai', 'semua-bab', 'salah', 'kekuatan', 'sumber', 'hafal']) { await p.goto(asas + '#' + l); await p.waitForTimeout(80); await lebar(p, l); await foto(p, 'gelap-' + l); }
+      for (const l of ['utama', 'nota', 'latih', 'kertas2', 'percubaan', 'senarai', 'semua-bab', 'salah', 'kekuatan', 'sumber', 'maklum-balas', 'hafal']) { await p.goto(asas + '#' + l); await p.waitForTimeout(80); await lebar(p, l); await foto(p, 'gelap-' + l); }
       const d = await buka({ viewport: { width: 1280, height: 860 } }); await lebar(d, 'desktop'); await foto(d, 'desktop');
       await d.goto(asas + '#nota'); await d.waitForTimeout(80); await foto(d, 'desktop-nota');
     }),

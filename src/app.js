@@ -1,4 +1,4 @@
-import { sediaSoalan, kocok, statusSoalan, pilihPercubaan, kiraMarkah, catatJawapan, perluUlang, pencapaian, tandaTeka, binaPelan, kunciHari } from './enjin.js';
+import { sediaSoalan, kocok, statusSoalan, pilihPercubaan, kiraMarkah, catatJawapan, perluUlang, pencapaian, tandaTeka, binaPelan, kunciHari, pautanWhatsApp, mesejMaklum, mesejLapor } from './enjin.js';
 import { bukaStoran } from './storan.js';
 import { binaHafal } from './hafal.js';
 import { ikon } from './gambar.js';
@@ -10,7 +10,7 @@ const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 const HURUF = 'ABCD', ROM = ['I', 'II', 'III', 'IV'];
 const STATUS = { draf: 'Draf', sumber: 'Ada sumber', guru: 'Disahkan guru' };
 
-let bab, semuaBab, bank, format, senarai, kemajuan, sesi, jam, hasil, latihTamat, paparAmaran = false, kertasId = null, sedia = false, hafal;
+let bab, semuaBab, bank, format, senarai, kemajuan, sesi, jam, hasil, latihTamat, paparAmaran = false, kertasId = null, sedia = false, hafal, maklum = { jenis: 'cadangan', teks: '' };
 
 const muat = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f); return r.json(); };
 const namaBab = b => `Tingkatan ${b.tingkatan} Bab ${b.bab}`;
@@ -58,7 +58,8 @@ function utama() {
   const pintas = [['hafal', 'Hafal'], ['semua-bab', '20 bab'], ['salah', 'Soalan salah', ulang], ['kekuatan', 'Kekuatan'], ['sumber', 'Sumber']];
   return `<div class="papan">${LAUT}<div>${pelan()}
 <a class="baris-bab" href="#nota"><b>${esc(bab.tajuk)}</b><span class="kemajuan" aria-label="${st} daripada ${n} soalan dijawab">${st}/${n}</span><i class="aras"><i style="width:${st / n * 100}%"></i></i></a>
-<nav class="pintas" aria-label="Pintasan">${pintas.map(([l, t, bil]) => `<a href="#${l}">${t}${bil ? ` <em>${bil}</em>` : ''}</a>`).join('')}</nav></div></div>`;
+<nav class="pintas" aria-label="Pintasan">${pintas.map(([l, t, bil]) => `<a href="#${l}">${t}${bil ? ` <em>${bil}</em>` : ''}</a>`).join('')}</nav>
+<p class="beritahu">Ada cadangan atau kesilapan? <a href="#maklum-balas">Beritahu kami</a></p></div></div>`;
 }
 
 const balik = '<a class="balik" href="#utama">' + ikon('balik') + 'Utama</a>';
@@ -84,9 +85,29 @@ const sumber = () => `<section class="jalur sempit">${balik}<h1>Sumber dan semak
 <p>${(() => { const g = bank.filter(q => statusSoalan(q) === 'guru').length; return g ? `${g} daripada ${bank.length} soalan telah disahkan guru.` : 'Semua soalan berstatus “Ada sumber”. Belum ada yang disahkan guru.'; })()} Aplikasi ini bukan keluaran KPM.</p>
 <p>Dalam halaman Hafal, lirik, ayat ajaib, petua dan formula ialah rekaan untuk membantu ingatan, bukan skema rasmi.</p>
 <p>Gambar kapal layar dan gambar setiap bab dijana komputer khas untuk aplikasi ini. Semuanya gambaran, bukan foto atau salinan tepat; butirannya boleh berbeza daripada yang sebenar. Nombor halaman menunjukkan tempat subjeknya disebut dalam buku teks.</p>
-<div class="baris"><a class="btn" href="#senarai">Semak semua soalan</a></div>
+<div class="baris"><a class="btn" href="#senarai">Semak semua soalan</a><a class="btn" href="#maklum-balas">Beri maklum balas</a></div>
 <h2>Kemajuan saya</h2><p>Kemajuan disimpan dalam pelayar pada peranti ini sahaja.</p><button data-aksi="padam">Padam kemajuan saya</button>
 ${paparAmaran ? `<div class="amaran" role="alert"><p>Semua kemajuan, draf esei dan keputusan percubaan pada peranti ini akan dipadam.</p><div class="baris"><button class="utama" data-aksi="padamYa">Padam semuanya</button><button data-aksi="padamTidak">Batal</button></div></div>` : ''}</section>`;
+
+// [nama jenis, contoh ayat dalam kotak mesej]
+const MAKLUM = {
+  cadangan: ['Cadangan', 'Contoh: Saya harap ada lebih banyak soalan esei untuk Tingkatan 5.'],
+  silap: ['Kesilapan isi', 'Contoh: Nota Bab 3 menulis tahun yang berbeza daripada buku teks hlm. 60.'],
+  masalah: ['Masalah aplikasi', 'Contoh: Butang rentak tidak berbunyi pada telefon saya.'],
+  lain: ['Lain-lain', 'Contoh: Halaman Hafal sangat membantu saya ingat tarikh.'],
+};
+const maklumBalas = () => `<section class="jalur sempit">${balik}<h1>Maklum balas</h1>
+<p>Ada idea, jumpa fakta yang silap, atau ada bahagian yang susah digunakan? Ceritakan kepada kami. Maklum balas anda membantu kami membaiki aplikasi ini untuk semua calon SPM.</p>
+<form id="maklum" novalidate><fieldset><legend>Tentang apa?</legend><div class="pilih">${Object.entries(MAKLUM).map(([v, [t]]) => `<label><input type="radio" name="jenis" value="${v}" ${v === maklum.jenis ? 'checked' : ''}>${t}</label>`).join('')}</div></fieldset>
+<div class="bahagian"><label class="tek" for="mesej">Mesej anda</label><textarea id="mesej" name="teks" maxlength="1500" aria-describedby="maklum-status" placeholder="${MAKLUM[maklum.jenis][1]}">${esc(maklum.teks)}</textarea></div>
+<button class="utama">Hantar melalui WhatsApp${ikon('maju')}</button><p id="maklum-status" class="lega" role="status"></p></form>
+<p class="kecil">WhatsApp akan dibuka dengan mesej yang sudah siap ditulis. Semak dahulu, kemudian tekan hantar. Kami akan nampak nombor telefon anda, sama seperti mesej WhatsApp biasa.</p></section>`;
+function hantarMaklum() {
+  const kosong = !maklum.teks.trim();
+  document.getElementById('maklum-status').textContent = kosong ? 'Tulis mesej anda dahulu.' : 'Tekan hantar dalam WhatsApp untuk menghantar mesej anda. Terima kasih!';
+  if (kosong) document.getElementById('mesej').focus();
+  else open(pautanWhatsApp(mesejMaklum(MAKLUM[maklum.jenis][0], maklum.teks)), '_blank', 'noopener');
+}
 
 // Jalur gelap di atas soalan. Pangkah tidak menamatkan sesi; ia boleh disambung dari halaman utama.
 const pita = (tajuk, kanan, gambar = '') => `<div class="pita ${gambar && 'bergambar'}">${gambar}<div class="atas"><a href="#utama" aria-label="Kembali ke halaman utama">${ikon('tutup')}</a><b>${tajuk}</b>${kanan}</div><i class="garis" role="img" aria-label="Soalan ${sesi.i + 1} daripada ${sesi.soalan.length}"><i style="width:${(sesi.i + 1) / sesi.soalan.length * 100}%"></i></i></div>`;
@@ -128,7 +149,7 @@ ${sudah ? `<div class="huraian" role="status"><h3 class="${j === q.jawapan ? 'be
 <div class="baris seterusnya"><button class="utama" id="terus" data-aksi="seterus">${sesi.i + 1 < sesi.soalan.length ? 'Soalan seterusnya' : 'Lihat keputusan'}${ikon('maju')}</button>${j === q.jawapan ? (sesi.teka ?? []).includes(q.id) ? '<span class="kecil" role="status">Soalan ini akan diulang esok.</span>' : '<button data-aksi="teka">Saya meneka, ulang esok</button>' : ''}</div>` : ''}
 <button class="henti" data-aksi="henti">Tamatkan latihan</button></section>`;
 }
-const sumberTeks = q => `<p class="kecil">${namaBab(cariBab(q.bab))}. Buku teks hlm. ${halaman(q.bukti)}. ${STATUS[statusSoalan(q)]}.${q.jenis === 'tafsiran' ? ' Jawapan ini ialah tafsiran berdasarkan fakta di halaman tersebut.' : ''}</p>`;
+const sumberTeks = q => `<p class="kecil">${namaBab(cariBab(q.bab))}. Buku teks hlm. ${halaman(q.bukti)}. ${STATUS[statusSoalan(q)]}.${q.jenis === 'tafsiran' ? ' Jawapan ini ialah tafsiran berdasarkan fakta di halaman tersebut.' : ''} <a href="${esc(pautanWhatsApp(mesejLapor(q, namaBab(cariBab(q.bab)))))}" target="_blank" rel="noopener">Lapor soalan ini</a></p>`;
 
 const masa = () => { const s = Math.max(0, Math.ceil((sesi.tamat - Date.now()) / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 function percubaan() {
@@ -175,7 +196,7 @@ ${d.buka ? '<p class="kecil">Satu isi dikira satu markah, sehingga had markah so
 const senaraiPapar = () => `<section class="jalur sempit"><h1>Semakan soalan</h1><p>Halaman ini untuk guru atau penyemak. Bandingkan setiap jawapan dengan buku teks pada halaman yang ditunjukkan.</p>${pilihBab()}
 ${bab.soalan.map(q => `<details><summary>${esc(q.id.slice(6))}. ${esc(q.soalan)}</summary><div>${q.pernyataan ? `<ul class="rom">${q.pernyataan.map((p, i) => `<li><b>${ROM[i]}</b><span>${esc(p)}</span></li>`).join('')}</ul>` : ''}<p><b>Jawapan: ${esc(q.pilihan[q.jawapan])}</b><br>Pilihan lain: ${q.pilihan.filter((_, i) => i !== q.jawapan).map(esc).join('; ')}</p><p>${esc(q.huraian)}</p>${q.bukti.map(b => `<blockquote>“${esc(b.petikan)}” (hlm. ${b.ms})</blockquote>`).join('')}<p class="kecil">Subtopik ${q.sub}, aras ${q.aras}. ${STATUS[statusSoalan(q)]}${q.semakan ? `: ${esc(q.semakan.nama)}, ${esc(q.semakan.tarikh)}` : ''}.</p></div></details>`).join('')}</section>`;
 
-const PAPARAN = { utama, nota, latih, kertas2, percubaan, senarai: senaraiPapar, 'semua-bab': semuaBabPapar, salah, kekuatan, sumber, hafal: () => hafal.papar() };
+const PAPARAN = { utama, nota, latih, kertas2, percubaan, senarai: senaraiPapar, 'semua-bab': semuaBabPapar, salah, kekuatan, sumber, 'maklum-balas': maklumBalas, hafal: () => hafal.papar() };
 const MENU = ['utama', 'nota', 'latih', 'kertas2', 'percubaan'];
 const laluan = () => PAPARAN[location.hash.slice(1)] ? location.hash.slice(1) : 'utama';
 
@@ -289,10 +310,11 @@ const AKSI = {
 };
 
 app.addEventListener('click', e => { const b = e.target.closest('[data-aksi]'); if (b && !b.disabled) AKSI[b.dataset.aksi](b); });
-app.addEventListener('submit', e => { e.preventDefault(); const { n, s } = tapis(); mulaLatih(kocok(s).slice(0, n)); });
-app.addEventListener('input', e => { if (e.target.dataset.esei) ubahEsei(d => { d.teks[+e.target.dataset.esei] = e.target.value; }); });
+app.addEventListener('submit', e => { e.preventDefault(); if (e.target.id === 'maklum') { hantarMaklum(); return; } const { n, s } = tapis(); mulaLatih(kocok(s).slice(0, n)); });
+app.addEventListener('input', e => { if (e.target.id === 'mesej') maklum.teks = e.target.value; if (e.target.dataset.esei) ubahEsei(d => { d.teks[+e.target.dataset.esei] = e.target.value; }); });
 app.addEventListener('change', e => {
   if (e.target.id === 'bab') { tukarBab(e.target.value); lukis('#bab'); return; }
+  if (e.target.name === 'jenis') { maklum.jenis = e.target.value; document.getElementById('mesej').placeholder = MAKLUM[maklum.jenis][1]; return; }
   const i = e.target.dataset.skema;
   if (i !== undefined) {
     const d = ubahEsei(x => { x.tanda[+i] = [...app.querySelectorAll(`[data-skema="${i}"]:checked`)].map(c => +c.value); });

@@ -104,3 +104,8 @@ export function binaPelan(kemajuan, semuaBab, babPilihan, esei = {}, kini = Date
     ...(k2 ? [{ jenis: 'kertas2', ...k2, minit: 5 }] : []),
   ].map(t => ({ ...t, siap: false }));
 }
+
+// Maklum balas dihantar oleh pengguna sendiri melalui WhatsApp; aplikasi tidak menyimpan atau menghantar apa-apa.
+export const pautanWhatsApp = teks => `https://wa.me/60107708277?text=${encodeURIComponent(teks)}`;
+export const mesejMaklum = (jenis, teks) => `Salam, saya pengguna aplikasi Sejarah SPM.\n\n*${jenis}*\n${teks.trim()}\n\nTerima kasih.`;
+export const mesejLapor = (q, bab) => `Salam, saya nak lapor satu soalan dalam aplikasi Sejarah SPM.\n\n*${bab}, soalan ${q.id}*\n${q.soalan}\n\nYang saya rasa silap: `;
