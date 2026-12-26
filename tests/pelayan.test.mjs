@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 import { buatPelayan } from '../server/src/api.js';
+import { kotak, butirSoalan, HAD } from '../src/cadangan.js';
 
 // D1 palsu di atas SQLite sebenar.
 const d1 = () => {
@@ -19,11 +20,11 @@ const d1 = () => {
   };
   return { prepare, batch: async L => { for (const s of L) await s.run(); } };
 };
-const TOKEN = 'token-ujian-0123456789';
+const ASAL = 'https://laman.test', TOKEN = 'token-ujian-0123456789';
 const sedia = (lain = {}) => {
-  const env = { DB: d1(), ADMIN_TOKEN: TOKEN, LAMAN: 'https://laman.test/app/', ...lain }, w = buatPelayan('<h1>admin</h1>');
-  const minta = async (l, t, b) => {
-    const r = await w.fetch(new Request('https://s.test' + l, { method: b === undefined ? 'GET' : 'POST', body: b === undefined ? undefined : typeof b === 'string' ? b : JSON.stringify(b), headers: t ? { authorization: 'Bearer ' + t } : {} }), env);
+  const env = { DB: d1(), ADMIN_TOKEN: TOKEN, LAMAN: 'https://laman.test/app/', ASAL_DIBENARKAN: ASAL, ...lain }, w = buatPelayan('<h1>admin</h1>');
+  const minta = async (l, t, b, asal = ASAL) => {
+    const r = await w.fetch(new Request('https://s.test' + l, { method: b === undefined ? 'GET' : 'POST', body: b === undefined ? undefined : typeof b === 'string' ? b : JSON.stringify(b), headers: { origin: asal, ...(t ? { authorization: 'Bearer ' + t } : {}) } }), env);
     return { status: r.status, kepala: r.headers, ...(r.headers.get('content-type')?.includes('json') ? await r.json() : {}) };
   };
   return { minta, masuk: async () => (await minta('/api/admin/log-masuk', TOKEN, {})).sesi };
@@ -31,7 +32,7 @@ const sedia = (lain = {}) => {
 
 test('admin tertutup tanpa log masuk, dan token salah atau pendek ditolak', async () => {
   const { minta } = sedia();
-  for (const l of ['semakan', 'jualan']) for (const t of [undefined, 'salah', 's_salah', TOKEN]) {
+  for (const l of ['semakan', 'jualan', 'cadangan']) for (const t of [undefined, 'salah', 's_salah', TOKEN]) {
     assert.equal((await minta('/api/admin/' + l, t)).status, 401);
     assert.equal((await minta('/api/admin/' + l, t, {})).status, 401);
   }
@@ -90,4 +91,58 @@ test('jualan: jumlah ikut tarikh Malaysia, ubah, cari, muka seterusnya dan padam
   for (let i = 0; i < 50; i++) await simpan({ nama: 'n' + i });
   const a = await ambil(), b = await ambil('?langkau=50');
   assert.deepEqual([a.senarai.length, a.lagi, b.senarai.length, b.lagi], [50, true, 2, false]);
+});
+
+const simpanan = () => { const m = {}; return { getItem: k => m[k] ?? null, setItem: (k, v) => { m[k] = v; } }; };
+const C = (id, x = {}) => ({ id, masa: '2026-12-26T01:00:00.000Z', jenis: 'Cadangan', mesej: 'hai', soalan: null, ...x });
+test('laporan daripada aplikasi sampai ke admin, dan hantar dua kali tidak berganda', async () => {
+  const { minta, masuk } = sedia();
+  const p = kotak({ alamat: 'https://s.test/api/cadangan', simpanan: simpanan(), ambil: async (_, o) => { await minta('/api/cadangan', null, o.body); const r = await minta('/api/cadangan', null, o.body); return { ok: r.status === 200, status: r.status }; } });
+  const q = { id: 't4b01-23', soalan: 'S?', pernyataan: ['Raja', 'Rakyat'], pilihan: ['w', 'x', 'y', 'z'], jawapan: 1 };
+  assert.equal(await p.tambah('Soalan silap', '<b>salah</b>', butirSoalan(q, 0)), 'sampai');
+  assert.deepEqual(p.baca(), []);
+  const r = await minta('/api/admin/cadangan', await masuk());
+  assert.equal(r.senarai.length, 1);
+  assert.deepEqual([r.senarai[0].mesej, r.senarai[0].status, r.senarai[0].soalan], ['<b>salah</b>', 'baru', { rujuk: 't4b01-23', soalan: 'S?\nI. Raja\nII. Rakyat', pilihan: ['w', 'x', 'y', 'z'], jawapan: 'B', dipilih: 'A' }]);
+});
+test('cadangan: asal, had kadar, data rosak dan mesej panjang', async () => {
+  const { minta, masuk } = sedia(), kepala = async asal => (await minta('/api/cadangan', null, C('a'), asal)).kepala.get('access-control-allow-origin');
+  assert.deepEqual([await kepala(ASAL), await kepala('https://jahat.test')], [ASAL, null]);
+  for (const b of ['rosak', 'null', '[]', C(''), C('x', { mesej: ' ' }), C('x', { mesej: 5 }), 'a'.repeat(40000)]) assert.equal((await minta('/api/cadangan', null, b)).status, 400);
+  await minta('/api/cadangan', null, C('p', { mesej: 'a'.repeat(5000), jenis: 'Entah', masa: '2999-01-01' }));
+  const [z] = (await minta('/api/admin/cadangan?q=aaa', await masuk())).senarai;
+  assert.deepEqual([z.mesej.length, z.jenis], [1000, 'Lain-lain']); assert.ok(z.masa <= Date.now());
+  assert.equal((await minta('/api/cadangan')).status, 404);
+  assert.equal((await sedia({ HAD: { limit: async () => ({ success: false }) } }).minta('/api/cadangan', null, C('a'))).status, 429);
+});
+test('cadangan: status, catatan, tapis, muka seterusnya dan padam', async () => {
+  const { minta, masuk } = sedia(), t = await masuk(), ambil = (q = '') => minta('/api/admin/cadangan' + q, t);
+  for (let i = 0; i < 55; i++) await minta('/api/cadangan', null, C('i' + i, { jenis: i ? 'Cadangan' : 'Tak faham' }));
+  const a = await ambil(), b = await ambil('?langkau=50');
+  assert.deepEqual([a.senarai.length, a.lagi, b.senarai.length, b.lagi], [50, true, 5, false]);
+  assert.equal((await ambil('?jenis=Tak+faham')).senarai.length, 1);
+  assert.equal((await minta('/api/admin/cadangan', t, { id: 'i7', status: 'siap', catatan: 'dibetulkan' })).status, 200);
+  assert.equal((await minta('/api/admin/cadangan', t, { id: 'i7', status: 'entah' })).status, 400);
+  const s = await ambil('?status=siap');
+  assert.deepEqual([s.senarai[0].id, s.senarai[0].catatan, s.kira], ['i7', 'dibetulkan', { baru: 54, buat: 0, siap: 1 }]);
+  assert.equal((await minta('/api/admin/cadangan-padam', t, { id: 'i7' })).status, 200);
+  assert.equal((await minta('/api/admin/cadangan-padam', t, { id: 'i7' })).status, 404);
+});
+test('kotak cadangan: kekal apabila gagal, dihantar kemudian, dan mesej ditolak tidak menyekat yang lain', async () => {
+  const sampai = [];
+  let mod = 'putus';
+  const p = kotak({ alamat: 'https://x', simpanan: simpanan(), ambil: async (_, o) => {
+    const z = JSON.parse(o.body);
+    if (mod === 'putus') throw new Error();
+    if (mod === 500 || z.mesej === 'tolak') return { ok: false, status: mod === 500 ? 500 : 400 };
+    sampai.push(z.mesej); return { ok: true, status: 200 };
+  } });
+  assert.equal(await p.tambah('Cadangan', 'tolak'), 'simpan'); mod = 500;
+  assert.equal(await p.tambah('Cadangan', 'a'.repeat(HAD + 5)), 'simpan'); mod = 'ok';
+  await p.hantar();
+  assert.deepEqual([sampai.length, sampai[0].length, p.baca().length], [1, HAD, 1]);
+  assert.deepEqual(await Promise.all([p.tambah('Cadangan', '1'), p.tambah('Cadangan', '2')]), ['sampai', 'sampai']);
+  assert.deepEqual(sampai.slice(1), ['1', '2']);
+  assert.equal(await kotak({ alamat: '', simpanan: simpanan(), ambil: () => assert.fail() }).tambah('Cadangan', 'x'), 'simpan');
+  assert.equal(await kotak({ alamat: '', simpanan: null }).tambah('Cadangan', 'x'), 'gagal');
 });

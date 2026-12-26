@@ -2,6 +2,7 @@ import { sediaSoalan, kocok, statusSoalan, pilihPercubaan, kiraMarkah, catatJawa
 import { bukaStoran } from './storan.js';
 import { binaHafal } from './hafal.js';
 import { ikon } from './gambar.js';
+import { borang, butirSoalan, mulaCadangan } from './cadangan.js';
 
 const app = document.getElementById('app'), pilBab = document.getElementById('pil-bab');
 document.querySelectorAll('[data-ikon]').forEach(e => e.insertAdjacentHTML(e.dataset.letak ?? 'afterbegin', ikon(e.dataset.ikon)));
@@ -55,7 +56,7 @@ function pelan() {
 
 function utama() {
   const ulang = perluUlang(kemajuan, bank).length, n = bab.soalan.length, st = bab.soalan.filter(q => kemajuan[q.id]).length;
-  const pintas = [['hafal', 'Hafal'], ['semua-bab', '20 bab'], ['salah', 'Soalan salah', ulang], ['kekuatan', 'Kekuatan'], ['sumber', 'Sumber']];
+  const pintas = [['hafal', 'Hafal'], ['semua-bab', '20 bab'], ['salah', 'Soalan salah', ulang], ['kekuatan', 'Kekuatan'], ['sumber', 'Sumber'], ['cadangan', 'Cadangan']];
   return `<div class="papan">${LAUT}<div>${pelan()}
 <a class="baris-bab" href="#nota"><b>${esc(bab.tajuk)}</b><span class="kemajuan" aria-label="${st} daripada ${n} soalan dijawab">${st}/${n}</span><i class="aras"><i style="width:${st / n * 100}%"></i></i></a>
 <nav class="pintas" aria-label="Pintasan">${pintas.map(([l, t, bil]) => `<a href="#${l}">${t}${bil ? ` <em>${bil}</em>` : ''}</a>`).join('')}</nav></div></div>`;
@@ -87,6 +88,14 @@ const sumber = () => `<section class="jalur sempit">${balik}<h1>Sumber dan semak
 <div class="baris"><a class="btn" href="#senarai">Semak semua soalan</a></div>
 <h2>Kemajuan saya</h2><p>Kemajuan disimpan dalam pelayar pada peranti ini sahaja.</p><button data-aksi="padam">Padam kemajuan saya</button>
 ${paparAmaran ? `<div class="amaran" role="alert"><p>Semua kemajuan, draf esei dan keputusan percubaan pada peranti ini akan dipadam.</p><div class="baris"><button class="utama" data-aksi="padamYa">Padam semuanya</button><button data-aksi="padamTidak">Batal</button></div></div>` : ''}</section>`;
+
+const cadangan = () => `<section class="jalur sempit">${balik}<h1>Cadangan</h1><p>Jumpa soalan silap, ada bahagian yang tidak difahami, atau mahu cadangkan sesuatu? Tulis di sini.</p><div id="kotak"></div></section>`;
+// Borang dipasang apabila bahagian ini dibuka. d: jawapan murid.
+const lapor = (q, d) => `<details class="lapor" data-lapor="${q.id}" data-pilih="${d ?? ''}"><summary>Soalan ini silap? Lapor</summary><div></div></details>`;
+function pasangLapor(e) {
+  const { lapor: id, pilih } = e.dataset, q = [...(sesi?.soalan ?? []), ...(hasil?.soalan ?? []), ...bab.kertas2].find(x => x.id === id);
+  borang(e.lastElementChild, butirSoalan(q, pilih === '' ? undefined : +pilih));
+}
 
 // Jalur gelap di atas soalan. Pangkah tidak menamatkan sesi; ia boleh disambung dari halaman utama.
 const pita = (tajuk, kanan, gambar = '') => `<div class="pita ${gambar && 'bergambar'}">${gambar}<div class="atas"><a href="#utama" aria-label="Kembali ke halaman utama">${ikon('tutup')}</a><b>${tajuk}</b>${kanan}</div><i class="garis" role="img" aria-label="Soalan ${sesi.i + 1} daripada ${sesi.soalan.length}"><i style="width:${(sesi.i + 1) / sesi.soalan.length * 100}%"></i></i></div>`;
@@ -125,7 +134,7 @@ ${pilihBab()}<form id="borang"><fieldset><legend>Subtopik</legend><div class="pi
   return `${pita(namaSesi(), `<span aria-hidden="true">${sesi.i + 1}/${sesi.soalan.length}</span>`, LAUT)}<section class="jalur sempit">${badan(q)}
 <div class="opsyen" role="group" aria-labelledby="soalan">${q.pilihan.map((p, i) => `<button data-aksi="jawab" data-i="${i}" ${sudah ? 'disabled' : ''} class="${sudah ? i === q.jawapan ? 'betul' : i === j ? 'salah' : '' : ''}"><b>${HURUF[i]}</b><span>${esc(p)}</span><span>${sudah ? i === q.jawapan ? 'Betul' : i === j ? 'Pilihan anda' : '' : ''}</span></button>`).join('')}</div>
 ${sudah ? `<div class="huraian" role="status"><h3 class="${j === q.jawapan ? 'betul' : 'salah'}">${j === q.jawapan ? 'Betul' : 'Belum tepat'}</h3><p>${esc(q.huraian)}</p>${sumberTeks(q)}</div>
-<div class="baris seterusnya"><button class="utama" id="terus" data-aksi="seterus">${sesi.i + 1 < sesi.soalan.length ? 'Soalan seterusnya' : 'Lihat keputusan'}${ikon('maju')}</button>${j === q.jawapan ? (sesi.teka ?? []).includes(q.id) ? '<span class="kecil" role="status">Soalan ini akan diulang esok.</span>' : '<button data-aksi="teka">Saya meneka, ulang esok</button>' : ''}</div>` : ''}
+<div class="baris seterusnya"><button class="utama" id="terus" data-aksi="seterus">${sesi.i + 1 < sesi.soalan.length ? 'Soalan seterusnya' : 'Lihat keputusan'}${ikon('maju')}</button>${j === q.jawapan ? (sesi.teka ?? []).includes(q.id) ? '<span class="kecil" role="status">Soalan ini akan diulang esok.</span>' : '<button data-aksi="teka">Saya meneka, ulang esok</button>' : ''}</div>${lapor(q, j)}` : ''}
 <button class="henti" data-aksi="henti">Tamatkan latihan</button></section>`;
 }
 const sumberTeks = q => `<p class="kecil">${namaBab(cariBab(q.bab))}. Buku teks hlm. ${halaman(q.bukti)}. ${STATUS[statusSoalan(q)]}.${q.jenis === 'tafsiran' ? ' Jawapan ini ialah tafsiran berdasarkan fakta di halaman tersebut.' : ''}</p>`;
@@ -137,7 +146,7 @@ function percubaan() {
     const { r, soalan, jawab } = hasil, salah = soalan.filter(q => jawab[q.id] !== q.jawapan);
     return `<section class="hero jalur" style="display:block"><h1>Keputusan percubaan</h1><p class="angka besar">${r.betul}/${r.jumlah}</p><p>${r.peratus}% betul${r.kosong ? `, ${r.kosong} soalan tidak dijawab` : ''}. ${hasil.tamatMasa ? 'Masa telah tamat.' : ''}</p><div class="baris"><button class="utama" data-aksi="percubaanBaru">Cuba kertas lain</button>${salah.length ? '<a class="btn" href="#latih">Pergi ke latih tubi</a>' : ''}</div></section>
 <section class="jalur sempit"><h2>Keputusan mengikut bab</h2><div class="kad">${semuaBab.map(b => [b, kiraMarkah(soalan.filter(q => q.bab === b.id), jawab)]).filter(([, x]) => x.jumlah).map(([b, x]) => `<div class="bar"><span>${namaBab(b)}: ${esc(b.tajuk)}</span><span>${x.betul}/${x.jumlah}</span><i class="aras"><i style="width:${x.peratus}%"></i></i></div>`).join('')}</div>
-<h2>${salah.length ? 'Soalan yang perlu disemak' : 'Semua jawapan betul'}</h2>${salah.map(q => `<details><summary>${esc(q.soalan)}</summary><div>${q.pernyataan ? `<ul class="rom">${q.pernyataan.map((p, i) => `<li><b>${ROM[i]}</b><span>${esc(p)}</span></li>`).join('')}</ul>` : ''}<p>Jawapan anda: ${jawab[q.id] === undefined ? 'tidak dijawab' : esc(q.pilihan[jawab[q.id]])}</p><p><b>Jawapan betul: ${esc(q.pilihan[q.jawapan])}</b></p><p>${esc(q.huraian)}</p>${sumberTeks(q)}</div></details>`).join('')}</section>`;
+<h2>${salah.length ? 'Soalan yang perlu disemak' : 'Semua jawapan betul'}</h2>${salah.map(q => `<details><summary>${esc(q.soalan)}</summary><div>${q.pernyataan ? `<ul class="rom">${q.pernyataan.map((p, i) => `<li><b>${ROM[i]}</b><span>${esc(p)}</span></li>`).join('')}</ul>` : ''}<p>Jawapan anda: ${jawab[q.id] === undefined ? 'tidak dijawab' : esc(q.pilihan[jawab[q.id]])}</p><p><b>Jawapan betul: ${esc(q.pilihan[q.jawapan])}</b></p><p>${esc(q.huraian)}</p>${sumberTeks(q)}${lapor(q, jawab[q.id])}</div></details>`).join('')}</section>`;
   }
   if (sesi?.jenis !== 'percubaan') return `<section class="jalur sempit"><h1>Percubaan Kertas 1</h1><p>${f.soalan} soalan objektif dalam ${f.minit} minit. Nisbah aras rendah, sederhana dan tinggi ialah ${f.aras}, sama seperti format SPM.</p><p>Soalan dicampur daripada ${semuaBab.map(namaBab).join(', ')}. Kertas SPM sebenar meliputi semua bab.</p>
 ${sesi ? '<p>Latih tubi yang belum selesai akan ditamatkan apabila anda bermula.</p>' : ''}<button class="utama" data-aksi="mulaPercubaan">Mula percubaan</button>
@@ -169,13 +178,13 @@ function kertas2() {
   return `<section class="jalur sempit"><div class="atas"><button data-aksi="tutupEsei">Semua soalan Kertas 2</button><span class="masa" id="jumlah">${d.buka ? `${k.soalan.reduce((n, _, i) => n + markahSkema(k, i, d), 0)}/${jum}` : `${jum} markah`}</span></div><h1>${esc(k.tajuk)}</h1>
 ${k.soalan.map((s, i) => `<div class="bahagian"><label class="tek" for="esei-${i}">(${'abc'[i]}) ${esc(s.teks)} [${s.markah} markah]</label><textarea id="esei-${i}" data-esei="${i}" placeholder="Tulis jawapan anda">${esc(d.teks?.[i] ?? '')}</textarea>
 ${d.buka ? `<div class="skema"><h3>Tanda isi yang ada dalam jawapan anda</h3>${s.skema.map((x, n) => `<label><input type="checkbox" data-skema="${i}" value="${n}" ${d.tanda?.[i]?.includes(n) ? 'checked' : ''}><span>${esc(x.isi)}</span>${x.bukti ? ms(x.bukti) : '<span class="kecil">Cadangan</span>'}</label>`).join('')}</div>` : ''}</div>`).join('')}
-${d.buka ? '<p class="kecil">Satu isi dikira satu markah, sehingga had markah soalan. Ini panduan semakan sendiri, bukan skema rasmi. Isi bertanda “Cadangan” ialah contoh pendapat; minta guru menilai jawapan lain.</p>' : '<button class="utama" data-aksi="skema">Tunjuk skema</button>'}</section>`;
+${d.buka ? '<p class="kecil">Satu isi dikira satu markah, sehingga had markah soalan. Ini panduan semakan sendiri, bukan skema rasmi. Isi bertanda “Cadangan” ialah contoh pendapat; minta guru menilai jawapan lain.</p>' : '<button class="utama" data-aksi="skema">Tunjuk skema</button>'}${lapor(k)}</section>`;
 }
 
 const senaraiPapar = () => `<section class="jalur sempit"><h1>Semakan soalan</h1><p>Halaman ini untuk guru atau penyemak. Bandingkan setiap jawapan dengan buku teks pada halaman yang ditunjukkan.</p>${pilihBab()}
 ${bab.soalan.map(q => `<details><summary>${esc(q.id.slice(6))}. ${esc(q.soalan)}</summary><div>${q.pernyataan ? `<ul class="rom">${q.pernyataan.map((p, i) => `<li><b>${ROM[i]}</b><span>${esc(p)}</span></li>`).join('')}</ul>` : ''}<p><b>Jawapan: ${esc(q.pilihan[q.jawapan])}</b><br>Pilihan lain: ${q.pilihan.filter((_, i) => i !== q.jawapan).map(esc).join('; ')}</p><p>${esc(q.huraian)}</p>${q.bukti.map(b => `<blockquote>“${esc(b.petikan)}” (hlm. ${b.ms})</blockquote>`).join('')}<p class="kecil">Subtopik ${q.sub}, aras ${q.aras}. ${STATUS[statusSoalan(q)]}${q.semakan ? `: ${esc(q.semakan.nama)}, ${esc(q.semakan.tarikh)}` : ''}.</p></div></details>`).join('')}</section>`;
 
-const PAPARAN = { utama, nota, latih, kertas2, percubaan, senarai: senaraiPapar, 'semua-bab': semuaBabPapar, salah, kekuatan, sumber, hafal: () => hafal.papar() };
+const PAPARAN = { utama, nota, latih, kertas2, percubaan, senarai: senaraiPapar, 'semua-bab': semuaBabPapar, salah, kekuatan, sumber, cadangan, hafal: () => hafal.papar() };
 const MENU = ['utama', 'nota', 'latih', 'kertas2', 'percubaan'];
 const laluan = () => PAPARAN[location.hash.slice(1)] ? location.hash.slice(1) : 'utama';
 
@@ -197,6 +206,7 @@ function lukis(fokus) {
     m.classList.toggle('suntuk', sesi.tamat - Date.now() < 300000);
   }, 1000);
   if (l === 'latih') kiraPilihan();
+  if (l === 'cadangan') borang(document.getElementById('kotak'));
   if (fokus === 'atas') { scrollTo(0, 0); app.focus({ preventScroll: true }); }
   else if (fokus) {
     // Tatal sedikit sahaja, supaya kapal dan soalan masih kelihatan.
@@ -289,6 +299,7 @@ const AKSI = {
 };
 
 app.addEventListener('click', e => { const b = e.target.closest('[data-aksi]'); if (b && !b.disabled) AKSI[b.dataset.aksi](b); });
+app.addEventListener('toggle', e => { const d = e.target; if (d.open && d.dataset.lapor && !d.lastElementChild.hasChildNodes()) pasangLapor(d); }, true);
 app.addEventListener('submit', e => { e.preventDefault(); const { n, s } = tapis(); mulaLatih(kocok(s).slice(0, n)); });
 app.addEventListener('input', e => { if (e.target.dataset.esei) ubahEsei(d => { d.teks[+e.target.dataset.esei] = e.target.value; }); });
 app.addEventListener('change', e => {
@@ -323,4 +334,5 @@ try {
   console.error(ralat);
   app.innerHTML = '<p class="muat">Soalan tidak dapat dimuatkan. Semak sambungan internet, kemudian muat semula halaman ini.</p>';
 }
+mulaCadangan();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

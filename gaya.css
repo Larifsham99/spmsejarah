@@ -42,7 +42,7 @@ button:disabled{opacity:.45;cursor:default}
 .baris-bab{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:baseline;margin-top:20px;color:var(--ink);text-decoration:none}.baris-bab b{font:1.2rem/1.25 var(--tajuk)}
 .kemajuan{font-size:14px;color:var(--teks);font-variant-numeric:tabular-nums}
 .aras{grid-column:1/-1;display:block;height:1px;margin:11px 0 1px;background:#37505a}.aras i{display:block;height:2px;background:var(--emas)}
-.pintas{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px;margin-top:8px}.pintas a{display:flex;align-items:center;gap:5px;min-height:44px;font-size:clamp(14px,3.85vw,15px);color:var(--teks);text-decoration:none;white-space:nowrap}.pintas em{font-style:normal;font-weight:600;color:var(--emas)}
+.pintas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 8px;margin-top:8px}.pintas a{display:flex;align-items:center;gap:5px;min-height:44px;font-size:clamp(14px,3.85vw,15px);color:var(--teks);text-decoration:none;white-space:nowrap}.pintas em{font-style:normal;font-weight:600;color:var(--emas)}
 
 .kad{margin:0 0 20px;border-block:1px solid var(--garis)}.kad.senarai{margin-top:28px}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:16px 0;border-top:1px solid var(--garis)}.bar:first-child{border:0}.bar>span:nth-child(2),.bar>b{color:var(--emas);font-weight:500}
@@ -105,6 +105,7 @@ textarea{width:100%;min-height:150px;font:16px/1.55 var(--badan);padding:14px 16
 .skema{margin-top:20px}
 .skema label{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:10px;padding:12px 0;border-top:1px solid var(--garis);cursor:pointer;align-items:start}
 .skema input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--emas)}
+.lapor{margin-top:20px}.lapor summary{color:var(--lembut)}.borang .tek{display:block;font-weight:500;margin-bottom:10px}.borang fieldset{margin-bottom:20px}.borang .kecil{margin-top:10px}.ralat{color:var(--salah)}.ralat:empty{display:none}
 .amaran{padding:18px;border:1px solid var(--salah);border-radius:6px;margin-top:20px}.amaran p{color:var(--ink)}
 
 .hafal h2{margin:0 0 12px}.hafal .kad{margin-bottom:28px}.hafal .isi{padding:22px 0;margin-bottom:0;border-bottom:0}.hafal>section{margin-bottom:28px}.lega{margin-top:14px}.hafal-bab{margin-top:18px}

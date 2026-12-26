@@ -12,6 +12,12 @@ fallthrough = true
 binding = "DB"
 database_name = "spmsejarah"
 
+# Had cadangan murid bagi setiap alamat rangkaian. Longgar kerana satu sekolah boleh berkongsi satu alamat.
+[[ratelimits]]
+name = "HAD"
+namespace_id = "7202"
+simple = { limit = 60, period = 60 }
+
 # Had cubaan log masuk bagi setiap alamat rangkaian.
 [[ratelimits]]
 name = "HAD_MASUK"
@@ -19,5 +25,6 @@ namespace_id = "7201"
 simple = { limit = 8, period = 60 }
 
 [vars]
+ASAL_DIBENARKAN = "https://larifsham99.github.io"   # laman yang boleh menghantar cadangan
 LAMAN = "https://larifsham99.github.io/spmsejarah/"   # aplikasi yang diterbitkan; soalan dibaca dari sini
 # Rahsia: npx wrangler secret put ADMIN_TOKEN   (sekurang-kurangnya 16 aksara)

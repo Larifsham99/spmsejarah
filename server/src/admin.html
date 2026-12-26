@@ -22,7 +22,7 @@ label{display:grid;gap:5px;font-size:14px;color:var(--lembut)}label>*{font-size:
 .baris{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.antara{justify-content:space-between}
 header,main{padding-inline:max(20px,calc(50vw - 480px))}
 header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--garis);padding-top:calc(8px + env(safe-area-inset-top))}
-nav{display:flex;gap:22px}nav button{border:0;border-bottom:2px solid transparent;border-radius:0;padding:10px 0;color:var(--lembut);font-weight:500}nav [aria-current]{color:var(--emas);border-color:var(--emas)}nav button:focus-visible{outline-offset:-3px}
+nav{display:flex;gap:clamp(14px,4.5vw,24px)}.bil{margin-left:5px;padding:0 6px;border-radius:9px;background:var(--emas);color:var(--gelap);font-size:13px;font-weight:600}nav button{border:0;border-bottom:2px solid transparent;border-radius:0;padding:10px 0;color:var(--lembut);font-weight:500}nav [aria-current]{color:var(--emas);border-color:var(--emas)}nav button:focus-visible{outline-offset:-3px}
 main{padding-block:24px 72px;display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
 main>section{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
 .angka{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 24px}.angka.tiga{grid-template-columns:repeat(3,minmax(0,1fr))}.angka b{display:block;font:clamp(1.35rem,5.6vw,2.4rem)/1.15 var(--tajuk);font-variant-numeric:tabular-nums}.angka span{font-size:14px;color:var(--lembut)}
@@ -33,13 +33,14 @@ main>section{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
 .alatan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.alatan .lebar{grid-column:1/-1}
 article{padding:20px 0;border-top:1px solid var(--garis);display:grid;gap:12px;overflow-wrap:anywhere}
 .soalan{font-size:1.1rem;font-weight:500;line-height:1.4}.teks{color:var(--teks);white-space:pre-wrap}
-ol,ul{margin:0;padding:0;list-style:none}.pilihan li{padding:7px 12px;border-left:2px solid var(--garis);color:var(--teks)}.pilihan .betul{border-color:var(--emas);background:var(--panel);color:var(--ink);font-weight:500}
+ol,ul{margin:0;padding:0;list-style:none}.pilihan li{padding:7px 12px;border-left:2px solid var(--garis);color:var(--teks)}.pilihan .salah{border-color:var(--salah)}.petik{border-left:2px solid var(--garis);padding-left:14px;display:grid;gap:10px}.pilihan .betul{border-color:var(--emas);background:var(--panel);color:var(--ink);font-weight:500}
 .skema li{padding:5px 0;color:var(--teks)}blockquote{margin:0;font-style:italic;color:var(--teks)}
-.tanda{font-size:14px;font-weight:600;color:var(--lembut)}.tanda.betul,.tanda.dibayar{color:var(--emas)}.tanda.baiki,.tanda.belum-bayar{color:var(--salah)}
+.tanda{font-size:14px;font-weight:600;color:var(--lembut)}.tanda.betul,.tanda.dibayar{color:var(--emas)}.tanda.baiki,.tanda.belum-bayar,.tanda.baru{color:var(--salah)}
 summary{cursor:pointer;color:var(--lembut);min-height:28px}summary::marker{color:var(--emas)}details>div{display:grid;gap:8px;padding-top:8px}
 dialog{border:1px solid var(--garis);border-radius:8px;padding:20px;width:min(540px,calc(100vw - 24px));background:var(--bg);color:inherit}dialog::backdrop{background:#000a}dialog form,#masuk form{display:grid;gap:16px}
 #masuk{max-width:400px;margin:12vh auto 0;padding-inline:24px}
 #nota{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:9;background:var(--gading);color:var(--gelap);padding:10px 18px;border-radius:6px;width:max-content;max-width:90vw}
+@media(max-width:400px){nav button{font-size:15px}}
 @media(max-width:560px){.angka:not(.tiga){grid-template-columns:1fr 1fr}}
 @media(min-width:800px){.dua{grid-template-columns:1fr 1fr}.alatan{grid-template-columns:2fr 1fr 2fr}.alatan .lebar{grid-column:auto}}
 </style>
@@ -48,12 +49,15 @@ dialog{border:1px solid var(--garis);border-radius:8px;padding:20px;width:min(54
 <main id="masuk" hidden><form id="fm"><h1>Admin Sejarah SPM</h1><input name="username" value="admin" autocomplete="username" hidden><label>Kata laluan<input type="password" id="kl" autocomplete="current-password" required></label><p class="ralat" id="rm" role="alert"></p><button class="utama">Log masuk</button><p class="kecil">Peranti ini kekal log masuk.</p></form></main>
 <div id="app" hidden>
 <header><div class="baris antara"><h1>Admin Sejarah SPM</h1><button class="polos" id="keluar">Log keluar</button></div>
-<nav aria-label="Bahagian"><button data-tab="ringkasan">Ringkasan</button><button data-tab="soalan">Soalan</button><button data-tab="jualan">Jualan</button></nav></header>
+<nav aria-label="Bahagian"><button data-tab="ringkasan">Ringkasan</button><button data-tab="cadangan">Cadangan<span class="bil" id="bc" hidden></span></button><button data-tab="soalan">Soalan</button><button data-tab="jualan">Jualan</button></nav></header>
 <main>
 <div id="gagal" class="baris" role="alert" hidden><p class="ralat"></p><button id="semula">Cuba lagi</button></div>
 <section id="ringkasan" hidden><div class="angka" id="angka"></div><div class="dua" id="bab20"></div>
 <p class="kecil">Kemajuan murid tidak dipaparkan kerana aplikasi menyimpannya dalam peranti murid sahaja.</p>
 <div class="baris"><a class="btn" id="laman" target="_blank" rel="noopener">Buka aplikasi</a><button class="polos" id="lain">Log keluar peranti lain</button></div></section>
+<section id="cadangan" hidden><div class="cip" id="cc" role="group" aria-label="Status cadangan"></div>
+<div class="alatan" style="grid-template-columns:repeat(2,minmax(0,1fr))"><select id="jc" aria-label="Jenis cadangan"><option value="">Semua jenis</option><option>Soalan silap</option><option>Tak faham</option><option>Cadangan</option><option>Lain-lain</option></select><input type="search" id="qc" aria-label="Cari cadangan" placeholder="Cari mesej"></div>
+<div id="lc"></div><div class="baris"><button id="lagic" hidden>Tunjuk lagi</button><button class="polos" id="csvc">Muat turun untuk Excel</button></div></section>
 <section id="soalan" hidden><div class="cip" id="cs" role="group" aria-label="Status semakan"></div>
 <div class="alatan"><select id="sb" class="lebar" aria-label="Bab"></select><select id="sj" aria-label="Jenis soalan"><option value="">Semua jenis</option><option value="objektif">Objektif</option><option value="struktur">Struktur</option><option value="esei">Esei</option></select><input type="search" id="qs" aria-label="Cari soalan" placeholder="Cari soalan"></div>
 <div class="baris antara"><p class="kecil" id="bil" role="status"></p><button class="polos" id="csvs">Muat turun untuk Excel</button></div>
@@ -70,9 +74,9 @@ dialog{border:1px solid var(--garis);border-radius:8px;padding:20px;width:min(54
 <div id="nota" role="status" hidden></div>
 <script>
 const $ = s => document.querySelector(s), KUNCI = 'sejarah-admin-sesi', MUKA = 20;
-const STATUS = { belum: 'Belum disemak', baiki: 'Perlu dibaiki', betul: 'Betul' }, BAYAR = { belum: 'Belum bayar', dibayar: 'Dibayar', batal: 'Batal' }, ROM = ['I', 'II', 'III', 'IV'];
+const STATUS = { belum: 'Belum disemak', baiki: 'Perlu dibaiki', betul: 'Betul' }, TINDAKAN = { baru: 'Baru', buat: 'Sedang dibuat', siap: 'Selesai' }, BAYAR = { belum: 'Belum bayar', dibayar: 'Dibayar', batal: 'Batal' }, ROM = ['I', 'II', 'III', 'IV'];
 let sesi = ''; try { sesi = localStorage.getItem(KUNCI) || ''; } catch { /* mod peribadi */ }
-let tab = 'ringkasan', bab = [], soalan = [], tanda = {}, statusS = 'belum', had = MUKA, statusJ = '', jualan = [], giliran = 0, ubah = null;
+let tab = 'ringkasan', bab = [], soalan = [], tanda = {}, statusS = 'belum', had = MUKA, statusC = 'baru', cadangan = [], giliranC = 0, statusJ = '', jualan = [], giliran = 0, ubah = null;
 
 // Semua kandungan dibina sebagai teks, bukan HTML.
 const el = (t, a = {}, ...k) => { const e = document.createElement(t); for (const [n, v] of Object.entries(a)) if (n.startsWith('on')) e[n] = v; else if (v != null && v !== false) e.setAttribute(n, v); e.append(...k.flat().filter(x => x != null && x !== false && x !== '')); return e; };
@@ -92,7 +96,7 @@ async function api(l, b, kunci = sesi) {
 }
 function pintu() {
   sesi = ''; try { localStorage.removeItem(KUNCI); } catch { /* tiada */ }
-  giliran++; soalan = []; jualan = []; tanda = {}; for (const s of ['#ls', '#lj', '#wang']) $(s).replaceChildren();
+  giliran++; giliranC++; soalan = []; cadangan = []; jualan = []; tanda = {}; for (const s of ['#ls', '#lj', '#lc', '#wang']) $(s).replaceChildren();
   if ($('#dj').open) $('#dj').close();
   $('#app').hidden = true; $('#masuk').hidden = false; $('#kl').focus();
 }
@@ -157,6 +161,29 @@ function kadSoalan(z) {
     el('div', { class: 'baris' }, Object.entries(STATUS).filter(([k]) => k !== s).map(([k, n]) => k === 'belum' ? el('button', { class: 'polos', onclick: simpan(k, 'Tanda dibuang.') }, 'Buang tanda') : el('button', { class: k === 'betul' && 'utama', onclick: simpan(k, `${z.id}: ${n}`) }, n))));
 }
 
+const bila = m => new Date(m).toLocaleString('ms-MY', { timeZone: 'Asia/Kuala_Lumpur', day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+const tanyaC = x => 'cadangan?' + new URLSearchParams({ status: statusC, jenis: $('#jc').value, q: $('#qc').value.trim(), ...x });
+const lencana = k => { $('#bc').textContent = k.baru; $('#bc').hidden = !k.baru; };
+async function muatCadangan(sambung) {
+  const g = ++giliranC, r = await api(tanyaC({ langkau: sambung ? cadangan.length : 0 }));
+  if (g !== giliranC) return;
+  cadangan = sambung ? [...cadangan, ...r.senarai.filter(z => !cadangan.some(d => d.id === z.id))] : r.senarai;
+  lencana(r.kira);
+  cip('#cc', [...Object.entries(TINDAKAN).map(([k, n]) => [k, `${n} (${r.kira[k]})`]), ['', 'Semua']], statusC, k => { statusC = k; cuba(muatCadangan)(); });
+  $('#lc').replaceChildren(...(cadangan.length ? cadangan.map(kadCadangan) : [el('p', { class: 'teks' }, $('#jc').value || $('#qc').value.trim() ? 'Tiada cadangan yang sepadan.' : statusC === 'baru' ? 'Tiada cadangan baharu.' : 'Tiada cadangan di sini.')]));
+  $('#lagic').hidden = !r.lagi;
+}
+function kadCadangan(z) {
+  const s = z.soalan, c = el('textarea', { maxlength: 1000, 'aria-label': 'Catatan', placeholder: 'Catatan anda' }); c.value = z.catatan;
+  const simpan = (st, kata) => cuba(async () => { await api('cadangan', { id: z.id, status: st, catatan: c.value }); nota(kata); await muatCadangan(); });
+  return el('article', {}, el('div', { class: 'baris antara' }, el('span', { class: 'kecil' }, `${z.jenis}, ${bila(z.masa)}`), el('span', { class: 'tanda ' + z.status }, TINDAKAN[z.status])),
+    el('p', { class: 'soalan', style: 'white-space:pre-wrap' }, z.mesej),
+    s && el('div', { class: 'petik' }, el('p', { class: 'teks' }, s.soalan), s.pilihan.length > 0 && el('ol', { class: 'pilihan' }, s.pilihan.map((p, i) => { const h = 'ABCD'[i], b = h === s.jawapan, d = h === s.dipilih; return el('li', { class: b ? 'betul' : d && 'salah' }, `${h}. ${p}${b ? ' (jawapan)' : ''}${d ? ' (pilihan murid)' : ''}`); })),
+      el('div', {}, el('button', { onclick: () => { statusS = ''; $('#sb').value = $('#sj').value = ''; $('#qs').value = s.rujuk; had = MUKA; pilih('soalan'); } }, `Buka soalan ${s.rujuk}`))),
+    el('details', { open: z.catatan ? '' : null }, el('summary', {}, 'Catatan'), el('div', {}, c, el('div', {}, el('button', { onclick: simpan(z.status, 'Catatan disimpan.') }, 'Simpan catatan')))),
+    el('div', { class: 'baris' }, Object.entries(TINDAKAN).filter(([k]) => k !== z.status).map(([k, n]) => el('button', { class: k === 'siap' && 'utama', onclick: simpan(k, 'Ditanda: ' + n) }, n)), pasti('Padam', cuba(async () => { await api('cadangan-padam', { id: z.id }); nota('Cadangan dipadam.'); await muatCadangan(); }))));
+}
+
 const wa = t => { const n = t.replace(/\D/g, ''); return n.length < 9 ? '' : 'https://wa.me/' + (n[0] === '0' ? '6' + n : n); };
 const tanyaJ = x => 'jualan?' + new URLSearchParams({ status: statusJ, q: $('#qj').value.trim(), ...x });
 async function muatJualan(sambung) {
@@ -190,14 +217,16 @@ $('#fj').onsubmit = async e => {
 const sel = v => { v = String(v ?? ''); if (/^[=+\-@\t\r]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; };
 function csv(nama, B) { const u = URL.createObjectURL(new Blob(['\ufeff' + B.map(b => b.map(sel).join(',')).join('\r\n')], { type: 'text/csv' })); el('a', { href: u, download: `${nama}-${hariIni()}.csv` }).click(); setTimeout(() => URL.revokeObjectURL(u), 1000); }
 $('#csvs').onclick = () => csv('soalan', [['ID', 'Bab', 'Subtopik', 'Jenis', 'Soalan', 'Jawapan', 'Halaman', 'Status', 'Catatan'], ...tapisSoalan().filter(q => !statusS || statusQ(q) === statusS).map(z => [z.id, `T${z.bab.tingkatan} Bab ${z.bab.bab}`, z.q.sub, z.jenis, z.q.tajuk ?? z.q.soalan, z.q.pilihan?.[z.q.jawapan], z.q.bukti?.map(b => b.ms).join('; '), STATUS[statusQ(z)], tanda[z.id]?.catatan])]);
+$('#csvc').onclick = cuba(async () => csv('cadangan', [['Masa', 'Jenis', 'Status', 'Mesej', 'ID soalan', 'Soalan', 'Jawapan', 'Pilihan murid', 'Catatan'], ...(await api(tanyaC({ semua: 1 }))).senarai.map(z => [bila(z.masa), z.jenis, TINDAKAN[z.status], z.mesej, z.soalan?.rujuk, z.soalan?.soalan, z.soalan?.jawapan, z.soalan?.dipilih, z.catatan])]));
 $('#csvj').onclick = cuba(async () => csv('jualan', [['Tarikh', 'Nama', 'Telefon', 'Produk', 'Harga (RM)', 'Cara bayar', 'Status', 'Catatan'], ...(await api(tanyaJ({ semua: 1 }))).senarai.map(z => [z.tarikh, z.nama, z.telefon, z.produk, (z.harga_sen / 100).toFixed(2), z.cara, BAYAR[z.status], z.catatan])]));
 
 async function pilih(t) {
   tab = t; scrollTo(0, 0); $('#gagal').hidden = true;
   document.querySelectorAll('[data-tab]').forEach(b => b.dataset.tab === t ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
-  for (const s of ['ringkasan', 'soalan', 'jualan']) $('#' + s).hidden = true;
+  for (const s of ['ringkasan', 'cadangan', 'soalan', 'jualan']) $('#' + s).hidden = true;
   try {
     if (t === 'jualan') await muatJualan();
+    else if (t === 'cadangan') await muatCadangan();
     else { if (!soalan.length) await muatSoalan(); (t === 'soalan' ? lukisSoalan : lukisRingkasan)(); }
     if (tab === t) $('#' + t).hidden = false;
   } catch (e) { if (tab === t) { $('#gagal p').textContent = e.message; $('#gagal').hidden = false; } }
@@ -207,12 +236,15 @@ $('#semula').onclick = () => pilih(tab);
 for (const s of ['#sb', '#sj']) $(s).onchange = () => { had = MUKA; lukisSoalan(); };
 $('#qs').oninput = () => { clearTimeout(lukisSoalan.t); lukisSoalan.t = setTimeout(() => { had = MUKA; lukisSoalan(); }, 250); };
 $('#qj').oninput = () => { clearTimeout(muatJualan.t); muatJualan.t = setTimeout(cuba(() => muatJualan()), 300); };
+$('#jc').onchange = cuba(() => muatCadangan());
+$('#qc').oninput = () => { clearTimeout(muatCadangan.t); muatCadangan.t = setTimeout(cuba(() => muatCadangan()), 300); };
+$('#lagic').onclick = cuba(() => muatCadangan(true));
 $('#lagis').onclick = () => { had += MUKA; lukisSoalan(); };
 $('#lagij').onclick = cuba(() => muatJualan(true));
 $('#tambah').onclick = () => borang(); $('#tutup').onclick = () => $('#dj').close();
 $('#keluar').onclick = cuba(async () => { await api('log-keluar', {}); pintu(); });
 $('#lain').onclick = cuba(async () => { await api('log-keluar', { lain: true }); nota('Peranti lain sudah dilog keluar.'); });
-function buka() { $('#masuk').hidden = true; $('#app').hidden = false; pilih('ringkasan'); }
+function buka() { $('#masuk').hidden = true; $('#app').hidden = false; pilih('ringkasan'); api('cadangan?status=baru').then(r => lencana(r.kira), () => {}); }
 sesi ? buka() : pintu();
 </script>
 </body>

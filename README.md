@@ -56,7 +56,9 @@ Arahan kedua memerlukan `pdftotext`. Ia membuktikan setiap petikan bukti wujud p
 
 ## Dashboard admin
 
-Halaman `/admin` yang dilindungi kata laluan, untuk menyemak soalan dan merekod jualan. Ia berjalan pada pelayan berasingan; lihat `server/README.md`.
+Halaman `/admin` yang dilindungi kata laluan, untuk membaca cadangan murid, menyemak soalan dan merekod jualan. Ia berjalan pada pelayan berasingan; lihat `server/README.md`.
+
+Murid menghantar cadangan di `#cadangan`, atau melaporkan soalan melalui “Soalan ini silap? Lapor” (`src/cadangan.js`).
 
 ## Tambah bab
 

@@ -67,7 +67,7 @@ try {
       assert.match(await p.textContent('.amaran'), /37 soalan belum dijawab/);
       await p.click('text=Ya, hantar kertas');
       assert.equal(await p.textContent('.besar'), '3/40');
-      assert.equal(await p.locator('details').count(), 37);
+      assert.equal(await p.locator('details:not(.lapor)').count(), 37);
       await foto(p, 'keputusan');
       assert.deepEqual(p.ralat, []);
     }),
@@ -203,6 +203,21 @@ try {
       await p.waitForSelector('.nota');
       assert.deepEqual(p.ralat, []);
     }),
+    uji('cadangan dan lapor soalan', async () => {
+      const p = await buka(), baca = () => p.evaluate(() => JSON.parse(localStorage['spmsejarah:cadangan'] ?? '[]'));
+      await p.click('.pintas >> text=Cadangan'); await p.click('.borang .utama'); await p.waitForSelector('text=Tulis mesej dahulu');
+      await p.fill('.borang textarea', '<b>tambah peta</b>'); await p.click('.borang .utama'); await p.waitForSelector('text=Terima kasih');
+      await p.click('#menu >> text=Latih tubi'); await p.click('text=Mula latih tubi'); await jawab(p, false);
+      const teks = await p.textContent('#soalan'), salah = (await p.locator('.opsyen .salah span').first().textContent());
+      await p.click('.lapor summary'); await p.fill('.lapor textarea', 'silap'); await foto(p, 'lapor'); await p.click('.lapor .utama'); await p.waitForSelector('.lapor >> text=Terima kasih');
+      await p.goto(asas + '#kertas2'); await p.locator('[data-aksi=bukaEsei]').first().click();
+      await p.click('.lapor summary'); await p.fill('.lapor textarea', 'skema'); await p.click('.lapor .utama'); await p.waitForSelector('.lapor >> text=Terima kasih');
+      const [a, b, c] = await baca();
+      assert.deepEqual([a.jenis, a.mesej, a.soalan], ['Cadangan', '<b>tambah peta</b>', null]);
+      assert.equal(b.jenis, 'Soalan silap'); assert.ok(b.soalan.soalan.startsWith(teks)); assert.equal(b.soalan.pilihan['ABCD'.indexOf(b.soalan.dipilih)], salah);
+      const q = bank.find(x => x.id === b.soalan.rujuk); assert.equal(b.soalan.pilihan['ABCD'.indexOf(b.soalan.jawapan)], q.pilihan[q.jawapan]);
+      assert.match(c.soalan.rujuk, /-a1$/); assert.deepEqual(p.ralat, []);
+    }),
     uji('luar talian', async () => {
       const p = await buka();
       await p.evaluate(() => navigator.serviceWorker.ready); 
@@ -221,7 +236,7 @@ try {
     }),
     uji('tiada limpahan pada 360px dan mod gelap', async () => {
       const p = await buka({ viewport: { width: 360, height: 740 }, colorScheme: 'dark' });
-      for (const l of ['utama', 'nota', 'latih', 'kertas2', 'percubaan', 'senarai', 'semua-bab', 'salah', 'kekuatan', 'sumber', 'hafal']) { await p.goto(asas + '#' + l); await p.waitForTimeout(80); await lebar(p, l); await foto(p, 'gelap-' + l); }
+      for (const l of ['utama', 'nota', 'latih', 'kertas2', 'percubaan', 'senarai', 'semua-bab', 'salah', 'kekuatan', 'sumber', 'cadangan', 'hafal']) { await p.goto(asas + '#' + l); await p.waitForTimeout(80); await lebar(p, l); await foto(p, 'gelap-' + l); }
       const d = await buka({ viewport: { width: 1280, height: 860 } }); await lebar(d, 'desktop'); await foto(d, 'desktop');
       await d.goto(asas + '#nota'); await d.waitForTimeout(80); await foto(d, 'desktop-nota');
     }),
