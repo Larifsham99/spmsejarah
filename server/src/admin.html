@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#071921">
+<title>Admin Sejarah SPM</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23071921'/%3E%3Cpath d='M15 5v18H6zM18 9v14h8z' fill='%23ecc98f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#071921;--panel:#0e242d;--ink:#f8f3e8;--teks:#d7dfdf;--lembut:#a9b8bb;--garis:#2b444e;--emas:#ecc98f;--gading:#f3e6cd;--gelap:#0b1c23;--salah:#f0a08c;--tajuk:Marcellus,Georgia,serif;--badan:'Instrument Sans',system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--badan);-webkit-text-size-adjust:100%}
+h1,h2{font-family:var(--tajuk);font-weight:400;line-height:1.2;margin:0}h1{font-size:1.375rem}h2{font-size:1.5rem}p{margin:0}
+:focus-visible{outline:2px solid var(--emas);outline-offset:3px}
+.kecil{font-size:14px;color:var(--lembut)}.ralat{color:var(--salah)}.ralat:empty{display:none}
+button,.btn{font:600 1rem/1.25 var(--badan);min-height:44px;padding:10px 16px;border-radius:6px;border:1px solid #4a636c;background:transparent;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button.utama{background:var(--gading);border-color:var(--gading);color:var(--gelap)}button.polos{border-color:transparent;color:var(--lembut);font-weight:500;padding-inline:8px}button.bahaya{color:var(--salah)}button:disabled{opacity:.5}
+input,select,textarea{font:inherit;width:100%;min-height:46px;padding:9px 12px;border:1px solid var(--garis);border-radius:6px;background:var(--panel);color:var(--ink)}textarea{display:block;min-height:76px;resize:vertical}::placeholder{color:var(--lembut)}
+label{display:grid;gap:5px;font-size:14px;color:var(--lembut)}label>*{font-size:16px}
+.baris{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.antara{justify-content:space-between}
+header,main{padding-inline:max(20px,calc(50vw - 480px))}
+header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--garis);padding-top:calc(8px + env(safe-area-inset-top))}
+nav{display:flex;gap:22px}nav button{border:0;border-bottom:2px solid transparent;border-radius:0;padding:10px 0;color:var(--lembut);font-weight:500}nav [aria-current]{color:var(--emas);border-color:var(--emas)}nav button:focus-visible{outline-offset:-3px}
+main{padding-block:24px 72px;display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+main>section{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+.angka{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 24px}.angka.tiga{grid-template-columns:repeat(3,minmax(0,1fr))}.angka b{display:block;font:clamp(1.35rem,5.6vw,2.4rem)/1.15 var(--tajuk);font-variant-numeric:tabular-nums}.angka span{font-size:14px;color:var(--lembut)}
+.dua{display:grid;gap:8px 56px}.bab{width:100%;display:grid;grid-template-columns:2rem minmax(0,1fr) auto;gap:4px 12px;padding:14px 0;border:0;border-top:1px solid var(--garis);border-radius:0;text-align:left;font-weight:400;align-items:baseline}
+.bab>b{font:1.5rem/1 var(--tajuk);color:var(--lembut)}.bab>span:last-of-type{font-variant-numeric:tabular-nums;color:var(--teks)}.bab .kecil{grid-column:2/-1}.bab em{font-style:normal;color:var(--salah)}
+.aras{grid-column:2/-1;display:block;height:3px;background:var(--garis)}.aras i{display:block;height:3px;background:var(--emas)}
+.cip{display:flex;flex-wrap:wrap;gap:8px}.cip button{border-color:var(--garis);font-weight:500;padding:8px 14px}.cip [aria-pressed=true]{background:var(--emas);border-color:var(--emas);color:var(--gelap)}
+.alatan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.alatan .lebar{grid-column:1/-1}
+article{padding:20px 0;border-top:1px solid var(--garis);display:grid;gap:12px;overflow-wrap:anywhere}
+.soalan{font-size:1.1rem;font-weight:500;line-height:1.4}.teks{color:var(--teks);white-space:pre-wrap}
+ol,ul{margin:0;padding:0;list-style:none}.pilihan li{padding:7px 12px;border-left:2px solid var(--garis);color:var(--teks)}.pilihan .betul{border-color:var(--emas);background:var(--panel);color:var(--ink);font-weight:500}
+.skema li{padding:5px 0;color:var(--teks)}blockquote{margin:0;font-style:italic;color:var(--teks)}
+.tanda{font-size:14px;font-weight:600;color:var(--lembut)}.tanda.betul,.tanda.dibayar{color:var(--emas)}.tanda.baiki,.tanda.belum-bayar{color:var(--salah)}
+summary{cursor:pointer;color:var(--lembut);min-height:28px}summary::marker{color:var(--emas)}details>div{display:grid;gap:8px;padding-top:8px}
+dialog{border:1px solid var(--garis);border-radius:8px;padding:20px;width:min(540px,calc(100vw - 24px));background:var(--bg);color:inherit}dialog::backdrop{background:#000a}dialog form,#masuk form{display:grid;gap:16px}
+#masuk{max-width:400px;margin:12vh auto 0;padding-inline:24px}
+#nota{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:9;background:var(--gading);color:var(--gelap);padding:10px 18px;border-radius:6px;width:max-content;max-width:90vw}
+@media(max-width:560px){.angka:not(.tiga){grid-template-columns:1fr 1fr}}
+@media(min-width:800px){.dua{grid-template-columns:1fr 1fr}.alatan{grid-template-columns:2fr 1fr 2fr}.alatan .lebar{grid-column:auto}}
+</style>
+</head>
+<body>
+<main id="masuk" hidden><form id="fm"><h1>Admin Sejarah SPM</h1><input name="username" value="admin" autocomplete="username" hidden><label>Kata laluan<input type="password" id="kl" autocomplete="current-password" required></label><p class="ralat" id="rm" role="alert"></p><button class="utama">Log masuk</button><p class="kecil">Peranti ini kekal log masuk.</p></form></main>
+<div id="app" hidden>
+<header><div class="baris antara"><h1>Admin Sejarah SPM</h1><button class="polos" id="keluar">Log keluar</button></div>
+<nav aria-label="Bahagian"><button data-tab="ringkasan">Ringkasan</button><button data-tab="soalan">Soalan</button><button data-tab="jualan">Jualan</button></nav></header>
+<main>
+<div id="gagal" class="baris" role="alert" hidden><p class="ralat"></p><button id="semula">Cuba lagi</button></div>
+<section id="ringkasan" hidden><div class="angka" id="angka"></div><div class="dua" id="bab20"></div>
+<p class="kecil">Kemajuan murid tidak dipaparkan kerana aplikasi menyimpannya dalam peranti murid sahaja.</p>
+<div class="baris"><a class="btn" id="laman" target="_blank" rel="noopener">Buka aplikasi</a><button class="polos" id="lain">Log keluar peranti lain</button></div></section>
+<section id="soalan" hidden><div class="cip" id="cs" role="group" aria-label="Status semakan"></div>
+<div class="alatan"><select id="sb" class="lebar" aria-label="Bab"></select><select id="sj" aria-label="Jenis soalan"><option value="">Semua jenis</option><option value="objektif">Objektif</option><option value="struktur">Struktur</option><option value="esei">Esei</option></select><input type="search" id="qs" aria-label="Cari soalan" placeholder="Cari soalan"></div>
+<div class="baris antara"><p class="kecil" id="bil" role="status"></p><button class="polos" id="csvs">Muat turun untuk Excel</button></div>
+<div id="ls"></div><button id="lagis" hidden>Tunjuk lagi</button>
+<p class="kecil">Tanda di sini untuk rujukan anda sahaja. Status “Disahkan guru” dalam aplikasi hanya berubah apabila medan semakan diisi dalam fail bab.</p></section>
+<section id="jualan" hidden><div class="angka tiga" id="wang"></div><div class="baris antara"><div class="cip" id="cj" role="group" aria-label="Status bayaran"></div><button class="utama" id="tambah">Tambah jualan</button></div>
+<input type="search" id="qj" aria-label="Cari jualan" placeholder="Cari nama, telefon atau produk"><div id="lj"></div><div class="baris"><button id="lagij" hidden>Tunjuk lagi</button><button class="polos" id="csvj">Muat turun untuk Excel</button></div></section>
+</main></div>
+<dialog id="dj" aria-labelledby="tj"><form id="fj" novalidate><h2 id="tj"></h2><div class="alatan" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+<label style="grid-column:1/-1">Nama pembeli<input name="nama" maxlength="100" autocomplete="off"></label><label>Telefon<input name="telefon" type="tel" maxlength="30" autocomplete="off"></label><label>Produk<input name="produk" maxlength="100" value="Latih Tubi Sejarah SPM"></label>
+<label>Harga (RM)<input name="harga" inputmode="decimal" placeholder="19.90" autocomplete="off"></label><label>Tarikh<input name="tarikh" type="date"></label>
+<label>Cara bayar<select name="cara"><option>Pindahan bank</option><option>QR / e-dompet</option><option>Tunai</option><option>Lain-lain</option></select></label><label>Status<select name="status"><option value="belum">Belum bayar</option><option value="dibayar">Dibayar</option><option value="batal">Batal</option></select></label>
+<label style="grid-column:1/-1">Catatan<textarea name="catatan" maxlength="1000"></textarea></label></div><p class="ralat" id="rj" role="alert"></p><div class="baris"><button class="utama">Simpan</button><button type="button" class="polos" id="tutup">Tutup</button></div></form></dialog>
+<div id="nota" role="status" hidden></div>
+<script>
+const $ = s => document.querySelector(s), KUNCI = 'sejarah-admin-sesi', MUKA = 20;
+const STATUS = { belum: 'Belum disemak', baiki: 'Perlu dibaiki', betul: 'Betul' }, BAYAR = { belum: 'Belum bayar', dibayar: 'Dibayar', batal: 'Batal' }, ROM = ['I', 'II', 'III', 'IV'];
+let sesi = ''; try { sesi = localStorage.getItem(KUNCI) || ''; } catch { /* mod peribadi */ }
+let tab = 'ringkasan', bab = [], soalan = [], tanda = {}, statusS = 'belum', had = MUKA, statusJ = '', jualan = [], giliran = 0, ubah = null;
+
+// Semua kandungan dibina sebagai teks, bukan HTML.
+const el = (t, a = {}, ...k) => { const e = document.createElement(t); for (const [n, v] of Object.entries(a)) if (n.startsWith('on')) e[n] = v; else if (v != null && v !== false) e.setAttribute(n, v); e.append(...k.flat().filter(x => x != null && x !== false && x !== '')); return e; };
+const rm = s => 'RM' + (s / 100).toFixed(2), hariIni = () => new Date(Date.now() + 288e5).toISOString().slice(0, 10), terbalik = t => t.split('-').reverse().join('/');
+const nota = t => { const n = $('#nota'); n.textContent = t; n.hidden = false; clearTimeout(nota.t); nota.t = setTimeout(() => { n.hidden = true; }, 3000); };
+const cuba = f => async (...a) => { try { await f(...a); } catch (e) { nota(e.message); } };
+// Tindakan yang tidak boleh diundur perlu ditekan dua kali.
+const pasti = (teks, f) => { let n = 0; return el('button', { class: 'polos bahaya', onclick: e => { const b = e.currentTarget; if (n++) return f(); b.textContent = 'Pasti? Tekan lagi'; setTimeout(() => { n = 0; b.textContent = teks; }, 4000); } }, teks); };
+const cip = (tempat, pilihan, kini, f) => $(tempat).replaceChildren(...pilihan.map(([k, n]) => el('button', { 'aria-pressed': String(k === kini), onclick: () => f(k) }, n)));
+
+async function api(l, b, kunci = sesi) {
+  let r; try { r = await fetch('/api/admin/' + l, { method: b ? 'POST' : 'GET', headers: { authorization: 'Bearer ' + kunci }, body: b && JSON.stringify(b) }); } catch { throw new Error('Tiada sambungan internet.'); }
+  const j = await r.json().catch(() => ({ ralat: 'Pelayan bermasalah.' }));
+  if (r.status === 401 && l !== 'log-masuk') pintu();
+  if (!r.ok) throw new Error(j.ralat);
+  return j;
+}
+function pintu() {
+  sesi = ''; try { localStorage.removeItem(KUNCI); } catch { /* tiada */ }
+  giliran++; soalan = []; jualan = []; tanda = {}; for (const s of ['#ls', '#lj', '#wang']) $(s).replaceChildren();
+  if ($('#dj').open) $('#dj').close();
+  $('#app').hidden = true; $('#masuk').hidden = false; $('#kl').focus();
+}
+$('#fm').onsubmit = async e => {
+  e.preventDefault(); $('#rm').textContent = '';
+  try { sesi = (await api('log-masuk', {}, $('#kl').value.trim())).sesi; try { localStorage.setItem(KUNCI, sesi); } catch { /* sesi ini sahaja */ } $('#kl').value = ''; buka(); } catch (x) { $('#rm').textContent = x.message; }
+};
+
+// Cap ringkas isi soalan, untuk mengesan soalan yang diubah selepas disemak.
+const cap = q => { let h = 5381; const t = JSON.stringify({ ...q, semakan: undefined }); for (let i = 0; i < t.length; i++) h = (h * 33 ^ t.charCodeAt(i)) >>> 0; return h.toString(36); };
+const statusQ = q => tanda[q.id]?.cap === q.cap ? tanda[q.id].status : 'belum';
+const berubah = q => tanda[q.id] && tanda[q.id].status !== 'belum' && tanda[q.id].cap !== q.cap;
+async function muatSoalan() {
+  const r = await api('semakan'), ambil = async f => { const x = await fetch(new URL('data/' + f, r.laman), { cache: 'no-cache' }); if (!x.ok) throw new Error(f); return x.json(); };
+  $('#laman').href = r.laman; tanda = Object.fromEntries(r.senarai.map(z => [z.id, z]));
+  try {
+    bab = await Promise.all((await ambil('bab.json')).tingkatan.flatMap(t => t.bab).filter(b => b.fail).map(b => ambil(b.fail)));
+  } catch { throw new Error('Soalan tidak dapat dibaca dari laman aplikasi.'); }
+  soalan = bab.flatMap(b => [...b.soalan.map(q => ({ jenis: 'objektif', q })), ...b.kertas2.map(q => ({ jenis: q.bahagian === 'A' ? 'struktur' : 'esei', q }))].map(x => ({ ...x, id: x.q.id, bab: b, cap: cap(x.q), cari: JSON.stringify(x.q).toLowerCase() })));
+  $('#sb').replaceChildren(el('option', { value: '' }, 'Semua bab'), ...bab.map(b => el('option', { value: b.id }, `T${b.tingkatan} Bab ${b.bab}: ${b.tajuk}`)));
+}
+
+const angka = (n, t) => el('div', {}, el('b', {}, n), el('span', {}, t));
+function lukisRingkasan() {
+  const kira = (L, s) => L.filter(q => statusQ(q) === s).length;
+  const objektif = soalan.filter(q => q.jenis === 'objektif'), guru = objektif.filter(({ q }) => q.semakan?.nama && q.semakan?.tarikh).length;
+  $('#angka').replaceChildren(angka(soalan.length, `soalan: ${objektif.length} objektif, ${soalan.length - objektif.length} Kertas 2`), angka(kira(soalan, 'betul'), 'anda tanda betul'), angka(kira(soalan, 'baiki'), 'perlu dibaiki'), angka(guru, 'objektif disahkan guru'));
+  $('#bab20').replaceChildren(...[4, 5].map(t => el('div', {}, el('h2', {}, 'Tingkatan ' + t), el('p', { class: 'kecil', style: 'margin:4px 0 12px' }, 'Bilangan ditanda betul'), ...bab.filter(b => b.tingkatan === t).map(b => {
+    const L = soalan.filter(q => q.bab === b), n = kira(L, 'betul'), x = kira(L, 'baiki');
+    return el('button', { class: 'bab', onclick: () => { statusS = x ? 'baiki' : n === L.length ? '' : 'belum'; $('#sb').value = b.id; $('#sj').value = $('#qs').value = ''; had = MUKA; pilih('soalan'); } }, el('b', {}, b.bab), el('span', {}, b.tajuk), el('span', {}, `${n}/${L.length}`), el('i', { class: 'aras' }, el('i', { style: `width:${n / L.length * 100}%` })), x > 0 && el('span', { class: 'kecil' }, el('em', {}, `${x} perlu dibaiki`)));
+  }))));
+}
+
+const tapisSoalan = () => { const b = $('#sb').value, j = $('#sj').value, k = $('#qs').value.trim().toLowerCase(); return soalan.filter(q => (!b || q.bab.id === b) && (!j || q.jenis === j) && (!k || q.cari.includes(k) || q.id.includes(k))); };
+function lukisSoalan() {
+  const semua = tapisSoalan(), L = semua.filter(q => !statusS || statusQ(q) === statusS);
+  cip('#cs', [...Object.entries(STATUS), ['', 'Semua']].map(([k, n]) => [k, `${n} (${k ? semua.filter(q => statusQ(q) === k).length : semua.length})`]), statusS, k => { statusS = k; had = MUKA; lukisSoalan(); });
+  $('#bil').textContent = L.length ? `${L.length} soalan` : 'Tiada soalan yang sepadan.';
+  $('#ls').replaceChildren(...L.slice(0, had).map(kadSoalan)); $('#lagis').hidden = L.length <= had;
+}
+const petikan = L => (L ?? []).map(b => el('blockquote', {}, `“${b.petikan}” (hlm. ${b.ms})`));
+function kadSoalan(z) {
+  const { q } = z, s = statusQ(z), c = el('textarea', { maxlength: 1000, 'aria-label': 'Catatan', placeholder: 'Catatan anda' }); c.value = tanda[z.id]?.catatan ?? '';
+  const simpan = (st, kata) => cuba(async () => {
+    const { rekod } = await api('semakan', { id: z.id, status: st, catatan: c.value, cap: z.cap });
+    if (rekod.status === 'belum' && !rekod.catatan) delete tanda[z.id]; else tanda[z.id] = rekod;
+    nota(kata);
+    if (st !== s) lukisSoalan();
+  });
+  const isi = z.jenis === 'objektif' ? [
+    el('p', { class: 'soalan' }, q.soalan),
+    q.pernyataan && el('ul', { class: 'teks' }, q.pernyataan.map((p, i) => el('li', {}, `${ROM[i]}. ${p}`))),
+    el('ol', { class: 'pilihan' }, q.pilihan.map((p, i) => el('li', { class: i === q.jawapan && 'betul' }, `${'ABCD'[i]}. ${p}${i === q.jawapan ? ' (jawapan)' : ''}`))),
+    el('p', { class: 'teks' }, q.huraian), ...petikan(q.bukti),
+  ] : [
+    el('p', { class: 'soalan' }, q.tajuk),
+    ...q.soalan.map((x, i) => el('details', {}, el('summary', {}, `(${'abc'[i]}) ${x.teks} [${x.markah} markah]`), el('ul', { class: 'skema' }, x.skema.map(k => el('li', {}, k.isi, k.bukti?.length ? ` (hlm. ${[...new Set(k.bukti.map(b => b.ms))].join(', ')})` : ' (cadangan)'))))),
+  ];
+  return el('article', { 'data-id': z.id }, el('div', { class: 'baris antara' }, el('span', { class: 'kecil' }, `${z.id}, subtopik ${q.sub}${q.aras ? `, aras ${q.aras}` : `, ${z.jenis}`}`), el('span', { class: 'tanda ' + s }, STATUS[s])),
+    berubah(z) && el('p', { class: 'ralat' }, `Soalan ini berubah selepas ditanda “${STATUS[tanda[z.id].status]}”. Semak semula.`), ...isi,
+    el('details', { open: c.value ? '' : null }, el('summary', {}, 'Catatan'), el('div', {}, c, el('div', {}, el('button', { onclick: simpan(s, 'Catatan disimpan.') }, 'Simpan catatan')))),
+    el('div', { class: 'baris' }, Object.entries(STATUS).filter(([k]) => k !== s).map(([k, n]) => k === 'belum' ? el('button', { class: 'polos', onclick: simpan(k, 'Tanda dibuang.') }, 'Buang tanda') : el('button', { class: k === 'betul' && 'utama', onclick: simpan(k, `${z.id}: ${n}`) }, n))));
+}
+
+const wa = t => { const n = t.replace(/\D/g, ''); return n.length < 9 ? '' : 'https://wa.me/' + (n[0] === '0' ? '6' + n : n); };
+const tanyaJ = x => 'jualan?' + new URLSearchParams({ status: statusJ, q: $('#qj').value.trim(), ...x });
+async function muatJualan(sambung) {
+  const g = ++giliran, r = await api(tanyaJ({ langkau: sambung ? jualan.length : 0 }));
+  if (g !== giliran) return;
+  jualan = sambung ? [...jualan, ...r.senarai.filter(z => !jualan.some(d => d.id === z.id))] : r.senarai;
+  const j = r.jumlah; $('#wang').replaceChildren(angka(rm(j.hari), 'hari ini'), angka(rm(j.bulan), 'bulan ini'), angka(rm(j.belum_sen), `belum bayar (${j.belum})`));
+  cip('#cj', [['', 'Semua'], ...Object.entries(BAYAR)], statusJ, k => { statusJ = k; cuba(muatJualan)(); });
+  $('#lj').replaceChildren(...(jualan.length ? jualan.map(kadJualan) : [el('p', { class: 'teks' }, statusJ || $('#qj').value.trim() ? 'Tiada jualan yang sepadan.' : 'Belum ada jualan direkodkan.')]));
+  $('#lagij').hidden = !r.lagi;
+}
+function kadJualan(z) {
+  return el('article', {}, el('div', { class: 'baris antara' }, el('b', { class: 'soalan' }, z.nama), el('b', {}, rm(z.harga_sen))),
+    el('div', { class: 'baris' }, el('span', { class: 'tanda ' + (z.status === 'belum' ? 'belum-bayar' : z.status) }, BAYAR[z.status]), el('span', { class: 'kecil' }, [z.produk, z.cara, terbalik(z.tarikh), z.telefon].filter(Boolean).join(', '))),
+    z.catatan && el('p', { class: 'teks' }, z.catatan),
+    el('div', { class: 'baris' }, z.status === 'belum' && el('button', { onclick: cuba(async () => { await api('jualan', { ...z, harga: (z.harga_sen / 100).toFixed(2), status: 'dibayar', tarikh: hariIni() }); nota('Ditanda dibayar hari ini.'); await muatJualan(); }) }, 'Sudah bayar'),
+      wa(z.telefon) && el('a', { class: 'btn', href: wa(z.telefon), target: '_blank', rel: 'noopener' }, 'WhatsApp'), el('button', { onclick: () => borang(z) }, 'Ubah'), pasti('Padam', cuba(async () => { await api('jualan-padam', { id: z.id }); nota('Jualan dipadam.'); await muatJualan(); }))));
+}
+function borang(z) {
+  const f = $('#fj'); f.reset(); ubah = z ?? null; $('#rj').textContent = ''; $('#tj').textContent = z ? 'Ubah jualan' : 'Jualan baharu'; f.tarikh.value = hariIni();
+  if (z) { for (const k of ['nama', 'telefon', 'produk', 'cara', 'status', 'tarikh', 'catatan']) f[k].value = z[k]; f.harga.value = (z.harga_sen / 100).toFixed(2); }
+  $('#dj').showModal();
+}
+$('#fj').onsubmit = async e => {
+  e.preventDefault(); const b = e.target.querySelector('.utama'); b.disabled = true;
+  try { await api('jualan', { ...Object.fromEntries(new FormData(e.target)), id: ubah?.id }); $('#dj').close(); nota('Jualan disimpan.'); cuba(muatJualan)(); } catch (x) { $('#rj').textContent = x.message; }
+  b.disabled = false;
+};
+
+// Tanda ' di depan menghalang Excel menjalankan teks sebagai formula.
+const sel = v => { v = String(v ?? ''); if (/^[=+\-@\t\r]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; };
+function csv(nama, B) { const u = URL.createObjectURL(new Blob(['\ufeff' + B.map(b => b.map(sel).join(',')).join('\r\n')], { type: 'text/csv' })); el('a', { href: u, download: `${nama}-${hariIni()}.csv` }).click(); setTimeout(() => URL.revokeObjectURL(u), 1000); }
+$('#csvs').onclick = () => csv('soalan', [['ID', 'Bab', 'Subtopik', 'Jenis', 'Soalan', 'Jawapan', 'Halaman', 'Status', 'Catatan'], ...tapisSoalan().filter(q => !statusS || statusQ(q) === statusS).map(z => [z.id, `T${z.bab.tingkatan} Bab ${z.bab.bab}`, z.q.sub, z.jenis, z.q.tajuk ?? z.q.soalan, z.q.pilihan?.[z.q.jawapan], z.q.bukti?.map(b => b.ms).join('; '), STATUS[statusQ(z)], tanda[z.id]?.catatan])]);
+$('#csvj').onclick = cuba(async () => csv('jualan', [['Tarikh', 'Nama', 'Telefon', 'Produk', 'Harga (RM)', 'Cara bayar', 'Status', 'Catatan'], ...(await api(tanyaJ({ semua: 1 }))).senarai.map(z => [z.tarikh, z.nama, z.telefon, z.produk, (z.harga_sen / 100).toFixed(2), z.cara, BAYAR[z.status], z.catatan])]));
+
+async function pilih(t) {
+  tab = t; scrollTo(0, 0); $('#gagal').hidden = true;
+  document.querySelectorAll('[data-tab]').forEach(b => b.dataset.tab === t ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
+  for (const s of ['ringkasan', 'soalan', 'jualan']) $('#' + s).hidden = true;
+  try {
+    if (t === 'jualan') await muatJualan();
+    else { if (!soalan.length) await muatSoalan(); (t === 'soalan' ? lukisSoalan : lukisRingkasan)(); }
+    if (tab === t) $('#' + t).hidden = false;
+  } catch (e) { if (tab === t) { $('#gagal p').textContent = e.message; $('#gagal').hidden = false; } }
+}
+document.querySelectorAll('[data-tab]').forEach(b => { b.onclick = () => pilih(b.dataset.tab); });
+$('#semula').onclick = () => pilih(tab);
+for (const s of ['#sb', '#sj']) $(s).onchange = () => { had = MUKA; lukisSoalan(); };
+$('#qs').oninput = () => { clearTimeout(lukisSoalan.t); lukisSoalan.t = setTimeout(() => { had = MUKA; lukisSoalan(); }, 250); };
+$('#qj').oninput = () => { clearTimeout(muatJualan.t); muatJualan.t = setTimeout(cuba(() => muatJualan()), 300); };
+$('#lagis').onclick = () => { had += MUKA; lukisSoalan(); };
+$('#lagij').onclick = cuba(() => muatJualan(true));
+$('#tambah').onclick = () => borang(); $('#tutup').onclick = () => $('#dj').close();
+$('#keluar').onclick = cuba(async () => { await api('log-keluar', {}); pintu(); });
+$('#lain').onclick = cuba(async () => { await api('log-keluar', { lain: true }); nota('Peranti lain sudah dilog keluar.'); });
+function buka() { $('#masuk').hidden = true; $('#app').hidden = false; pilih('ringkasan'); }
+sesi ? buka() : pintu();
+</script>
+</body>
+</html>

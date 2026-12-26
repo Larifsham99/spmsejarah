@@ -54,6 +54,10 @@ Arahan kedua memerlukan `pdftotext`. Ia membuktikan setiap petikan bukti wujud p
 
 `npm run pelayar` menguji aliran penuh dalam Chromium (perlu Playwright).
 
+## Dashboard admin
+
+Halaman `/admin` yang dilindungi kata laluan, untuk menyemak soalan dan merekod jualan. Ia berjalan pada pelayan berasingan; lihat `server/README.md`.
+
 ## Tambah bab
 
 1. Cipta `data/t4-bNN.json` mengikut bentuk `data/t4-b01.json`.

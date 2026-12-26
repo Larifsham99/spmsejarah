@@ -1,0 +1,23 @@
+# Dashboard admin Latih Tubi Sejarah SPM. Panduan: server/README.md
+name = "spmsejarah-api"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+[[rules]]
+type = "Text"
+globs = ["**/*.html"]
+fallthrough = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "spmsejarah"
+
+# Had cubaan log masuk bagi setiap alamat rangkaian.
+[[ratelimits]]
+name = "HAD_MASUK"
+namespace_id = "7201"
+simple = { limit = 8, period = 60 }
+
+[vars]
+LAMAN = "https://larifsham99.github.io/spmsejarah/"   # aplikasi yang diterbitkan; soalan dibaca dari sini
+# Rahsia: npx wrangler secret put ADMIN_TOKEN   (sekurang-kurangnya 16 aksara)
